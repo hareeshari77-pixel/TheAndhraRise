@@ -1,7 +1,7 @@
 /* TheAndhraRise: shared header links, in the page's language, with a menu on small screens */
 (function(){
-  var N = {en:{home:'Home', story:'3D story', map:"Today's map", atlas:'Atlas', amaravati:'Amaravati', about:'About', menu:'Menu'},
-           te:{home:'హోమ్', story:'3D కథ', map:'నేటి పటం', atlas:'అట్లాస్', amaravati:'అమరావతి', about:'మా గురించి', menu:'మెనూ'}};
+  var N = {en:{home:'Home', story:'3D story', map:"Today's map", atlas:'Atlas', amaravati:'Amaravati', born:'Born in', quiz:'Quiz', about:'About', menu:'Menu'},
+           te:{home:'హోమ్', story:'3D కథ', map:'నేటి పటం', atlas:'అట్లాస్', amaravati:'అమరావతి', born:'పుట్టిన ఏడు', quiz:'క్విజ్', about:'మా గురించి', menu:'మెనూ'}};
   function lang(){ return document.documentElement.lang === 'te' ? 'te' : 'en'; }
   function paint(){ var L = N[lang()];
     document.querySelectorAll('[data-nav]').forEach(function(el){ el.textContent = L[el.getAttribute('data-nav')]; });

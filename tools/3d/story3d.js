@@ -326,7 +326,7 @@ async function main() {
   let designOn = false, storyIdx = 0, exploring = false, lastIdx = -1, sCur = 0, lastYr = '', lastEra = '';
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const MON = { en: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], te: ['జనవరి','ఫిబ్రవరి','మార్చి','ఏప్రిల్','మే','జూన్','జూలై','ఆగస్టు','సెప్టెంబరు','అక్టోబరు','నవంబరు','డిసెంబరు'] };
-  const ERA = (y) => y < 2014.43 ? ['', '', 'pre'] : y < 2019.4 ? ['TDP government · Chandrababu Naidu', 'టీడీపీ ప్రభుత్వం · చంద్రబాబు నాయుడు', 'tdp'] : y < 2024.45 ? ['YSRCP government · Y. S. Jagan Mohan Reddy', 'వైఎస్ఆర్‌సీపీ ప్రభుత్వం · వై.ఎస్. జగన్ మోహన్ రెడ్డి', 'ysr'] : y < 2030 ? ['TDP–Jana Sena–BJP government · Chandrababu Naidu', 'టీడీపీ–జనసేన–బీజేపీ ప్రభుత్వం · చంద్రబాబు నాయుడు', 'nda'] : ['', '', 'fut'];
+  const ERA = (y) => y < 2014.43 ? ['', '', 'pre'] : y < 2019.4 ? ['TDP government · Chandrababu Naidu', 'టీడీపీ ప్రభుత్వం · చంద్రబాబు నాయుడు', 'tdp'] : y < 2024.45 ? ['YSRCP government · Y. S. Jagan Mohan Reddy', 'వైఎస్ఆర్‌సీపీ ప్రభుత్వం · వై.ఎస్. జగన్ మోహన్ రెడ్డి', 'ysr'] : y < 2027 ? ['TDP–Jana Sena–BJP government · Chandrababu Naidu', 'టీడీపీ–జనసేన–బీజేపీ ప్రభుత్వం · చంద్రబాబు నాయుడు', 'nda'] : ['', '', 'fut'];
   // rolling year digits
   const yrEl = $('#yr'); yrEl.innerHTML = '<span class="odo">' + [0, 1, 2, 3].map(() => '<span class="dg"><span class="strip">' + '0123456789'.split('').map((d) => `<i>${d}</i>`).join('') + '</span></span>').join('') + '</span><span class="yt"></span>';
   const strips = yrEl.querySelectorAll('.strip');

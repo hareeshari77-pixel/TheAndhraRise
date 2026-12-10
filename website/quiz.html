@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Daily quiz · Five questions on Andhra history · TheAndhraRise</title>
+<meta name="description" content="Five questions a day on the history of Andhra Pradesh and Telangana, in English and Telugu. Keep your streak going and share your score.">
+<link rel="canonical" href="https://theandhrarise.com/quiz.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="TheAndhraRise">
+<meta property="og:title" content="TheAndhraRise daily quiz · How well do you know Andhra?"><meta property="og:description" content="Five questions a day on Andhra Pradesh and Telangana history. New quiz every morning.">
+<meta property="og:url" content="https://theandhrarise.com/quiz.html"><meta property="og:image" content="https://theandhrarise.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN"><meta property="og:locale:alternate" content="te_IN"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7F2E8">
+<link rel="preload" href="fonts/HindGuntur-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="nav.css">
+<link rel="stylesheet" href="play.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arise" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1F3A40"/><path d="M17 42a15 15 0 0 1 30 0z" fill="#E8B24A"/><g stroke="#E8B24A" stroke-width="3.4" stroke-linecap="round"><path d="M32 13v6M18.5 19.5l4 4M45.5 19.5l-4 4M10 31h5M49 31h5"/></g><path d="M9 43h46" stroke="#E2774F" stroke-width="3.6" stroke-linecap="round"/><path d="M17 50h30" stroke="#E2774F" stroke-width="3" stroke-linecap="round" opacity=".55"/></symbol></svg>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<header class="top solid" id="top">
+  <a class="brand" href="index.html" aria-label="TheAndhraRise home"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#arise"/></svg><span>The<b>Andhra</b><em>Rise</em></span></a>
+  <div class="grow"></div>
+  <nav class="snav" id="snav" aria-label="Site"><a data-nav="home" href="index.html">Home</a><a data-nav="story" href="map.html">3D story</a><a data-nav="map" href="map.html#explore">Today's map</a><a data-nav="atlas" href="atlas.html">Atlas</a><a data-nav="amaravati" href="amaravati.html">Amaravati</a><a data-nav="born" href="born.html">Born in</a><a data-nav="quiz" href="quiz.html">Quiz</a><a data-nav="about" href="about.html">About</a></nav>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en" type="button">English</button><button data-l="te" type="button">తెలుగు</button></div>
+  <button class="mbtn" type="button" aria-controls="snav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</header>
+
+<main id="main" class="play"><div class="qwrap">
+  <p class="kick"><span data-t="kick">Daily quiz</span> <span id="no"></span></p>
+  <h1 data-t="h1">How well do you know Andhra?</h1>
+  <p class="lead" data-t="lead">Five questions from 2,000 years of Telugu history. A new quiz every morning, the same for everyone.</p>
+  <div class="qhead"><span class="pill" id="dt"></span><span class="pill" id="sk"></span><span class="pill" id="bn" style="display:none"></span><div class="dots" id="dots" aria-hidden="true"></div></div>
+  <div id="stage" aria-live="polite"></div>
+</div></main>
+
+<div class="toast" id="toast" role="status"></div>
+<canvas class="confetti" id="cf" aria-hidden="true"></canvas>
+
+<footer>
+  <div><a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#arise"/></svg><span>The<b>Andhra</b><em>Rise</em></span></a>
+    <p data-t="fP">The history of the Telugu lands, told on a map.</p>
+    <p data-t="fNote">Every question comes from a dated event in the site's atlas, with its source shown after you answer.</p><p>© 2026 TheAndhraRise</p></div>
+  <nav aria-label="Footer"><a data-nav="story" href="map.html">3D story</a><a data-nav="atlas" href="atlas.html">Atlas</a><a data-nav="amaravati" href="amaravati.html">Amaravati</a><a data-nav="born" href="born.html">Born in</a><a data-nav="quiz" href="quiz.html">Quiz</a><a data-nav="about" href="about.html">About</a></nav>
+</footer>
+
+<script src="nav.js"></script>
+<script>
+(function(){
+  var S = {te:{skip:'ప్రధాన భాగానికి వెళ్ళండి', kick:'రోజువారీ క్విజ్', h1:'ఆంధ్ర గురించి మీకెంత తెలుసు?',
+    lead:'తెలుగు నేల 2,000 ఏళ్ళ చరిత్ర నుంచి ఐదు ప్రశ్నలు. ప్రతి ఉదయం కొత్త క్విజ్, అందరికీ ఒకటే.',
+    fP:'తెలుగు నేల చరిత్ర, పటం మీద.', fNote:'ప్రతి ప్రశ్న ఈ సైట్ అట్లాస్‌లోని ఒక తేదీ ఉన్న సంఘటన నుంచి; సమాధానం తర్వాత ఆధారం కనిపిస్తుంది.',
+    title:'రోజువారీ క్విజ్ · TheAndhraRise'}};
+  var U = {
+    en:{qy:'Guess the year', qyQ:'In which year did this happen?', qc:'Who was chief minister?', qcQ:'Who was chief minister of Andhra Pradesh when this happened?',
+      qe:'Name the period', qeQ:'In which period of Andhra history did this happen?', qf:'Which came first?', qfQ:'Which of these happened first?',
+      ok:['Correct!','Spot on.','Right, well done.','Yes, that\'s it.','Exactly right.'], no:['Not quite.','Close, but no.','Not this time.','Good guess, but no.'],
+      ans:'The answer is {a}.', next:'Next question', finish:'See my score', src:'Source', atlas:'Read about this period →',
+      streak:'{n}-day streak', stk:'Streak', noStreak:'Start a streak today', played:'Played', best:'Best streak', avg:'Average score', today:'Today',
+      share:'Share score', wa:'WhatsApp', copy:'Copy result', copied:'Result copied', next2:'Next quiz in {t}',
+      bonus:'Play a bonus round', bonusL:'Bonus round (not counted)', again:'Another bonus round', review:'Today\'s answers', born:'What happened the year you were born? →',
+      verdict:['Keep exploring the atlas!','A start: the atlas has the stories.','Not bad at all.','Good knowledge!','Excellent!','Perfect score!'],
+      shareT:'TheAndhraRise daily quiz #{n}: {s}/5', streakT:'🔥 {n}-day streak', d:'Quiz #{n}', of:'{i} of 5', loading:'Loading today\'s quiz…'},
+    te:{qy:'సంవత్సరం చెప్పండి', qyQ:'ఇది ఏ సంవత్సరంలో జరిగింది?', qc:'ముఖ్యమంత్రి ఎవరు?', qcQ:'ఇది జరిగినప్పుడు ఆంధ్రప్రదేశ్ ముఖ్యమంత్రి ఎవరు?',
+      qe:'కాలం చెప్పండి', qeQ:'ఆంధ్ర చరిత్రలో ఏ కాలంలో ఇది జరిగింది?', qf:'ఏది ముందు?', qfQ:'వీటిలో ఏది ముందు జరిగింది?',
+      ok:['సరైన సమాధానం!','భలే!','కరెక్ట్, బాగుంది.','అవును, అదే.','సరిగ్గా చెప్పారు.'], no:['కాదు.','దగ్గరగా ఉంది, కానీ కాదు.','ఈసారి కాదు.','మంచి ప్రయత్నం, కానీ కాదు.'],
+      ans:'సమాధానం: {a}.', next:'తర్వాతి ప్రశ్న', finish:'నా స్కోరు చూపించు', src:'ఆధారం', atlas:'ఈ కాలం గురించి చదవండి →',
+      streak:'వరుసగా {n} రోజులు', stk:'వరుస', noStreak:'ఈరోజు నుంచి వరుస మొదలుపెట్టండి', played:'ఆడినవి', best:'ఎక్కువ వరుస', avg:'సగటు స్కోరు', today:'ఈరోజు',
+      share:'స్కోరు పంచుకోండి', wa:'వాట్సాప్', copy:'ఫలితం కాపీ', copied:'ఫలితం కాపీ అయింది', next2:'తర్వాతి క్విజ్ {t}లో',
+      bonus:'బోనస్ రౌండ్ ఆడండి', bonusL:'బోనస్ రౌండ్ (లెక్కలోకి రాదు)', again:'మరో బోనస్ రౌండ్', review:'ఈరోజు సమాధానాలు', born:'మీరు పుట్టిన ఏడాది ఏం జరిగింది? →',
+      verdict:['అట్లాస్ చదువుతూ ఉండండి!','మొదలు బాగుంది; కథలన్నీ అట్లాస్‌లో.','పర్వాలేదు.','మంచి జ్ఞానం!','అద్భుతం!','పూర్తి స్కోరు!'],
+      shareT:'TheAndhraRise రోజువారీ క్విజ్ #{n}: {s}/5', streakT:'🔥 వరుసగా {n} రోజులు', d:'క్విజ్ #{n}', of:'5లో {i}', loading:'ఈరోజు క్విజ్ వస్తోంది…'}};
+  var MON = {en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], te:['జనవరి','ఫిబ్రవరి','మార్చి','ఏప్రిల్','మే','జూన్','జులై','ఆగస్టు','సెప్టెంబరు','అక్టోబరు','నవంబరు','డిసెంబరు']};
+  var EN = {title: document.title}; document.querySelectorAll('[data-t]').forEach(function(el){ EN[el.getAttribute('data-t')] = el.innerHTML; }); S.en = EN;
+  var L = 'en'; try { L = localStorage.getItem('ap-lang') === 'te' ? 'te' : 'en'; } catch(e){}
+  var $ = function(id){ return document.getElementById(id); };
+  function u(k, o){ var s = U[L][k]; if (o) for (var x in o) s = s.split('{' + x + '}').join(o[x]); return s; }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function toast(t){ var el = $('toast'); el.textContent = t; el.classList.add('on'); clearTimeout(el._t); el._t = setTimeout(function(){ el.classList.remove('on'); }, 2000); }
+
+  // ---------- day number (India time): quiz #1 is 10 Dec 2026
+  var IST = new Date(Date.now() + 5.5 * 3600e3), DAYMS = 864e5;
+  var todayUTC = Date.UTC(IST.getUTCFullYear(), IST.getUTCMonth(), IST.getUTCDate());
+  var DAY = Math.floor((todayUTC - Date.UTC(2026, 11, 10)) / DAYMS);   // 0 on launch day
+  var NO = DAY + 1;
+
+  // ---------- saved progress
+  var ST = {days: {}, best: 0};
+  try { var raw = JSON.parse(localStorage.getItem('ap-quiz') || 'null'); if (raw && raw.days) ST = raw; } catch(e){}
+  function save(){ try { localStorage.setItem('ap-quiz', JSON.stringify(ST)); } catch(e){} }
+  function streak(){ var n = 0, d = DAY; if (!ST.days[d]) d--; while (ST.days[d]){ n++; d--; } return n; }
+
+  var Q = null, set = [], cur = 0, marks = [], bonus = false, picked = [];
+  function paint(){ var T = S[L]; document.documentElement.lang = L; document.title = T.title;
+    document.querySelectorAll('[data-t]').forEach(function(el){ var v = T[el.getAttribute('data-t')]; if (v != null) el.innerHTML = v; });
+    document.querySelectorAll('.lang button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-l') === L); });
+    head(); if (Q) (cur >= set.length ? done() : ask(true)); else $('stage').innerHTML = '<div class="qcard card">' + u('loading') + '</div>'; }
+  document.querySelector('.lang').addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b || b.getAttribute('data-l') === L) return; L = b.getAttribute('data-l'); try { localStorage.setItem('ap-lang', L); } catch(e){} paint(); });
+
+  function head(){
+    $('no').textContent = '· #' + NO;
+    var d = new Date(todayUTC); $('dt').textContent = d.getUTCDate() + ' ' + MON[L][d.getUTCMonth()] + ' ' + d.getUTCFullYear();
+    var s = streak(); $('sk').textContent = s ? '🔥 ' + u('streak', {n: s}) : u('noStreak');
+    $('bn').style.display = bonus ? '' : 'none'; $('bn').textContent = u('bonusL');
+    $('dots').innerHTML = [0, 1, 2, 3, 4].map(function(i){ return '<i class="' + (marks[i] === 1 ? 'ok' : marks[i] === 0 ? 'no' : i === cur ? 'cur' : '') + '"></i>'; }).join('');
+  }
+
+  // ---------- today's five: period, year, chief minister, which-first, year
+  function daily(n){ var q = Q.q;
+    return [q.e[n % q.e.length], q.y[(2 * n) % q.y.length], q.c[n % q.c.length], q.f[n % q.f.length], q.y[(2 * n + 1) % q.y.length]]; }
+  function random(){ var q = Q.q, r = function(a){ return a[Math.floor(Math.random() * a.length)]; };
+    return [r(q.e), r(q.y), r(q.c), r(q.f), r(q.y)]; }
+
+  fetch('data/quiz.json').then(function(r){ return r.json(); }).then(function(d){
+    Q = d; set = daily(DAY);
+    var t = ST.days[DAY];
+    if (t){ marks = t.m.slice(); picked = (t.p || []).slice(); cur = 5; }
+    paint();
+  });
+
+  function qtype(q){ return {y: ['qy', 'qyQ'], c: ['qc', 'qcQ'], e: ['qe', 'qeQ'], f: ['qf', 'qfQ']}[q.t]; }
+  function txt(o){ return L === 'te' ? o[1] : o[0]; }
+
+  function ask(repaint){
+    var q = set[cur], tt = qtype(q), K = ['A', 'B', 'C', 'D'];
+    var body = q.t === 'f' ? '' : '<h2><q>' + esc(L === 'te' ? q.te : q.en) + '</q></h2>';
+    var cls = q.t === 'y' ? 'grid' : q.t === 'f' ? 'two' : '';
+    var h = '<div class="qcard card' + (repaint ? '' : ' fade') + '" id="qc"><div class="qt">' + u(tt[0]) + ' · ' + u('of', {i: cur + 1}) + '</div>' +
+      (q.t === 'f' ? '<h2>' + u('qfQ') + '</h2>' : '<p style="margin:6px 0 0;color:var(--ink2)">' + u(tt[1]) + '</p>' + body) +
+      '<div class="opts ' + cls + '">' + q.o.map(function(o, i){ return '<button class="opt" type="button" data-i="' + i + '"><span class="k">' + K[i] + '</span><span>' + esc(txt(o)) + '</span></button>'; }).join('') + '</div>' +
+      '<div class="explain" id="ex"></div><button class="btn next" type="button" id="nx">' + (cur === 4 ? u('finish') : u('next')) + ' →</button></div>';
+    $('stage').innerHTML = h; head();
+    if (!repaint) requestAnimationFrame(function(){ $('qc').classList.add('in'); });
+    document.querySelectorAll('.opt').forEach(function(b){ b.onclick = function(){ answer(+b.getAttribute('data-i')); }; });
+    $('nx').onclick = function(){ cur++; if (cur >= 5) finish(); else ask(); };
+    if (picked[cur] != null) answer(picked[cur], true);
+  }
+
+  function answer(i, silent){
+    var q = set[cur], right = i === q.a, bs = document.querySelectorAll('.opt');
+    if (bs[0].disabled) return;
+    bs.forEach(function(b, j){ b.disabled = true; if (j === q.a) b.classList.add('ok'); else if (j === i) b.classList.add('no'); else b.classList.add('dim');
+      if (q.t === 'f') b.insertAdjacentHTML('beforeend', ''); });
+    if (q.t === 'f') bs.forEach(function(b, j){ b.querySelector('span:last-child').insertAdjacentHTML('beforeend', '<small>' + esc(q.d[j]) + '</small>'); });
+    marks[cur] = right ? 1 : 0; picked[cur] = i;
+    var pool = right ? U[L].ok : U[L].no, v = pool[(NO + cur) % pool.length];
+    var s = q.src, ex = '<b class="v">' + v + '</b>';
+    if (q.t !== 'f') ex += (right ? '' : u('ans', {a: esc(txt(q.o[q.a]))}) + ' ') + '<b>' + esc(q.l) + ':</b> ' + esc(L === 'te' ? q.te : q.en);
+    else ex += esc(txt(q.o[q.a])) + ' (' + esc(q.d[q.a]) + ') · ' + esc(txt(q.o[1 - q.a])) + ' (' + esc(q.d[1 - q.a]) + ')';
+    ex += '<span class="src">' + (s ? u('src') + ': <a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + esc(s[0]) + '</a> · ' : '') + '<a href="atlas.html#' + q.e + '">' + u('atlas') + '</a></span>';
+    $('ex').innerHTML = ex; $('ex').classList.add('on'); $('nx').classList.add('on');
+    if (!silent){ $('qc').classList.add(right ? 'pop' : 'shake'); if (navigator.vibrate && !right) try { navigator.vibrate(60); } catch(e){} }
+    head();
+    if (!silent) setTimeout(function(){ $('nx').focus({preventScroll: true}); }, 50);
+  }
+
+  function finish(){
+    if (!bonus && !ST.days[DAY]){ ST.days[DAY] = {m: marks.slice(), p: picked.slice()}; var s = streak(); if (s > (ST.best || 0)) ST.best = s; save(); }
+    done(true);
+  }
+  function grid(m){ return m.map(function(x){ return x ? '🟩' : '🟥'; }).join(''); }
+  function done(fresh){
+    var score = marks.reduce(function(a, b){ return a + (b || 0); }, 0), days = Object.keys(ST.days);
+    var avg = days.length ? (days.reduce(function(a, k){ return a + ST.days[k].m.reduce(function(x, y){ return x + y; }, 0); }, 0) / days.length).toFixed(1) : '–';
+    var h = '<div class="done card fade" id="dn"><div class="qt" style="color:var(--gold);font-weight:600">' + (bonus ? u('bonusL') : u('d', {n: NO})) + '</div>' +
+      '<div class="score">' + score + '/5</div><div class="grid">' + grid(marks) + '</div><p style="margin:4px 0 0;font-size:19px;font-weight:600">' + U[L].verdict[score] + '</p>' +
+      (bonus ? '' : '<div class="stk"><div><b>' + streak() + '</b><span>🔥 ' + u('stk') + '</span></div><div><b>' + days.length + '</b><span>' + u('played') + '</span></div><div><b>' + (ST.best || 0) + '</b><span>' + u('best') + '</span></div><div><b>' + avg + '</b><span>' + u('avg') + '</span></div></div>') +
+      '<div class="btns">' + (bonus ? '' : '<button class="btn" type="button" id="sh">' + u('share') + '</button><a class="btn wa" id="wa" target="_blank" rel="noopener">' + u('wa') + '</a><button class="btn ghost" type="button" id="cp">' + u('copy') + '</button>') +
+      '<button class="btn ghost" type="button" id="bo">' + (bonus ? u('again') : u('bonus')) + '</button></div>' +
+      '<div class="cd" id="cd"></div>' +
+      '<ol class="review">' + set.map(function(q, i){ var t = q.t === 'f' ? txt(q.o[q.a]) + ' (' + q.d[q.a] + ')' : (L === 'te' ? q.te : q.en) + ' → ' + txt(q.o[q.a]);
+        return '<li>' + (marks[i] ? '🟩' : '🟥') + ' ' + esc(t) + '</li>'; }).join('') + '</ol>' +
+      '<p style="margin-top:18px"><a class="tlink" href="born.html">' + u('born') + '</a></p></div>';
+    $('stage').innerHTML = h; head();
+    requestAnimationFrame(function(){ $('dn').classList.add('in'); });
+    var url = 'https://theandhrarise.com/quiz.html', st = streak();
+    var share = u('shareT', {n: NO, s: score}) + '\n' + grid(marks) + (st > 1 ? '\n' + u('streakT', {n: st}) : '') + '\n' + url;
+    if (!bonus){
+      $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(share);
+      $('sh').onclick = function(){ if (navigator.share) navigator.share({text: share}).catch(function(){}); else cp(share); };
+      $('cp').onclick = function(){ cp(share); };
+    }
+    $('bo').onclick = function(){ bonus = true; set = random(); cur = 0; marks = []; picked = []; ask(); window.scrollTo({top: $('stage').offsetTop - 120, behavior: 'smooth'}); };
+    tick(); if (fresh && score === 5) confetti();
+  }
+  function cp(t){ (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function(){ toast(u('copied')); }, function(){ prompt('', t); }); }
+  function tick(){ var el = $('cd'); if (!el) return; var ms = todayUTC + DAYMS - (Date.now() + 5.5 * 3600e3);
+    if (ms <= 0){ location.reload(); return; }
+    var hh = Math.floor(ms / 3600e3), mm = Math.floor(ms / 60e3) % 60, ss = Math.floor(ms / 1e3) % 60;
+    el.textContent = u('next2', {t: hh + ':' + ('0' + mm).slice(-2) + ':' + ('0' + ss).slice(-2)}); clearTimeout(tick._t); tick._t = setTimeout(tick, 1000); }
+
+  document.addEventListener('keydown', function(e){ if (e.target.closest('input,textarea') || e.metaKey || e.ctrlKey) return;
+    var k = e.key.toUpperCase(), i = ['1', '2', '3', '4'].indexOf(k); if (i < 0) i = ['A', 'B', 'C', 'D'].indexOf(k);
+    var b = document.querySelectorAll('.opt')[i]; if (b && !b.disabled){ b.click(); e.preventDefault(); } });
+
+  function confetti(){ if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var cv = $('cf'), c = cv.getContext('2d'), W = cv.width = innerWidth, H = cv.height = innerHeight, P = [], cols = ['#D9A441', '#C2593B', '#5E8C7A', '#6FA8C4', '#1F3A40'];
+    for (var i = 0; i < 140; i++) P.push({x: W / 2 + (Math.random() - .5) * 200, y: H * .35, vx: (Math.random() - .5) * 14, vy: -Math.random() * 14 - 4, r: Math.random() * 6 + 4, c: cols[i % 5], a: Math.random() * 6});
+    var t0 = performance.now();
+    (function f(t){ c.clearRect(0, 0, W, H); var k = (t - t0) / 1000;
+      P.forEach(function(p){ p.vy += .35; p.x += p.vx; p.y += p.vy; p.a += .1; c.save(); c.translate(p.x, p.y); c.rotate(p.a); c.fillStyle = p.c; c.fillRect(-p.r / 2, -p.r / 4, p.r, p.r / 2); c.restore(); });
+      if (k < 3) requestAnimationFrame(f); else c.clearRect(0, 0, W, H); })(t0); }
+
+  paint();
+})();
+</script>
+</body>
+</html>
