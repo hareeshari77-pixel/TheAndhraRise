@@ -1,0 +1,38 @@
+{
+ "note": "Status board on amaravati.html. Update values, labels and the as-of notes when official figures change.",
+ "target": "2028-08-31",
+ "cards": [
+  {
+   "v": "97",
+   "v_te": "97",
+   "l": "of 119 major projects started; 4 finished",
+   "l_te": "119 పెద్ద ప్రాజెక్టుల్లో మొదలైనవి; 4 పూర్తి",
+   "n": "13 Sep 2026",
+   "n_te": "13 సెప్టెం 2026"
+  },
+  {
+   "v": "₹12,731 cr",
+   "v_te": "₹12,731 కోట్లు",
+   "l": "spent on capital works since June 2024",
+   "l_te": "జూన్ 2024 నుంచి రాజధాని పనులపై ఖర్చు",
+   "n": "13 Sep 2026",
+   "n_te": "13 సెప్టెం 2026"
+  },
+  {
+   "v": "35,057",
+   "v_te": "35,057",
+   "l": "acres pooled from farmers",
+   "l_te": "రైతుల నుంచి సమీకరించిన ఎకరాలు",
+   "n": "63,347 of 70,876 plots registered, Jun 2026",
+   "n_te": "70,876లో 63,347 ప్లాట్ల రిజిస్ట్రేషన్, జూన్ 2026"
+  },
+  {
+   "v": "$340m",
+   "v_te": "$340m",
+   "l": "of the World Bank’s $800 million paid out",
+   "l_te": "ప్రపంచ బ్యాంకు 800 మిలియన్ డాలర్లలో విడుదలైనది",
+   "n": "Apr 2026; ADB adds $788.8 million",
+   "n_te": "ఏప్రి 2026; ఏడీబీ మరో 788.8 మిలియన్ డాలర్లు"
+  }
+ ]
+}

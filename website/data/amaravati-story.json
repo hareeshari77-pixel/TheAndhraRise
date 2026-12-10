@@ -1,0 +1,623 @@
+{
+ "note": "Scroll story chapters. 'y' is the scene year (decimal) shown on the 3D city. 'cam' is [target x, target z, distance, height, angle-degrees] in plan pixels (15.24 m). 'log' lists [date, who] keys of entries in data/amaravati.json shown with their sources.",
+ "chapters": [
+  {
+   "id": "open",
+   "y": 2014.0,
+   "cam": [
+    936,
+    640,
+    1500,
+    820,
+    -20
+   ],
+   "k": "2,000 years · 1 capital",
+   "k_te": "2,000 ఏళ్ళు · ఒక రాజధాని",
+   "h": "Amaravati",
+   "h_te": "అమరావతి",
+   "p": [
+    "A capital city drawn on paddy fields beside the Krishna. This is its story so far, told on the land itself: scroll to move through time."
+   ],
+   "p_te": [
+    "కృష్ణ ఒడ్డున వరి పొలాలపై గీసిన రాజధాని నగరం. ఇప్పటి వరకు దాని కథను నేలపైనే చెబుతున్నాం: కాలంలో ముందుకు వెళ్ళడానికి స్క్రోల్ చేయండి."
+   ],
+   "log": [],
+   "lay": "hero"
+  },
+  {
+   "id": "name",
+   "y": 2014.05,
+   "cam": [
+    300,
+    260,
+    900,
+    520,
+    -55
+   ],
+   "k": "2nd century BCE onward",
+   "k_te": "క్రీ.పూ. 2వ శతాబ్దం నుంచి",
+   "h": "A borrowed name",
+   "h_te": "అరువు తెచ్చుకున్న పేరు",
+   "p": [
+    "Upriver stands the old Amaravati: Dhanyakataka, a Satavahana-era city with one of India's great Buddhist stupas. Its carved marbles now sit in Chennai and London.",
+    "In April 2015 the new capital took its name."
+   ],
+   "p_te": [
+    "నదికి ఎగువన పాత అమరావతి ఉంది: శాతవాహనుల కాలం నాటి ధాన్యకటకం, భారతదేశంలోని గొప్ప బౌద్ధ స్తూపాల్లో ఒకటి అక్కడ ఉండేది. దాని శిల్పాలు ఇప్పుడు చెన్నై, లండన్‌లలో ఉన్నాయి.",
+    "ఏప్రిల్ 2015లో కొత్త రాజధానికి ఆ పేరు పెట్టారు."
+   ],
+   "log": [
+    [
+     "2015-04-01",
+     "AP govt"
+    ]
+   ],
+   "lay": "left"
+  },
+  {
+   "id": "split",
+   "y": 2014.42,
+   "cam": [
+    936,
+    640,
+    1350,
+    760,
+    -10
+   ],
+   "k": "2 June 2014",
+   "k_te": "2 జూన్ 2014",
+   "h": "A state without a capital",
+   "h_te": "రాజధాని లేని రాష్ట్రం",
+   "p": [
+    "Telangana is formed. Hyderabad stays a shared capital for up to ten years, and the rest of Andhra Pradesh must build a new one from nothing."
+   ],
+   "p_te": [
+    "తెలంగాణ ఏర్పడింది. హైదరాబాదు పది ఏళ్ళ వరకు ఉమ్మడి రాజధానిగా ఉంటుంది; మిగిలిన ఆంధ్రప్రదేశ్ కొత్త రాజధానిని శూన్యం నుంచి కట్టుకోవాలి."
+   ],
+   "log": [
+    [
+     "2014-06-02",
+     "Centre"
+    ],
+    [
+     "2014-08-29",
+     "Centre"
+    ]
+   ],
+   "lay": "right"
+  },
+  {
+   "id": "chosen",
+   "y": 2014.68,
+   "cam": [
+    900,
+    600,
+    1050,
+    640,
+    5
+   ],
+   "k": "4 September 2014",
+   "k_te": "4 సెప్టెంబరు 2014",
+   "h": "Around Vijayawada",
+   "h_te": "విజయవాడ చుట్టూ",
+   "p": [
+    "Chief Minister Naidu tells the Assembly the capital will be a single city near Vijayawada, on land pooled from farmers. The opposition objects to how it was decided."
+   ],
+   "p_te": [
+    "రాజధాని విజయవాడ దగ్గర ఒకే నగరంగా, రైతుల నుంచి సమీకరించిన భూమిలో ఉంటుందని ముఖ్యమంత్రి నాయుడు అసెంబ్లీలో ప్రకటించారు. నిర్ణయం తీసుకున్న తీరుపై ప్రతిపక్షం అభ్యంతరం చెప్పింది."
+   ],
+   "log": [
+    [
+     "2014-09-04",
+     "TDP"
+    ],
+    [
+     "2014-09-04",
+     "YSRCP"
+    ]
+   ],
+   "lay": "left",
+   "stat": {
+    "v": 29,
+    "s": "villages in the capital city",
+    "s_te": "రాజధాని నగరంలోని గ్రామాలు"
+   }
+  },
+  {
+   "id": "pool",
+   "y": 2015.2,
+   "cam": [
+    930,
+    660,
+    880,
+    560,
+    25
+   ],
+   "k": "2015",
+   "k_te": "2015",
+   "h": "29 villages, one pool of land",
+   "h_te": "29 గ్రామాలు, ఒకే భూసమీకరణ",
+   "p": [
+    "Farmers in 29 villages pool about 34,000 acres. Instead of cash they are promised developed plots back, a yearly payment and other benefits."
+   ],
+   "p_te": [
+    "29 గ్రామాల రైతులు సుమారు 34,000 ఎకరాలు సమీకరణకు ఇచ్చారు. నగదుకు బదులు అభివృద్ధి చేసిన ప్లాట్లు, వార్షిక చెల్లింపు, ఇతర ప్రయోజనాలు ఇస్తామని హామీ ఇచ్చారు."
+   ],
+   "log": [
+    [
+     "2014-12-30",
+     "AP govt"
+    ],
+    [
+     "2015-01-01",
+     "AP govt"
+    ]
+   ],
+   "lay": "right",
+   "stat": {
+    "v": 34000,
+    "s": "acres pooled by farmers",
+    "s_te": "రైతులు సమీకరణకు ఇచ్చిన ఎకరాలు"
+   }
+  },
+  {
+   "id": "stone",
+   "y": 2015.81,
+   "cam": [
+    948,
+    470,
+    420,
+    260,
+    30
+   ],
+   "pin": [
+    948,
+    470
+   ],
+   "k": "22 October 2015",
+   "k_te": "22 అక్టోబరు 2015",
+   "h": "The foundation stone",
+   "h_te": "శంకుస్థాపన",
+   "p": [
+    "Prime Minister Modi lays the foundation stone at Uddandarayunipalem. Opposition leader Jagan stays away."
+   ],
+   "p_te": [
+    "ప్రధాని మోదీ ఉద్దండరాయునిపాలెంలో శంకుస్థాపన చేశారు. ప్రతిపక్ష నేత జగన్ హాజరు కాలేదు."
+   ],
+   "log": [
+    [
+     "2015-10-22",
+     "Centre"
+    ],
+    [
+     "2015-10-15",
+     "YSRCP"
+    ]
+   ],
+   "lay": "statement",
+   "stat": {
+    "v": 217,
+    "s": "sq km of city planned",
+    "s_te": "చ.కి.మీ. నగర ప్రణాళిక"
+   }
+  },
+  {
+   "id": "plan",
+   "y": 2017.2,
+   "cam": [
+    880,
+    600,
+    760,
+    520,
+    -15
+   ],
+   "k": "2016 – 2017",
+   "k_te": "2016 – 2017",
+   "h": "The plan appears",
+   "h_te": "ప్రణాళిక రూపుదిద్దుకుంది",
+   "p": [
+    "Singapore's master plan divides 217 sq km into zones for homes, business, government, parks and water. An interim Secretariat opens at Velagapudi, and the Legislature first meets there in March 2017."
+   ],
+   "p_te": [
+    "సింగపూర్ మాస్టర్ ప్లాన్ 217 చ.కి.మీ.ను నివాసం, వ్యాపారం, ప్రభుత్వం, పార్కులు, జలాల జోన్లుగా విభజించింది. వెలగపూడిలో తాత్కాలిక సచివాలయం మొదలైంది; మార్చి 2017లో శాసనసభ తొలిసారి అక్కడ సమావేశమైంది."
+   ],
+   "log": [
+    [
+     "2016-10-03",
+     "AP govt"
+    ],
+    [
+     "2017-03-06",
+     "AP govt"
+    ],
+    [
+     "2017-11-17",
+     "NGT"
+    ]
+   ],
+   "lay": "left"
+  },
+  {
+   "id": "design",
+   "y": 2018.95,
+   "cam": [
+    745,
+    610,
+    230,
+    140,
+    25
+   ],
+   "k": "2018",
+   "k_te": "2018",
+   "h": "Foster's government complex",
+   "h_te": "ఫాస్టర్ ప్రభుత్వ సముదాయం",
+   "p": [
+    "Foster + Partners designs the heart of the city: an Assembly in a lake with a 250 m tower, a High Court with a stupa-like stepped roof, and Secretariat towers. Housing towers for officials and MLAs rise, and the towers' rafts are poured in December."
+   ],
+   "p_te": [
+    "ఫాస్టర్ + పార్ట్‌నర్స్ నగర హృదయాన్ని రూపొందించింది: సరస్సులో 250 మీ. టవర్‌తో శాసనసభ, స్తూపం వంటి మెట్ల పైకప్పుతో హైకోర్టు, సచివాలయ టవర్లు. అధికారులు, ఎమ్మెల్యేల గృహ టవర్లు పైకి లేచాయి; డిసెంబరులో టవర్ల పునాదులు పోశారు."
+   ],
+   "log": [
+    [
+     "2018-08-14",
+     "APCRDA"
+    ],
+    [
+     "2018-12-27",
+     "AP govt"
+    ]
+   ],
+   "ghost": true,
+   "lay": "right"
+  },
+  {
+   "id": "court",
+   "y": 2019.12,
+   "cam": [
+    712,
+    692,
+    170,
+    100,
+    -30
+   ],
+   "k": "3 February 2019",
+   "k_te": "3 ఫిబ్రవరి 2019",
+   "h": "A High Court for Amaravati",
+   "h_te": "అమరావతికి హైకోర్టు",
+   "p": [
+    "The Chief Justice of India opens the High Court building at Nelapadu. It still works from there today."
+   ],
+   "p_te": [
+    "భారత ప్రధాన న్యాయమూర్తి నేలపాడులో హైకోర్టు భవనాన్ని ప్రారంభించారు. ఈ రోజుకీ అది అక్కడి నుంచే పనిచేస్తోంది."
+   ],
+   "log": [
+    [
+     "2019-02-03",
+     "High Court"
+    ]
+   ],
+   "lay": "left"
+  },
+  {
+   "id": "turn",
+   "y": 2019.6,
+   "cam": [
+    800,
+    560,
+    700,
+    480,
+    -5
+   ],
+   "k": "May – November 2019",
+   "k_te": "మే – నవంబరు 2019",
+   "h": "Power changes hands",
+   "h_te": "అధికార మార్పు",
+   "p": [
+    "The YSRCP wins 151 of 175 seats and Jagan becomes chief minister. Ministers question building in a flood-prone area; the World Bank loan is dropped and the Singapore start-up project is closed."
+   ],
+   "p_te": [
+    "వైఎస్ఆర్‌సీపీ 175లో 151 సీట్లు గెలిచింది, జగన్ ముఖ్యమంత్రి అయ్యారు. వరద ముంపు ప్రాంతంలో నిర్మాణంపై మంత్రులు ప్రశ్నలు లేవనెత్తారు; ప్రపంచ బ్యాంకు రుణం ఆగింది, సింగపూర్ స్టార్టప్ ప్రాజెక్టు మూతపడింది."
+   ],
+   "log": [
+    [
+     "2019-05-23",
+     "Election"
+    ],
+    [
+     "2019-08-20",
+     "YSRCP"
+    ],
+    [
+     "2019-07-18",
+     "World Bank"
+    ],
+    [
+     "2019-11-11",
+     "YSRCP"
+    ]
+   ],
+   "lay": "right",
+   "stat": {
+    "v": 151,
+    "s": "of 175 seats won by YSRCP",
+    "s_te": "175లో వైఎస్ఆర్‌సీపీ గెలిచిన సీట్లు"
+   }
+  },
+  {
+   "id": "three",
+   "y": 2020.05,
+   "cam": [
+    930,
+    610,
+    560,
+    330,
+    40
+   ],
+   "k": "17 December 2019",
+   "k_te": "17 డిసెంబరు 2019",
+   "h": "Three capitals",
+   "h_te": "మూడు రాజధానులు",
+   "p": [
+    "Jagan proposes three capitals: executive in Visakhapatnam, legislative in Amaravati, judicial in Kurnool. The next day, farmers in the capital villages start a protest that will last 1,631 days."
+   ],
+   "p_te": [
+    "విశాఖపట్నంలో కార్యనిర్వాహక, అమరావతిలో శాసన, కర్నూలులో న్యాయ రాజధానులు అని జగన్ ప్రతిపాదించారు. మరుసటి రోజు రాజధాని గ్రామాల రైతులు నిరసన మొదలుపెట్టారు; అది 1,631 రోజులు సాగింది."
+   ],
+   "log": [
+    [
+     "2019-12-17",
+     "YSRCP"
+    ],
+    [
+     "2019-12-18",
+     "Farmers"
+    ]
+   ],
+   "protest": true,
+   "lay": "statement",
+   "stat": {
+    "v": 1631,
+    "s": "days the farmers’ protest would last",
+    "s_te": "రోజుల పాటు సాగిన రైతుల నిరసన"
+   }
+  },
+  {
+   "id": "courts",
+   "y": 2022.4,
+   "cam": [
+    760,
+    600,
+    520,
+    300,
+    -40
+   ],
+   "k": "2020 – 2022",
+   "k_te": "2020 – 2022",
+   "h": "Laws, courts and a long walk",
+   "h_te": "చట్టాలు, కోర్టులు, సుదీర్ఘ పాదయాత్ర",
+   "p": [
+    "The three-capitals law is signed, stopped by the High Court, then withdrawn. In March 2022 the High Court orders the state to build Amaravati; the Supreme Court later stays its deadlines. On the ground, work stops and the sites turn green."
+   ],
+   "p_te": [
+    "మూడు రాజధానుల చట్టంపై సంతకం జరిగింది, హైకోర్టు యథాతథ స్థితి ఆదేశించింది, తర్వాత చట్టం ఉపసంహరించారు. మార్చి 2022లో అమరావతిని నిర్మించాలని హైకోర్టు ఆదేశించింది; తర్వాత సుప్రీంకోర్టు గడువులపై స్టే ఇచ్చింది. నేలపై పనులు ఆగి, నిర్మాణ స్థలాలు పచ్చగా మారాయి."
+   ],
+   "log": [
+    [
+     "2020-07-31",
+     "Governor"
+    ],
+    [
+     "2020-08-04",
+     "High Court"
+    ],
+    [
+     "2021-11-01",
+     "Farmers"
+    ],
+    [
+     "2021-11-22",
+     "AP govt"
+    ],
+    [
+     "2022-03-03",
+     "High Court"
+    ],
+    [
+     "2022-03-24",
+     "YSRCP"
+    ],
+    [
+     "2022-11-28",
+     "Supreme Court"
+    ]
+   ],
+   "protest": true,
+   "lay": "left"
+  },
+  {
+   "id": "vizag",
+   "y": 2023.5,
+   "cam": [
+    1180,
+    650,
+    520,
+    320,
+    10
+   ],
+   "pin": [
+    1202,
+    659
+   ],
+   "k": "2023",
+   "k_te": "2023",
+   "h": "Visakhapatnam, says the government",
+   "h_te": "విశాఖపట్నమే అన్న ప్రభుత్వం",
+   "p": [
+    "Jagan tells investors Visakhapatnam will be the capital. In the capital area, his government hands house sites to 50,793 poor families."
+   ],
+   "p_te": [
+    "విశాఖపట్నమే రాజధాని అని జగన్ పెట్టుబడిదారులకు చెప్పారు. రాజధాని ప్రాంతంలో ఆయన ప్రభుత్వం 50,793 పేద కుటుంబాలకు ఇంటి స్థలాలు ఇచ్చింది."
+   ],
+   "log": [
+    [
+     "2023-01-31",
+     "YSRCP"
+    ],
+    [
+     "2023-05-26",
+     "YSRCP"
+    ]
+   ],
+   "protest": true,
+   "lay": "right",
+   "stat": {
+    "v": 50793,
+    "s": "families given house sites (R5 zone)",
+    "s_te": "ఇంటి స్థలాలు పొందిన కుటుంబాలు (R5 జోన్)"
+   }
+  },
+  {
+   "id": "return",
+   "y": 2024.55,
+   "cam": [
+    800,
+    600,
+    620,
+    380,
+    -25
+   ],
+   "k": "June 2024",
+   "k_te": "జూన్ 2024",
+   "h": "The protest ends",
+   "h_te": "నిరసన ముగిసింది",
+   "p": [
+    "The TDP, Jana Sena and BJP alliance wins 164 of 175 seats. As Naidu is sworn in, the farmers take down their camps after 1,631 days. Machines start clearing the jungle."
+   ],
+   "p_te": [
+    "టీడీపీ–జనసేన–బీజేపీ కూటమి 175లో 164 సీట్లు గెలిచింది. నాయుడు ప్రమాణ స్వీకారం చేసిన రోజు రైతులు 1,631 రోజుల తర్వాత శిబిరాలు తొలగించారు. యంత్రాలు అడవిని తొలగించడం మొదలుపెట్టాయి."
+   ],
+   "log": [
+    [
+     "2024-06-04",
+     "Election"
+    ],
+    [
+     "2024-06-12",
+     "Farmers"
+    ]
+   ],
+   "lay": "statement",
+   "stat": {
+    "v": 164,
+    "s": "of 175 seats won by the alliance",
+    "s_te": "175లో కూటమి గెలిచిన సీట్లు"
+   }
+  },
+  {
+   "id": "restart",
+   "y": 2025.55,
+   "cam": [
+    752,
+    600,
+    260,
+    150,
+    40
+   ],
+   "k": "2024 – 2025",
+   "k_te": "2024 – 2025",
+   "h": "Money, cranes, restart",
+   "h_te": "నిధులు, క్రేన్లు, పునఃప్రారంభం",
+   "p": [
+    "The World Bank and ADB back a $1.78 billion first phase. On 2 May 2025 Modi relaunches the capital with 74 projects, including the Assembly, High Court and Secretariat towers."
+   ],
+   "p_te": [
+    "ప్రపంచ బ్యాంకు, ఏడీబీ 1.78 బిలియన్ డాలర్ల మొదటి దశకు మద్దతిచ్చాయి. 2 మే 2025న మోదీ అసెంబ్లీ, హైకోర్టు, సచివాలయ టవర్లు సహా 74 ప్రాజెక్టులతో రాజధానిని పునఃప్రారంభించారు."
+   ],
+   "log": [
+    [
+     "2024-12-19",
+     "World Bank"
+    ],
+    [
+     "2025-05-02",
+     "Centre"
+    ],
+    [
+     "2025-10-13",
+     "TDP"
+    ]
+   ],
+   "lay": "right",
+   "stat": {
+    "v": 74,
+    "s": "projects relaunched on 2 May 2025",
+    "s_te": "2 మే 2025న పునఃప్రారంభించిన ప్రాజెక్టులు"
+   }
+  },
+  {
+   "id": "law",
+   "y": 2026.92,
+   "cam": [
+    752,
+    572,
+    160,
+    92,
+    30
+   ],
+   "k": "6 April 2026 · today",
+   "k_te": "6 ఏప్రిల్ 2026 · నేడు",
+   "h": "Capital by law",
+   "h_te": "చట్టప్రకారం రాజధాని",
+   "p": [
+    "Parliament amends the Reorganisation Act and the President signs it: Amaravati is the capital in law. The MLA quarters are finished, the Secretariat towers' steel is rising and the High Court and Assembly are under way."
+   ],
+   "p_te": [
+    "పార్లమెంటు పునర్వ్యవస్థీకరణ చట్టాన్ని సవరించింది, రాష్ట్రపతి సంతకం చేశారు: అమరావతి చట్టప్రకారం రాజధాని. ఎమ్మెల్యే క్వార్టర్లు పూర్తయ్యాయి, సచివాలయ టవర్ల ఉక్కు నిర్మాణం పైకి లేస్తోంది, హైకోర్టు, అసెంబ్లీ పనులు సాగుతున్నాయి."
+   ],
+   "log": [
+    [
+     "2026-04-06",
+     "Centre"
+    ],
+    [
+     "2026-09-13",
+     "AP govt"
+    ],
+    [
+     "2026-05-21",
+     "YSRCP"
+    ]
+   ],
+   "status": true,
+   "lay": "statement",
+   "stat": {
+    "v": 97,
+    "s": "of 119 major projects started (Sep 2026)",
+    "s_te": "119 పెద్ద ప్రాజెక్టుల్లో మొదలైనవి (సెప్టెం 2026)"
+   }
+  },
+  {
+   "id": "future",
+   "y": 2035.0,
+   "cam": [
+    860,
+    620,
+    1150,
+    560,
+    -35
+   ],
+   "k": "If built as planned",
+   "k_te": "ప్రణాళిక ప్రకారం కడితే",
+   "h": "The city on paper",
+   "h_te": "కాగితంపై నగరం",
+   "p": [
+    "The government's target for the first phase is August 2028. This is the whole 2016 plan, built out: shapes and heights are our illustration of what each zone allows."
+   ],
+   "p_te": [
+    "మొదటి దశకు ప్రభుత్వ లక్ష్యం ఆగస్టు 2028. ఇది పూర్తిగా కట్టిన 2016 ప్రణాళిక: ఆకారాలు, ఎత్తులు ప్రతి జోన్ అనుమతించే దాని ఆధారంగా మా ఊహాచిత్రం."
+   ],
+   "log": [],
+   "lay": "left"
+  }
+ ]
+}

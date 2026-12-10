@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andhra Pradesh through the ages · TheAndhraRise</title>
+<meta name="description" content="Pick any of 22 periods of Andhra Pradesh and Telangana history to see who ruled, their rivals, the places and 795 dated events, in English and Telugu.">
+<link rel="canonical" href="https://theandhrarise.com/atlas.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="TheAndhraRise">
+<meta property="og:title" content="Andhra Pradesh through the ages · TheAndhraRise"><meta property="og:description" content="Pick any of 22 periods of Andhra Pradesh and Telangana history to see who ruled, their rivals, the places and 795 dated events, in English and Telugu.">
+<meta property="og:url" content="https://theandhrarise.com/atlas.html"><meta property="og:image" content="https://theandhrarise.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN"><meta property="og:locale:alternate" content="te_IN"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Andhra Pradesh Through Time · ఆంధ్రప్రదేశ్ చరిత్ర">
+<meta property="og:description" content="Who ruled the Telugu lands in every age, on a map, with 560 dated events. English and Telugu.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F7F2E8">
+
+<link rel="preload" href="fonts/HindGuntur-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Hind Guntur";src:url(fonts/HindGuntur-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Hind Guntur";src:url(fonts/HindGuntur-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Hind Guntur";src:url(fonts/HindGuntur-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Hind Guntur";src:url(fonts/HindGuntur-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+/* VOICE: a calm museum atlas: plain words, one topic at a time, nothing shouting
+   IDEA: a Kalamkari cloth from Machilipatnam: dyed fields of madder, indigo and turmeric drawn with a dark kalam line
+   PICTURE: the dyed map of south India, recoloured by who ruled each region, beside an illustrated period card
+   COLOUR and TYPE: madder header, indigo accents, turmeric highlights on warm white; Hind Guntur for both English and Telugu
+   LAYOUT: slim header; left sidebar of periods; map in the middle; reading panel with tabs on the right; timeline below */
+:root{color-scheme:light;
+--bg:light-dark(#F7F2E8,#14110f);--ink:light-dark(#1F3A40,#efe8de);--mute:light-dark(#5E6E6C,#ada193);
+--line:light-dark(#E6DDCC,#332c26);--card:light-dark(#ffffff,#1c1815);--soft:light-dark(#EFE7D8,#1f1a16);
+--mad:#1F3A40;--madInk:#FBF6EC;--ind:light-dark(#2C5A63,#a9bfdf);--tur:#D9A441;--when:light-dark(#A9472C,#f19a8e);
+--sea:light-dark(#e6edf2,#17202a);--kalam:light-dark(#2a211b,#0d0b09);--hd:48px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--hd) + 12px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Hind Guntur",system-ui,sans-serif;overflow-x:clip}
+:lang(te) body,body:lang(te){line-height:1.6}
+html:lang(te) .side small,html:lang(te) .note,html:lang(te) .legend,html:lang(te) .tl .meta,html:lang(te) .hero figcaption,html:lang(te) dl.facts dt,html:lang(te) .seat .lab,html:lang(te) .keys,html:lang(te) .glance dt{font-size:13px}
+html:lang(te) .side b{font-size:14px}
+a{color:var(--ind)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;height:var(--hd);background:var(--mad);color:var(--madInk);display:flex;align-items:center;gap:12px;padding:0 max(2vw,12px)}
+.top .brand{margin-right:4px}
+.top h1{margin:0;font-size:clamp(15px,1.6vw,18px);line-height:1.15;font-weight:700;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lang{display:flex;background:rgba(0,0,0,.22);border-radius:22px;padding:3px}
+.lang button{border:0;background:transparent;color:var(--madInk);min-height:32px;padding:0 12px;border-radius:16px;cursor:pointer;font-weight:600;font-size:14px}
+.lang button[aria-pressed=true]{background:#FBF6EC;color:var(--mad)}
+.hbtn{border:0;min-height:32px;padding:0 12px;border-radius:16px;background:var(--tur);color:#2a1c05;font-weight:600;font-size:14px;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center}
+.hbtn.ghost{background:transparent;color:var(--madInk);border:1px solid rgba(255,244,236,.5)}
+
+/* layout */
+.layout{display:grid;grid-template-columns:232px minmax(0,1.05fr) minmax(0,1fr);gap:0;align-items:start}
+.side{position:sticky;top:var(--hd);height:calc(100vh - var(--hd));overflow-y:auto;border-right:1px solid var(--line);background:var(--soft);padding:6px 6px 16px;scrollbar-width:thin}
+.side h2{font-size:12.5px;color:var(--mute);font-weight:600;margin:2px 6px 4px}
+.side ol{list-style:none;margin:0;padding:0}
+.side button{display:grid;grid-template-columns:50px minmax(0,1fr);gap:2px 8px;align-items:center;width:100%;text-align:left;border:0;background:transparent;border-radius:8px;padding:4px 6px;cursor:pointer;min-height:36px}
+.side button:hover{background:var(--card)}
+.side button[aria-current=true]{background:var(--ind);color:var(--bg)}
+.side img{width:50px;height:21px;border-radius:4px;display:block}
+.side b{font-weight:600;font-size:13.5px;line-height:1.2;display:block}
+.side small{display:block;font-size:12px;color:var(--mute);line-height:1.25}
+.side button[aria-current=true] small{color:inherit;opacity:.85}
+.mapcol{position:sticky;top:calc(var(--hd) + 8px);padding:8px 10px 10px 14px}
+.cloth{background:var(--sea);border-radius:12px;padding:6px;border:1px solid var(--line);position:relative}
+.fig{position:relative;aspect-ratio:var(--ar);width:min(100%,calc((100vh - var(--hd) - 120px) * var(--arn)));margin-inline:auto}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.dist{stroke:var(--kalam);stroke-width:.6;stroke-opacity:.35;transition:fill .7s ease;cursor:pointer}
+.dist:hover{stroke-opacity:1;stroke-width:1.4}
+.nbr{stroke:#fff;stroke-width:1;stroke-opacity:.7;transition:fill .7s ease;cursor:pointer;opacity:.82}.nbr:hover{opacity:1}
+.apb{fill:none;stroke:#C2593B;stroke-width:4.5;stroke-linejoin:round;pointer-events:none}.apb.halo{stroke:#fffdf8;stroke-width:8}
+.tgb{fill:none;stroke:#22395c;stroke-width:3;stroke-dasharray:9 6;stroke-linejoin:round;pointer-events:none}
+.cap{pointer-events:none}.cap circle{fill:#fffdf8;stroke:var(--kalam);stroke-width:3.5}
+.cap text{font:600 25px "Hind Guntur",sans-serif;fill:#2a211b;paint-order:stroke;stroke:#fffdf8;stroke-width:6px;stroke-linejoin:round}
+.sea{font:500 24px "Hind Guntur",sans-serif;fill:var(--mute);font-style:italic}
+.pin{fill:var(--tur);stroke:#2a1c05;stroke-width:1.5;cursor:pointer}.pin:hover{fill:#fff}.pin.sel{fill:#fff;stroke:#C2593B;stroke-width:4}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:8px;font-size:14px;line-height:1.4;opacity:0;transition:opacity .15s;max-width:250px;z-index:3}
+.legend{display:flex;flex-wrap:wrap;gap:2px 12px;margin:6px 4px 0;padding:0;list-style:none;font-size:12.5px;line-height:1.35}
+.legend li{display:flex;gap:7px;align-items:center}
+.legend i{width:11px;height:11px;border-radius:4px;border:1px solid rgba(0,0,0,.25);flex:none}
+.legend .ln{width:20px;height:0;border:0;border-top:4px solid #C2593B;border-radius:0}.legend .ln.tg{border-top:3px dashed #22395c}
+.note{font-size:12px;color:var(--mute);margin:4px 4px 0;line-height:1.4}
+
+/* reading panel */
+.ledger{padding:10px max(2vw,12px) 28px 8px;max-width:760px}
+.hero{margin:0 0 8px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:800/340;max-height:130px;object-fit:cover}
+.hero figcaption{font-size:12px;line-height:1.35;color:var(--mute);padding:3px 10px;background:var(--card)}
+.when{color:var(--when);font-weight:600;font-size:13.5px;margin:0}
+.ledger h2{font-size:clamp(20px,1.9vw,25px);line-height:1.15;margin:0;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 4px;font-size:13.5px}
+.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:2px solid var(--line);margin:2px 0 10px;scrollbar-width:none}
+.tabs button{flex:none;border:0;background:transparent;padding:5px 9px;min-height:34px;cursor:pointer;font-weight:600;font-size:14px;color:var(--mute);border-bottom:3px solid transparent;margin-bottom:-2px}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--mad)}
+.lead{font-size:15.5px;margin:0 0 10px}
+dl.facts{margin:0 0 10px}
+dl.facts dt{font-size:12.5px;font-weight:600;color:var(--mute);margin-top:6px}
+dl.facts dd{margin:0;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h4{font-size:16px;margin:14px 0 4px}
+details.regions{margin:10px 0;border:1px solid var(--line);border-radius:10px;padding:4px 12px;background:var(--card)}
+details.regions summary{cursor:pointer;font-weight:600;min-height:34px;display:flex;align-items:center}
+details.regions ul{margin:2px 0 8px;padding-left:18px;font-size:14px}
+.nbnote{font-size:14px;color:var(--mute);margin:8px 0 0}
+.seats{display:grid;gap:12px}
+.seat .lab{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute)}
+.bar{display:flex;height:14px;border-radius:6px;overflow:hidden;background:var(--line)}
+.bar span{height:100%}
+.keys{display:flex;flex-wrap:wrap;gap:0 12px;font-size:12.5px;margin-top:3px}
+.keys i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+.events{list-style:none;margin:0;padding:0}
+.events li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;padding:4px 0;border-bottom:1px solid var(--line)}
+.events b{color:var(--ind);font-weight:600;font-size:14px}
+table.rul{width:100%;border-collapse:collapse;font-size:14.5px}
+table.rul td{padding:3px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+table.rul td:last-child{text-align:right;color:var(--mute);white-space:nowrap}
+.plist{list-style:none;padding:0;margin:0}
+.plist li{padding:4px 0;border-bottom:1px solid var(--line)}
+.plist li span{display:block;color:var(--mute);font-size:13.5px;line-height:1.4}
+.glance{display:grid;grid-template-columns:minmax(7em,max-content) minmax(0,1fr);gap:0 14px;margin:0 0 10px;padding:8px 12px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.glance dt{font-weight:600;color:var(--mute);font-size:13px;padding:4px 0;border-bottom:1px solid var(--line)}
+.glance dd{margin:0;padding:4px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.glance dt:last-of-type,.glance dd:last-of-type{border-bottom:0}
+.toc{display:flex;flex-wrap:wrap;gap:4px 6px;margin:0 0 8px}
+.toc a{font-size:12.5px;padding:2px 9px;border:1px solid var(--line);border-radius:12px;text-decoration:none;background:var(--card);color:var(--ink)}
+.toc a:hover{border-color:var(--ind)}
+.deep h5{scroll-margin-top:calc(var(--hd) + 60px);margin:12px 0 2px;font-size:15.5px;color:var(--ind)}.deep p{margin:0 0 6px}
+.cult{margin:14px 0 2px;font-size:15px;color:var(--ind)}
+h4 small{font-weight:400;color:var(--mute);font-size:12.5px}
+.plist b{font-weight:600}
+.dyk{background:light-dark(#fff6e3,#2a2217);border-left:4px solid var(--tur);border-radius:0 10px 10px 0;padding:8px 12px;margin-top:14px}
+.dyk h5{margin:0 0 2px;font-size:14.5px}.dyk ul{margin:0;padding-left:18px}
+.jump{margin-top:10px;min-height:34px;padding:0 14px;border-radius:17px;border:1px solid var(--ind);background:transparent;color:var(--ind);font-weight:600;font-size:13.5px;cursor:pointer}
+.src{padding-left:18px}
+
+/* timeline */
+.explore{background:var(--soft);border-top:1px solid var(--line);padding:clamp(16px,2.5vw,28px) max(3vw,12px)}
+.explore .wrap{max-width:1100px;margin:auto}
+.explore h2{margin:0;font-size:clamp(20px,2.2vw,26px)}
+.count{color:var(--mute);margin:0 0 8px;font-size:13.5px}
+.otd{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--mad);border-radius:10px;padding:6px 12px;margin-bottom:10px}
+.otd h3{margin:0 0 2px;font-size:15px;color:var(--when)}.otd ul{margin:0;padding-left:18px}
+.otd button{all:unset;display:inline;cursor:pointer;text-decoration:underline;text-underline-offset:3px;line-height:1.6}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.controls input[type=search],.controls select{font:14.5px "Hind Guntur",sans-serif;min-height:36px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.controls input[type=search]{flex:1 1 260px}.controls select{flex:0 1 230px}
+.controls label{display:flex;gap:6px;align-items:center;min-height:36px;font-size:14px}
+.controls button,.cats button,#more{min-height:34px;padding:0 12px;border-radius:17px;border:1px solid var(--line);background:var(--card);font-size:13.5px;cursor:pointer}
+.cats{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}.cats button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cats i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.tl{list-style:none;margin:0;padding:0}
+.tl .yh{font-weight:700;font-size:15.5px;color:var(--when);margin:10px 0 2px;padding-top:4px;border-top:1px solid var(--line);scroll-margin-top:calc(var(--hd) + 12px)}
+.tl .ev{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:0 12px;padding:4px 6px;border-radius:8px;cursor:pointer}
+.tl .ev:hover,.tl .ev:focus-visible{background:var(--card);outline:none}
+.tl .dt{font-weight:600;color:var(--ind);font-size:13.5px}
+.tl .meta{display:flex;flex-wrap:wrap;gap:0 12px;font-size:12px;color:var(--mute);margin-top:0}
+.tl .meta a{color:var(--mute)}
+.tl .si{position:relative;display:inline-flex;align-items:center;justify-content:center;width:17px;height:17px;margin-top:1px;border-radius:50%;border:1px solid currentColor;background:none;color:var(--mute);font:italic 700 11px/1 Georgia,"Times New Roman",serif;padding:0;cursor:pointer;opacity:.75}
+.tl .si::after{content:"";position:absolute;inset:-9px}
+.tl .si:hover,.tl .si:focus-visible,.tl .si[aria-expanded=true]{opacity:1;color:var(--ind)}
+.tl .sp{flex-basis:100%;margin-top:2px}
+.tl .sp[hidden]{display:none}
+.tag{display:inline-flex;align-items:center;gap:5px}.tag i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.empty{color:var(--mute);padding:20px 0}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:13px;padding:16px max(3vw,12px)}
+footer .wrap{max-width:1100px;margin:auto}
+.stats{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 10px}.stats b{font-size:17px;color:var(--ink);display:block;line-height:1.1}
+
+/* medium: sidebar + one column */
+@media(max-width:1180px){
+ .layout{grid-template-columns:210px minmax(0,1fr)}
+ .mapcol{grid-column:2;position:static;padding:8px 12px 0}
+ .ledger{grid-column:2;max-width:none;padding:8px 12px 24px}
+ .side{grid-row:1 / span 2}
+ .fig{width:min(100%,calc((100vh - var(--hd) - 120px) * var(--arn)))}
+}
+/* phone: periods become a strip */
+@media(max-width:700px){
+ :root{--hd:46px}
+ .top{gap:8px}
+ .top h1{font-size:13px;white-space:normal;line-height:1.2}
+ .top .ghost{display:none}
+ .hbtn{padding:0 12px}.hbtn .pl{display:none}
+ #tolink{display:none}
+ .lang button{padding:0 9px;font-size:13px}
+ .layout{grid-template-columns:minmax(0,1fr)}
+ .side{position:sticky;top:var(--hd);z-index:10;height:auto;grid-row:auto;border-right:0;border-bottom:1px solid var(--line);padding:4px}
+ .side h2{display:none}
+ .side ol{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory}
+ .side li{flex:none;scroll-snap-align:center}
+ .side button{grid-template-columns:minmax(0,1fr);padding:3px 9px;min-height:0;width:auto;border:1px solid var(--line);background:var(--card)}
+ .side img{display:none}
+ .side small{white-space:nowrap}
+ .mapcol,.ledger{grid-column:1}
+ .mapcol{padding:6px 6px 0}
+ .mapcol .note{display:none}
+ .glance{grid-template-columns:minmax(0,36%) minmax(0,1fr);gap:0 10px}
+ .hero img{max-height:92px}
+ .hero figcaption{display:none}
+ .events li,.tl .ev{grid-template-columns:minmax(0,1fr);gap:0}
+ .cats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.cats button{flex:none}
+ .controls select{flex:1 1 100%}
+ .cap text{font-size:34px}
+}
+@media(prefers-reduced-motion:reduce){.dist,.nbr{transition:none}}
+</style>
+<link rel="stylesheet" href="nav.css"><script src="nav.js" defer></script><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arise" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1F3A40"/><path d="M17 42a15 15 0 0 1 30 0z" fill="#E8B24A"/><g stroke="#E8B24A" stroke-width="3.4" stroke-linecap="round"><path d="M32 13v6M18.5 19.5l4 4M45.5 19.5l-4 4M10 31h5M49 31h5"/></g><path d="M9 43h46" stroke="#E2774F" stroke-width="3.6" stroke-linecap="round"/><path d="M17 50h30" stroke="#E2774F" stroke-width="3" stroke-linecap="round" opacity=".55"/></symbol></svg>
+<header class="top">
+ <a class="brand" href="index.html" aria-label="TheAndhraRise home"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#arise"/></svg><span>The<b>Andhra</b><em>Rise</em></span></a>
+ <h1 id="title">Andhra Pradesh through the ages</h1>
+ <div class="lang" role="group" aria-label="Language">
+  <button data-lang="en" aria-pressed="true">English</button>
+  <button data-lang="te" aria-pressed="false">తెలుగు</button>
+ </div>
+ <button class="hbtn" id="play" aria-pressed="false" aria-label="Play through the periods">▶<span class="pl"> Play</span></button>
+ <a class="hbtn ghost" href="#explore" id="tolink">Timeline ↓</a>
+ <nav class="snav" id="snav" aria-label="Site"><a data-nav="home" href="index.html">Home</a><a data-nav="story" href="map.html">3D story</a><a data-nav="map" href="map.html#explore">Today's map</a><a data-nav="atlas" href="atlas.html">Atlas</a><a data-nav="amaravati" href="amaravati.html">Amaravati</a><a data-nav="about" href="about.html">About</a></nav><button class="mbtn" type="button" aria-controls="snav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</header>
+
+<div class="layout">
+ <nav class="side" aria-label="Periods"><h2 id="sideh">Choose a period</h2><ol id="eras"></ol></nav>
+ <section class="mapcol" aria-label="Map">
+  <div class="cloth"><div class="fig" id="fig"><svg id="map" role="img"></svg><div id="tip"></div></div></div>
+  <ul class="legend" id="legend"></ul>
+  <p class="note" id="mapnote"></p>
+ </section>
+ <article class="ledger" id="ledger" aria-live="polite"><p class="note">Loading…</p></article>
+</div>
+
+<section class="explore" id="explore" aria-labelledby="exh">
+ <div class="wrap">
+  <h2 id="exh">The full timeline</h2>
+  <p class="count" id="count"></p>
+  <div class="otd" id="otd" hidden></div>
+  <div class="controls">
+   <input type="search" id="q" aria-label="Search events">
+   <select id="fera" aria-label="Filter by period"></select>
+   <select id="jump" aria-label="Jump to a year"></select>
+   <label><input type="checkbox" id="fday"> <span id="fdayl">Exact dates only</span></label>
+   <button id="order" aria-pressed="false">Oldest first</button>
+  </div>
+  <div class="cats" id="cats" role="group" aria-label="Filter by type"></div>
+  <ol class="tl" id="tl"></ol>
+  <button id="more" hidden>Show more</button>
+ </div>
+</section>
+
+<footer><div class="wrap" id="foot"></div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L = 'en'; try { L = localStorage.getItem('ap-lang') || 'en'; } catch(e) {}
+const UI = {
+ en:{title:'Andhra Pradesh through the ages',side:'Choose a period',play:'▶<span class="pl"> Play</span>',pause:'❚❚<span class="pl"> Pause</span>',tolink:'Timeline ↓',
+  overview:'Overview',depth:'In depth',people:'Rulers & people',places:'Places',events:'Events',sources:'Read more',glance:'At a glance',readDepth:'Read the full story in depth →',
+  rule:'Who ruled',opp:'Rivals and opposition',capital:'Capital',regions:'Who held each part of today\'s Andhra Pradesh & Telangana',
+  seats:'Assembly results',seatsN:'seats',rulers:'Rulers and reigns',keyp:'Key people',sites:'Places you can still see',
+  majorEv:'Major events',seeAll:n=>`See all ${n} dated events from this period ↓`,dyk:'Did you know?',culture:'Culture and legacy',
+  srcNote:'Sources for this period:',illus:'Original illustration.',
+  apb:'Today\'s Andhra Pradesh border',tgb:'Today\'s Telangana border',capsNote:'White dots mark capitals. ',
+  pinsNote:'Gold dots are places where this period\'s events happened: hover or tap one, or click any event in the timeline to find it on the map.',
+  noCaps:'No cities or capitals yet in this period.',bob:'Bay of Bengal',as1:'Arabian',as2:'Sea',
+  ap:'Andhra Pradesh',tg:'Telangana',exh:'The full timeline',q:'Search events, people, places, dynasties…',allP:'All periods',jumpY:'Jump to year…',
+  fday:'Exact dates only',asc:'Oldest first',desc:'Newest first',allT:'All types',more:'Show more',
+  count:(a,b,c)=>`${a} of ${b} events shown · ${c} with an exact day`,none:'No events match. Try clearing the search or filters.',
+  otd:'On this day',coming:d=>`Coming up: ${d}`,src:'Source',loadErr:'The data could not be loaded. Reload the page to try again.',
+  stats:(p,e,d,r)=>`<span><b>${p}</b>periods</span><span><b>${e}</b>dated events</span><span><b>${d}</b>with an exact day</span><span><b>${r}</b>rulers listed</span>`,
+  foot:'<p>How to read this: the bold red line is today\'s Andhra Pradesh and the dashed blue line today\'s Telangana; the rest of south India is shown so you can see how far each empire reached. Region colours are a simplification: frontiers moved often, so the map shows each region\'s main power for most of the period. Dates before about 600 CE are approximate.</p><p>Pictures are original illustrations drawn for this site, not photographs. District lines are today\'s: 28 districts in Andhra Pradesh (since 31 December 2025) and 33 in Telangana. Political data checked as of November 2026.</p><p>Map data: Andhra Pradesh districts © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>; Telangana districts from the Local Government Directory; neighbouring regions from Census of India boundaries via the open <a href="https://github.com/udit-001/india-maps-data">india-maps-data</a> project. <a href="about.html">All sources</a>.</p>',
+  prehistH:'Prehistory (before 1000 BCE)',cent:(n,bce)=>`${n}${['th','st','nd','rd'][(n%100>10&&n%100<14)?0:Math.min(n%10,4)%4]||'th'} century${bce?' BCE':n<10?' CE':''}`},
+ te:{title:'ఆంధ్రప్రదేశ్ చరిత్ర: యుగాల వెంట',side:'యుగాన్ని ఎంచుకోండి',play:'▶<span class="pl"> ఆడించు</span>',pause:'❚❚<span class="pl"> ఆపు</span>',tolink:'కాలక్రమం ↓',
+  overview:'సారాంశం',depth:'లోతుగా',people:'పాలకులు, ప్రముఖులు',places:'ప్రదేశాలు',events:'ఘటనలు',sources:'మరింత చదవండి',glance:'ఒక్క చూపులో',readDepth:'పూర్తి చరిత్ర లోతుగా చదవండి →',
+  rule:'ఎవరు పాలించారు',opp:'ప్రత్యర్థులు, ప్రతిపక్షం',capital:'రాజధాని',regions:'నేటి ఆంధ్రప్రదేశ్, తెలంగాణలో ఏ ప్రాంతం ఎవరిది',
+  seats:'శాసనసభ ఫలితాలు',seatsN:'స్థానాలు',rulers:'పాలకులు, పాలనా కాలం',keyp:'ముఖ్య వ్యక్తులు',sites:'ఈరోజూ చూడగలిగే ప్రదేశాలు',
+  majorEv:'ముఖ్య ఘటనలు',seeAll:n=>`ఈ యుగంలోని మొత్తం ${n} ఘటనలు చూడండి ↓`,dyk:'మీకు తెలుసా?',culture:'సంస్కృతి, వారసత్వం',
+  srcNote:'ఈ యుగానికి ఆధారాలు (ఆంగ్లంలో):',illus:'ఈ సైట్ కోసం గీసిన చిత్రం.',
+  apb:'నేటి ఆంధ్రప్రదేశ్ సరిహద్దు',tgb:'నేటి తెలంగాణ సరిహద్దు',capsNote:'తెల్ల చుక్కలు రాజధానులు. ',
+  pinsNote:'బంగారు చుక్కలు ఈ యుగపు ఘటనలు జరిగిన ప్రదేశాలు: వాటిపై నొక్కండి, లేదా కింది కాలక్రమంలో ఏ ఘటనపై నొక్కినా అది మ్యాప్‌లో కనిపిస్తుంది.',
+  noCaps:'ఈ యుగంలో ఇంకా నగరాలు, రాజధానులు లేవు.',bob:'బంగాళాఖాతం',as1:'అరేబియా',as2:'సముద్రం',
+  ap:'ఆంధ్రప్రదేశ్',tg:'తెలంగాణ',exh:'పూర్తి కాలక్రమం',q:'ఘటనలు, వ్యక్తులు, ప్రదేశాలు, వంశాలు వెతకండి…',allP:'అన్ని యుగాలు',jumpY:'సంవత్సరానికి వెళ్ళండి…',
+  fday:'కచ్చితమైన తేదీలు మాత్రమే',asc:'పాతవి ముందు',desc:'కొత్తవి ముందు',allT:'అన్ని రకాలు',more:'మరిన్ని చూపించు',
+  count:(a,b,c)=>`మొత్తం ${b} ఘటనల్లో ${a} చూపిస్తున్నాం · ${c} ఘటనలకు కచ్చితమైన తేదీ ఉంది`,none:'ఏ ఘటనా సరిపోలలేదు. వెతుకులాట లేదా వడపోతలు తీసేసి చూడండి.',
+  otd:'ఈ రోజు చరిత్రలో',coming:d=>`రాబోయే తేదీ: ${d}`,src:'ఆధారం',loadErr:'సమాచారం లోడ్ కాలేదు. పేజీని మళ్ళీ తెరవండి.',
+  stats:(p,e,d,r)=>`<span><b>${p}</b>యుగాలు</span><span><b>${e}</b>ఘటనలు</span><span><b>${d}</b>కచ్చితమైన తేదీతో</span><span><b>${r}</b>పాలకులు</span>`,
+  foot:'<p>ఎలా చదవాలి: ఎర్రటి మందమైన గీత నేటి ఆంధ్రప్రదేశ్, నీలి చుక్కల గీత నేటి తెలంగాణ. ప్రతి సామ్రాజ్యం ఎంత దూరం విస్తరించిందో తెలియడానికి మిగతా దక్షిణ భారతాన్నీ చూపించాం. ప్రాంతాల రంగులు స్థూలంగా మాత్రమే: సరిహద్దులు తరచూ మారేవి, అందుకే ఆ యుగంలో ఎక్కువ కాలం ఏ ప్రాంతం ఎవరి చేతిలో ఉందో అదే చూపించాం. క్రీ.శ. 600కి ముందు తేదీలు సుమారుగా మాత్రమే.</p><p>చిత్రాలు ఈ సైట్ కోసం ప్రత్యేకంగా గీసినవి, ఫోటోలు కావు. జిల్లా గీతలు నేటివి: ఆంధ్రప్రదేశ్‌లో 28 జిల్లాలు (31 డిసెంబరు 2025 నుంచి), తెలంగాణలో 33. రాజకీయ సమాచారం నవంబరు 2026 వరకు సరిచూసినది. ఆధార లింకులు ఎక్కువగా ఆంగ్ల పేజీలు.</p><p>మ్యాప్ సమాచారం: ఆంధ్రప్రదేశ్ జిల్లాలు © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>; తెలంగాణ జిల్లాలు స్థానిక ప్రభుత్వ డైరెక్టరీ (LGD) నుంచి; పొరుగు ప్రాంతాలు భారత జనగణన సరిహద్దులు, <a href="https://github.com/udit-001/india-maps-data">india-maps-data</a> ప్రాజెక్టు ద్వారా. <a href="about.html">అన్ని ఆధారాలు</a>.</p>',
+  prehistH:'చరిత్ర పూర్వ యుగం (క్రీ.పూ. 1000కి ముందు)',cent:(n,bce)=>`${bce?'క్రీ.పూ. ':n<10?'క్రీ.శ. ':''}${n}వ శతాబ్దం`}
+};
+const t = (k, ...a) => { const v = (UI[L][k] ?? UI.en[k]); return typeof v === 'function' ? v(...a) : v; };
+const MON = {en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],te:['జనవరి','ఫిబ్రవరి','మార్చి','ఏప్రిల్','మే','జూన్','జూలై','ఆగస్టు','సెప్టెంబరు','అక్టోబరు','నవంబరు','డిసెంబరు']};
+const CAT = {pol:'#22395c',war:'#8f1d21',cul:'#b7791f',fai:'#6b4f8a',eco:'#2f6d55',mov:'#c0622f',ppl:'#5d6f3a',dis:'#555'};
+const CATN = {en:{pol:'Politics & rulers',war:'Wars & conflict',cul:'Culture, literature & sport',fai:'Faith & monuments',eco:'Economy, science & infrastructure',mov:'Movements & society',ppl:'People: births & deaths',dis:'Disasters'},
+ te:{pol:'రాజకీయాలు, పాలకులు',war:'యుద్ధాలు, సంఘర్షణలు',cul:'సంస్కృతి, సాహిత్యం, క్రీడలు',fai:'మతం, కట్టడాలు',eco:'ఆర్థికం, శాస్త్రం, మౌలిక వసతులు',mov:'ఉద్యమాలు, సమాజం',ppl:'వ్యక్తులు: జననాలు, మరణాలు',dis:'విపత్తులు'}};
+
+let GEO, ERAS, NB, EV = [], SRC = {}, XT = {}, TE = {}, cur = 0, timer = null, tab = 'overview', selKey = null, shown = 0, filtered = [], pinGroups = [], paths = [], nbp = [], K = 1, S = 1, P0 = [72.7, 22.7];
+const state = {cats:new Set(Object.keys(CAT)), asc:true};
+const svg = $('map'), tip = $('tip');
+
+// ---------- language helpers ----------
+const lab = s => L === 'te' ? ((TE.labels && TE.labels[s]) || s) : s;
+const tel = e => L === 'te' ? (e.tel || {}) : {};
+const g = (e, f) => { const v = tel(e)[f]; return v != null ? v : e[f]; };
+const gx = (id, f) => { const x = XT[id] || {}; const v = L === 'te' && x.tel ? x.tel[f] : null; return v != null ? v : x[f]; };
+const teWhen = s => !s ? s : L !== 'te' ? s : s.replace(/^before /,'').replace(/c\. /g,'సు. ').replace(/(\d[\d,]*) BCE/g,'క్రీ.పూ. $1').replace(/(\d+) CE/g,'క్రీ.శ. $1').replace(/today/,'నేటి వరకు') + (/^before /.test(s) ? 'కి ముందు' : '');
+const span = e => { const f = g(e,'from'), to = g(e,'to'); return (tel(e).from ? f : teWhen(e.from)) + (e.to ? ' – ' + (tel(e).to ? to : teWhen(e.to)) : ''); };
+const evText = v => L === 'te' && v.tt ? v.tt : v.t;
+function evDate(v){
+  if (L !== 'te') return v.l;
+  const m = Math.floor((v.k - v.y*10000)/100), d = (v.k - v.y*10000) % 100, y = v.y;
+  const ys = y < 0 ? 'క్రీ.పూ. ' + Math.abs(y).toLocaleString('en-IN') : y < 600 ? 'క్రీ.శ. ' + y : String(y);
+  return (v.pr === 'approx' ? 'సు. ' : '') + (d ? d + ' ' : '') + (m ? MON.te[m-1] + ' ' : '') + ys;
+}
+function yearHead(v){
+  if (v.y < 0) return v.y <= -1000 ? t('prehistH') : t('cent', Math.ceil(-v.y/100), true);
+  if (v.y < 1900) return t('cent', Math.floor(v.y/100)+1, false);
+  return String(v.y);
+}
+
+// ---------- static UI ----------
+function applyUI(){
+  document.documentElement.lang = L;
+  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === L));
+  $('title').textContent = t('title'); document.title = t('title') + ' · TheAndhraRise';
+  $('sideh').textContent = t('side'); $('play').innerHTML = timer ? t('pause') : t('play'); $('tolink').textContent = t('tolink');
+  $('exh').textContent = t('exh'); $('q').placeholder = t('q'); $('fdayl').textContent = t('fday'); $('more').textContent = t('more');
+  $('order').textContent = state.asc ? t('asc') : t('desc');
+  $('foot').innerHTML = `<div class="stats" id="stats"></div>${t('foot')}`;
+  if (EV.length) $('stats').innerHTML = t('stats', ERAS.length, EV.length, EV.filter(v=>v.pr==='day').length, Object.values(XT).reduce((a,v)=>a+(v.rulers||[]).length,0));
+  const fe = $('fera').value;
+  $('fera').innerHTML = `<option value="">${esc(t('allP'))}</option>` + (ERAS||[]).map(e=>`<option value="${esc(e.id)}">${esc(g(e,'short'))} (${esc(span(e))})</option>`).join('');
+  $('fera').value = fe;
+  if (EV.length) { const yrs = [...new Set(EV.filter(v=>v.y>=1900).map(v=>v.y))].sort((a,b)=>b-a);
+    $('jump').innerHTML = `<option value="">${esc(t('jumpY'))}</option>` + yrs.map(y=>`<option value="${y}">${y} (${EV.filter(v=>v.y===y).length})</option>`).join(''); }
+  if (GEO) { $('bob').textContent = t('bob'); $('as1').textContent = t('as1'); $('as2').textContent = t('as2'); }
+}
+document.querySelector('.lang').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b || b.dataset.lang === L) return;
+  L = b.dataset.lang; try { localStorage.setItem('ap-lang', L); } catch(e) {}
+  applyUI(); drawSide(); drawCats(); render(cur, false); refilter(true); onThisDay(); });
+
+// ---------- sidebar ----------
+function drawSide(){
+  $('eras').innerHTML = ERAS.map((e,i)=>`<li><button data-i="${i}" aria-current="${i===cur}"><img src="img/${esc(e.id)}.svg" alt="" width="64" height="27" loading="lazy"><span><b>${esc(g(e,'short'))}</b><small>${esc(span(e))}</small></span></button></li>`).join('');
+}
+$('eras').addEventListener('click', ev => { const b = ev.target.closest('button'); if (b) { stop(); render(+b.dataset.i); } });
+
+// ---------- map ----------
+const proj = ([lon,lat]) => [(lon-P0[0])*K*S, (P0[1]-lat)*S];
+function buildMap(){
+  svg.setAttribute('viewBox', `0 0 ${GEO.W} ${GEO.H}`);
+  document.documentElement.style.setProperty('--ar', `${GEO.W}/${GEO.H}`); document.documentElement.style.setProperty('--arn', GEO.W/GEO.H);
+  svg.innerHTML = `<defs><pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#d9d3c8"/><line x1="0" y1="0" x2="0" y2="9" stroke="#9c9386" stroke-width="3"/></pattern></defs><text class="sea" id="bob" x="700" y="560"></text><text class="sea" id="as1" x="14" y="660"></text><text class="sea" id="as2" x="14" y="688"></text>
+   <g>${GEO.nb.map((d,i)=>`<path class="nbr" data-n="${i}" d="${d.d}"/>`).join('')}</g>
+   <g>${GEO.dist.map((d,i)=>`<path class="dist" data-i="${i}" d="${d.d}"/>`).join('')}</g>
+   <path class="tgb" d="${GEO.outline.TG}"/><path class="apb halo" d="${GEO.outline.AP}"/><path class="apb" d="${GEO.outline.AP}"/>
+   <g id="pins"></g><g id="caps"></g>`;
+  paths = [...svg.querySelectorAll('.dist')]; nbp = [...svg.querySelectorAll('.nbr')];
+}
+function drawPins(){
+  const e = ERAS[cur], byP = {};
+  EV.filter(v=>v.e===e.id && v.xy).forEach(v=>{ (byP[v.p] = byP[v.p] || {p:v.p, xy:v.xy, evs:[]}).evs.push(v); });
+  pinGroups = Object.values(byP);
+  const sel = selKey ? EV.find(v=>v.k+'|'+v.t===selKey) : null;
+  $('pins').innerHTML = pinGroups.map((gr,i)=>{ const [x,y]=proj(gr.xy); const on = sel && sel.p===gr.p; return `<circle class="pin${on?' sel':''}" data-g="${i}" cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${on?11:Math.min(5+gr.evs.length,10)}"/>`; }).join('');
+}
+function placeTip(ev){ const r = $('fig').getBoundingClientRect(); let x = ev.clientX - r.left + 14, y = ev.clientY - r.top + 14;
+  if (x > r.width - 260) x -= 275; if (y > r.height - 120) y -= 130; tip.style.left = x+'px'; tip.style.top = y+'px'; tip.style.opacity = 1; }
+svg.addEventListener('pointermove', ev => {
+  const e = ERAS[cur], pin = ev.target.closest('.pin');
+  if (pin) { const gr = pinGroups[+pin.dataset.g]; tip.innerHTML = `<b>${esc(lab(gr.p))}</b><br>${gr.evs.slice(0,4).map(x=>{ const s = evText(x); return esc(evDate(x))+': '+esc(s.length>90?s.slice(0,88)+'…':s); }).join('<br>')}${gr.evs.length>4?'<br>+'+(gr.evs.length-4):''}`; placeTip(ev); return; }
+  const p = ev.target.closest('.dist,.nbr'); if (!p) { tip.style.opacity = 0; return; }
+  if (p.classList.contains('nbr')) { const n = GEO.nb[+p.dataset.n]; tip.innerHTML = `<b>${esc(lab(n.n))}</b><br>${esc(lab(e.powers[e.map[n.r]][0]))}`; }
+  else { const d = GEO.dist[+p.dataset.i]; tip.innerHTML = `<b>${esc(lab(d.n))}</b> (${esc(t(d.s==='AP'?'ap':'tg'))})<br>${esc(lab(e.powers[e.map[d.r]][0]))}`; }
+  placeTip(ev);
+});
+svg.addEventListener('pointerleave', () => tip.style.opacity = 0);
+svg.addEventListener('click', ev => { const pin = ev.target.closest('.pin'); if (!pin) return; const gr = pinGroups[+pin.dataset.g];
+  $('fera').value = ERAS[cur].id; $('q').value = L==='te' ? lab(gr.p) : gr.p; refilter(); $('explore').scrollIntoView({behavior:'smooth'}); });
+
+// ---------- reading panel ----------
+const TABS = ['overview','depth','people','places','events','sources'];
+const paras = s => String(s).split(/\n\n+/).map(p=>`<p>${esc(p)}</p>`).join('');
+function panel(e){
+  const x = XT[e.id] || {};
+  if (tab === 'overview') {
+    const seats = e.seats ? `<h4>${esc(t('seats'))}</h4><div class="seats">${e.seats.map(([y,tot,ps])=>`<div class="seat"><div class="lab"><span>${esc(lab(y))}</span><span>${tot} ${esc(t('seatsN'))}</span></div><div class="bar">${ps.map(p=>`<span style="width:${p[1]/tot*100}%;background:${p[2]}"></span>`).join('')}</div><div class="keys">${ps.map(p=>`<span><i style="background:${p[2]}"></i>${esc(lab(p[0]))} ${p[1]}</span>`).join('')}</div></div>`).join('')}</div>` : '';
+    const note = g(e,'nbnote') || (L==='te' ? (TE.nbnote||{})[e.id] : NB.NBNOTE[e.id]);
+    const gl = gx(e.id,'glance'), k = gx(e.id,'dyk');
+    return `<p class="lead">${esc(g(e,'sum'))}</p>
+     ${gl && gl.length ? `<h4>${esc(t('glance'))}</h4><dl class="glance">${gl.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>` : ''}
+     <dl class="facts"><dt>${esc(t('rule'))}</dt><dd>${esc(g(e,'rule'))}</dd><dt>${esc(t('opp'))}</dt><dd>${esc(g(e,'opp'))}</dd><dt>${esc(t('capital'))}</dt><dd>${esc(g(e,'capital'))}</dd></dl>
+     ${seats}
+     <details class="regions"><summary>${esc(t('regions'))}</summary><ul>${Object.keys(NB.REG).map(k=>`<li>${esc(lab(NB.REG[k]))}: ${esc(lab(e.powers[e.map[k]][0]))}</li>`).join('')}</ul></details>
+     ${note ? `<p class="nbnote">${esc(note)}</p>` : ''}
+     ${k&&k.length?`<div class="dyk"><h5>${esc(t('dyk'))}</h5><ul>${k.map(z=>`<li>${esc(z)}</li>`).join('')}</ul></div>`:''}
+     ${gl && gl.length ? `<button class="jump" data-tab="depth">${esc(t('readDepth'))}</button>` : ''}`;
+  }
+  if (tab === 'depth') {
+    const ch = gx(e.id,'chapters'), d = gx(e.id,'deep');
+    const list = ch && ch.length ? ch : (d || []);
+    return (list.length > 3 ? `<nav class="toc" aria-label="${esc(t('depth'))}">${list.map((z,i)=>`<a href="#ch-${i}" data-ch="${i}">${esc(z[0])}</a>`).join('')}</nav>` : '')
+     + `<div class="deep">${list.map((z,i)=>`<h5 id="ch-${i}">${esc(z[0])}</h5>${paras(z[1])}`).join('')}</div>`
+     + `<h5 class="cult">${esc(t('culture'))}</h5><p>${esc(g(e,'culture'))}</p>`;
+  }
+  if (tab === 'people') {
+    const r = gx(e.id,'rulers'), p = gx(e.id,'people');
+    return (r&&r.length?`<h4>${esc(t('rulers'))} <small>(${r.length})</small></h4><table class="rul"><tbody>${r.map(z=>`<tr><td>${esc(z[0])}</td><td>${esc(z[1])}</td></tr>`).join('')}</tbody></table>`:'')
+     + (p&&p.length?`<h4>${esc(t('keyp'))} <small>(${p.length})</small></h4><ul class="plist">${p.map(z=>`<li><b>${esc(z[0])}</b><span>${esc(z[1])}</span></li>`).join('')}</ul>`:'');
+  }
+  if (tab === 'places') {
+    const s = gx(e.id,'sites');
+    return s&&s.length?`<h4>${esc(t('sites'))} <small>(${s.length})</small></h4><ul class="plist">${s.map(z=>`<li><b>${esc(z[0])}</b><span>${esc(z[1])}</span></li>`).join('')}</ul>`:`<p class="note">—</p>`;
+  }
+  if (tab === 'events') {
+    const n = EV.filter(v=>v.e===e.id).length;
+    return `<ol class="events">${g(e,'events').map(([y,s])=>`<li><b>${esc(y)}</b><span>${esc(s)}</span></li>`).join('')}</ol>`
+     + (n ? `<button class="jump" data-era="${esc(e.id)}">${esc(t('seeAll', n))}</button>` : '');
+  }
+  const more = (XT[e.id] && XT[e.id].links) || [];
+  return `<p>${esc(t('srcNote'))}</p><ul class="src">${[...e.src, ...more].map(([ti,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(ti)}</a></li>`).join('')}</ul>`;
+}
+function drawLedger(){
+  const e = ERAS[cur], cap = gx(e.id,'art') || g(e,'name');
+  $('ledger').innerHTML = `<figure class="hero"><img src="img/${esc(e.id)}.svg" alt="${esc(cap)}" width="800" height="340"><figcaption>${esc(cap)}${/[.!?।]$/.test(cap) ? '' : '.'} ${esc(t('illus'))}</figcaption></figure>
+   <p class="when">${esc(span(e))}</p><h2>${esc(g(e,'name'))}</h2><p class="sub">${esc(L==='te' ? e.name : e.te)}</p>
+   <div class="tabs" role="tablist">${TABS.map(k=>`<button role="tab" data-tab="${k}" aria-selected="${k===tab}">${esc(t(k))}</button>`).join('')}</div>
+   <div role="tabpanel">${panel(e)}</div>`;
+  const tb = $('ledger').querySelector('.tabs'), sel = tb.querySelector('[aria-selected=true]');
+  tb.scrollLeft += sel.getBoundingClientRect().left - tb.getBoundingClientRect().left - 12;
+}
+$('ledger').addEventListener('click', ev => {
+  const tb = ev.target.closest('[data-tab]'); if (tb) { tab = tb.dataset.tab; drawLedger(); if (!tb.closest('.tabs')) $('ledger').querySelector('.tabs').scrollIntoView({behavior:'smooth', block:'start'}); return; }
+  const ch = ev.target.closest('[data-ch]'); if (ch) { ev.preventDefault(); const h = $('ch-'+ch.dataset.ch); if (h) h.scrollIntoView({behavior:'smooth', block:'start'}); return; }
+  const b = ev.target.closest('.jump'); if (b) { $('fera').value = b.dataset.era; $('q').value = ''; refilter(); $('explore').scrollIntoView({behavior:'smooth'}); }
+});
+
+function render(i, sync=true){
+  cur = (i + ERAS.length) % ERAS.length;
+  const e = ERAS[cur];
+  paths.forEach((p,k)=>{ const pw = e.powers[e.map[GEO.dist[k].r]]; p.setAttribute('fill', pw[1]==='hatch' ? 'url(#hatch)' : pw[1]); });
+  nbp.forEach((p,k)=>{ const pw = e.powers[e.map[GEO.nb[k].r]]; p.setAttribute('fill', pw[1]); });
+  const cl = {...NB.NBCAPLAB, ...(e.capLabels||{})};
+  $('caps').innerHTML = e.caps.filter(c=>GEO.cities[c]).map(c=>{ const [x,y]=GEO.cities[c]; const right = x < 640; const tx = lab(cl[c] || c.replace(/ \(.*\)/,''));
+    return `<g class="cap"><circle cx="${x}" cy="${y}" r="10"/><text x="${x+(right?16:-16)}" y="${y+8}" text-anchor="${right?'start':'end'}">${esc(tx)}</text></g>`; }).join('');
+  const placed = [], hit = (a,b) => a.x < b.x+b.width && b.x < a.x+a.width && a.y < b.y+b.height && b.y < a.y+a.height;
+  $('caps').querySelectorAll('text').forEach(tx=>{ // try both sides, then small vertical nudges, to avoid clipping and overlaps
+    const c = tx.previousElementSibling, cx = +c.getAttribute('cx'), cy = +c.getAttribute('cy'), pref = tx.getAttribute('text-anchor') === 'start', fs = parseFloat(getComputedStyle(tx).fontSize) || 25;
+    const put = (right, dy) => { tx.setAttribute('x', cx + (right ? 16 : -16)); tx.setAttribute('y', cy + 8 + dy); tx.setAttribute('text-anchor', right ? 'start' : 'end'); return tx.getBBox(); };
+    const ok = b => b.x >= 4 && b.x + b.width <= GEO.W - 4 && !placed.some(p=>hit(p,b));
+    let done = false;
+    for (const dy of [0, fs*1.1, -fs*1.1, fs*2, -fs*2]) { for (const r of [pref, !pref]) { if (ok(put(r, dy))) { done = true; break; } } if (done) break; }
+    if (!done) put(pref, 0);
+    placed.push(tx.getBBox()); });
+  const used = new Set(Object.values(e.map));
+  $('legend').innerHTML = `<li><i class="ln"></i>${esc(t('apb'))}</li><li><i class="ln tg"></i>${esc(t('tgb'))}</li>` + Object.entries(e.powers).filter(([k])=>used.has(k)).map(([,p])=>`<li><i style="background:${p[1]==='hatch'?'repeating-linear-gradient(45deg,#d9d3c8 0 4px,#9c9386 4px 7px)':p[1]}"></i>${esc(lab(p[0]))}</li>`).join('');
+  $('mapnote').textContent = (e.caps.length ? t('capsNote') : '') + t('pinsNote');
+  document.querySelectorAll('#eras button').forEach((b,k)=>b.setAttribute('aria-current', k===cur));
+  const cb = document.querySelector(`#eras button[data-i="${cur}"]`);
+  if (cb) { // scroll only the period list, never the page
+    const beh = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', ol = $('eras'), side = ol.closest('.side'), r = cb.getBoundingClientRect();
+    if (getComputedStyle(ol).display === 'flex') { const o = ol.getBoundingClientRect(); ol.scrollBy({left: (r.left - o.left) - (ol.clientWidth - r.width)/2, behavior: beh}); }
+    else { const o = side.getBoundingClientRect(); side.scrollBy({top: (r.top - o.top) - (side.clientHeight - r.height)/2, behavior: beh}); }
+  }
+  drawLedger(); drawPins();
+  if (sync && EV.length && $('fera').value !== e.id) { $('fera').value = e.id; $('q').value = ''; refilter(); }
+  if (location.hash.slice(1) !== e.id) history.replaceState(null,'','#'+e.id);
+}
+function stop(){ if (timer) { clearInterval(timer); timer = null; } $('play').innerHTML = t('play'); $('play').setAttribute('aria-pressed','false'); }
+$('play').addEventListener('click', ()=>{ if (timer) { stop(); return; } if (cur === ERAS.length-1) render(0); $('play').innerHTML = t('pause'); $('play').setAttribute('aria-pressed','true');
+  timer = setInterval(()=>{ if (cur === ERAS.length-1) { stop(); return; } render(cur+1); }, 4000); });
+document.addEventListener('keydown', ev => { if (ev.target.closest('input,textarea,select')) return;
+  if (ev.key==='ArrowUp'||ev.key==='ArrowLeft') { ev.preventDefault(); stop(); render(cur-1); }
+  if (ev.key==='ArrowDown'||ev.key==='ArrowRight') { ev.preventDefault(); stop(); render(cur+1); } });
+
+// ---------- timeline ----------
+function evHTML(v){
+  const s = v.s && SRC[v.s], era = ERAS.find(x=>x.id===v.e);
+  return `<li class="ev" tabindex="0" data-k="${esc(v.k+'|'+v.t)}"><span class="dt">${esc(evDate(v))}</span><div><div>${esc(evText(v))}</div><div class="meta"><span class="tag"><i style="background:${CAT[v.c]}"></i>${esc(CATN[L][v.c])}</span>${v.p?`<span>📍 ${esc(lab(v.p))}</span>`:''}<span>${esc(g(era,'short'))}</span>${s?`<button type="button" class="si" aria-expanded="false" aria-label="${esc(t('src'))}" title="${esc(t('src'))}: ${esc(s[0])}">i</button><span class="sp" hidden>${esc(t('src'))}: <a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></span>`:''}</div></div></li>`;
+}
+function refilter(keep){
+  const q = $('q').value.trim().toLowerCase(), fe = $('fera').value, fd = $('fday').checked;
+  filtered = EV.filter(v=>state.cats.has(v.c) && (!fe||v.e===fe) && (!fd||v.pr==='day') && (!q || (v.t+' '+(v.tt||'')+' '+(v.p||'')+' '+lab(v.p||'')+' '+v.l).toLowerCase().includes(q)));
+  if (!state.asc) filtered = filtered.slice().reverse();
+  shown = 0; $('tl').innerHTML = ''; more();
+  $('count').textContent = t('count', filtered.length, EV.length, EV.filter(v=>v.pr==='day').length);
+}
+function more(){
+  const next = filtered.slice(shown, shown+120); let html = '', prev = shown ? yearHead(filtered[shown-1]) : null;
+  next.forEach(v=>{ const h = yearHead(v); if (h !== prev) { html += `<li class="yh" data-y="${v.y>=1900?v.y:''}">${esc(h)}</li>`; prev = h; } html += evHTML(v); });
+  $('tl').insertAdjacentHTML('beforeend', html || (shown ? '' : `<li class="empty">${esc(t('none'))}</li>`));
+  shown += next.length; $('more').hidden = shown >= filtered.length;
+}
+$('more').addEventListener('click', more);
+['q','fday'].forEach(id=>$(id).addEventListener('input', ()=>refilter()));
+$('fera').addEventListener('input', ()=>{ refilter(); const k = ERAS.findIndex(x=>x.id===$('fera').value); if (k>=0 && k!==cur) { stop(); render(k,false); } });
+$('order').addEventListener('click', ()=>{ state.asc = !state.asc; $('order').textContent = state.asc ? t('asc') : t('desc'); $('order').setAttribute('aria-pressed', !state.asc); refilter(); });
+$('jump').addEventListener('input', ()=>{ const y = $('jump').value; if (!y) return;
+  if ($('fera').value || $('q').value || $('fday').checked || state.cats.size !== Object.keys(CAT).length || !state.asc) { $('fera').value=''; $('q').value=''; $('fday').checked=false; Object.keys(CAT).forEach(k=>state.cats.add(k)); state.asc = true; $('order').textContent = t('asc'); drawCats(); refilter(); }
+  let h; const find = () => document.querySelector(`#tl .yh[data-y="${y}"]`);
+  while (!(h = find()) && shown < filtered.length) more();
+  if (h) { const ev0 = EV.find(v=>v.y===+y); const k = ev0 ? ERAS.findIndex(e=>e.id===ev0.e) : -1; if (k>=0 && k!==cur) render(k,false); requestAnimationFrame(()=>h.scrollIntoView({behavior:'smooth', block:'start'})); }
+  $('jump').value = ''; });
+$('cats').addEventListener('click', ev=>{ const b = ev.target.closest('button'); if (!b) return; const c = b.dataset.c, all = Object.keys(CAT);
+  if (c==='all') all.forEach(k=>state.cats.add(k)); else if (state.cats.size===all.length) { state.cats.clear(); state.cats.add(c); } else { state.cats.has(c) ? state.cats.delete(c) : state.cats.add(c); if (!state.cats.size) all.forEach(k=>state.cats.add(k)); }
+  drawCats(); refilter(); });
+function drawCats(){ const all = state.cats.size === Object.keys(CAT).length;
+  $('cats').innerHTML = `<button data-c="all" aria-pressed="${all}">${esc(t('allT'))}</button>` + Object.keys(CAT).map(k=>`<button data-c="${k}" aria-pressed="${!all && state.cats.has(k)}"><i style="background:${CAT[k]}"></i>${esc(CATN[L][k])} (${EV.filter(v=>v.c===k).length})</button>`).join(''); }
+function pick(key){ const v = EV.find(x=>x.k+'|'+x.t===key); if (!v) return; selKey = key; render(ERAS.findIndex(x=>x.id===v.e), false); document.querySelector('.mapcol').scrollIntoView({behavior:'smooth', block:'start'}); }
+$('tl').addEventListener('click', ev=>{ const si = ev.target.closest('.si'); if (si){ const sp = si.nextElementSibling, open = sp.hidden; sp.hidden = !open; si.setAttribute('aria-expanded', open); return; } if (ev.target.closest('a')) return; const li = ev.target.closest('.ev'); if (li) pick(li.dataset.k); });
+$('tl').addEventListener('keydown', ev=>{ if (ev.key==='Enter') { const li = ev.target.closest('.ev'); if (li) pick(li.dataset.k); } });
+$('otd').addEventListener('click', ev=>{ const b = ev.target.closest('button'); if (b) pick(b.dataset.k); });
+function onThisDay(){
+  const now = new Date(Date.now() + 330*60000), md = String(now.getUTCMonth()+1).padStart(2,'0') + '-' + String(now.getUTCDate()).padStart(2,'0');
+  let hits = EV.filter(v=>v.md===md), title = t('otd');
+  if (!hits.length) { const all = EV.filter(v=>v.md).map(v=>v.md).sort(); const nm = all.find(x=>x>md) || all[0]; hits = EV.filter(v=>v.md===nm); const [m,d] = nm.split('-'); title = t('coming', `${+d} ${MON[L][m-1]}`); }
+  $('otd').innerHTML = `<h3>${esc(title)}</h3><ul>${hits.map(v=>`<li><button data-k="${esc(v.k+'|'+v.t)}">${esc(String(Math.abs(v.y)))}: ${esc(evText(v))}</button></li>`).join('')}</ul>`; $('otd').hidden = false;
+}
+
+// ---------- load ----------
+applyUI();
+Promise.all(['geo','eras','events','extra','te','more'].map(f=>fetch(`data/${f}.json`).then(r=>{ if(!r.ok) throw new Error(f); return r.json(); })))
+.then(([geo, eras, ev, x, te, more])=>{
+  GEO = geo; NB = eras; ERAS = eras.ERAS; EV = ev.events; SRC = ev.src; XT = x; TE = te;
+  K = Math.cos(15.3*Math.PI/180); S = GEO.W/((87.6-72.7)*K);
+  ERAS.forEach(e=>{ const m = NB.NBX[e.id]; GEO.nb.forEach(n=>{ const key = m ? m[n.r] : 'other'; e.map[n.r] = key; if (!e.powers[key]) e.powers[key] = NB.P[key]; }); e.caps = [...e.caps, ...(NB.NBCAPS[e.id]||[])]; });
+  ERAS.forEach(e=>{ if (TE.eras && TE.eras[e.id]) e.tel = TE.eras[e.id]; });
+  Object.keys(XT).forEach(k=>{ if (TE.extra && TE.extra[k]) XT[k].tel = TE.extra[k]; });
+  Object.entries(more).forEach(([k,m])=>{ const x = XT[k] = XT[k] || {}; x.tel = x.tel || {};
+    const put = (o, f, v) => { if (f.endsWith('_add')) { const b = f.slice(0,-4); o[b] = (o[b] || []).concat(v); } else o[f] = v; };
+    Object.entries(m.en).forEach(([f,v])=>put(x, f, v)); Object.entries(m.te).forEach(([f,v])=>put(x.tel, f, v)); if (m.links) x.links = m.links; });
+  buildMap(); applyUI(); drawSide(); drawCats();
+  const k0 = ERAS.findIndex(e=>e.id===location.hash.slice(1));
+  render(k0 >= 0 ? k0 : 7); refilter(); onThisDay();
+}).catch(err=>{ $('ledger').innerHTML = `<p class="note">${esc(t('loadErr'))}</p>`; console.error(err); });
+addEventListener('hashchange', ()=>{ const k = ERAS ? ERAS.findIndex(e=>e.id===location.hash.slice(1)) : -1; if (k>=0 && k!==cur) render(k); });
+}
+</script>
+</body>
+</html>

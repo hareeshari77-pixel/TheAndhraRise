@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Amaravati story in 3D · TheAndhraRise</title>
+<meta name="description" content="Scroll through Amaravati's story from 2014 to today on a 3D model of the capital: land pooling, the foundation stone, the three-capitals years, the farmers' protest, the restart and the approved Assembly, High Court and Secretariat designs.">
+<link rel="canonical" href="https://theandhrarise.com/amaravati-3d.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="TheAndhraRise">
+<meta property="og:title" content="The Amaravati story in 3D · TheAndhraRise"><meta property="og:description" content="From paddy fields to capital by law: Amaravati's story told on a 3D model of the city, with the approved Assembly, High Court and Secretariat designs.">
+<meta property="og:url" content="https://theandhrarise.com/amaravati-3d.html"><meta property="og:image" content="https://theandhrarise.com/og.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#F7F2E8">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+html,body{background:#EEF1EA}
+body{margin:0;color:#1F3A40}
+#c3{position:fixed;inset:0;z-index:0}
+#c3 canvas{display:block;touch-action:pan-y}
+body.exploring{overflow:hidden}
+body.exploring #c3 canvas{touch-action:none}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.06em}
+:lang(te) .mono{font-family:inherit;letter-spacing:0}
+.glass{background:rgba(255,253,248,.9);border:1px solid rgba(31,58,64,.12);box-shadow:0 10px 30px rgba(31,58,64,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:16px}
+.top{position:fixed;left:0;right:0;top:0;display:flex;align-items:center;gap:10px;padding:12px 18px;z-index:6;pointer-events:none}
+.top>*{pointer-events:auto}
+.top a.bk,.top .rp{color:#1F3A40;text-decoration:none;font:inherit;font-size:14px;border:1px solid rgba(31,58,64,.18);border-radius:999px;padding:6px 14px;background:rgba(255,253,248,.88);cursor:pointer}
+.top .rp{display:none}
+body.exploring .top .rp{display:inline-block}
+.top .grow{flex:1}
+.lang{display:flex;border:1px solid rgba(31,58,64,.18);border-radius:999px;padding:3px;background:rgba(255,253,248,.88)}
+.lang button{background:none;border:0;color:#1F3A40;font:inherit;font-size:13.5px;padding:5px 12px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#1F3A40;color:#fff;font-weight:700}
+.btn{border:1px solid rgba(31,58,64,.2);background:#fff;color:#1F3A40;border-radius:999px;padding:6px 13px;font:inherit;font-size:13px;line-height:1.25;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.btn.big{font-size:16px;padding:10px 18px;background:#C2593B;color:#fff;font-weight:700;border:0;margin-top:6px}
+.btn[aria-pressed=true]{background:#1F3A40;border-color:#1F3A40;color:#fff}
+.xp{display:none}
+body.exploring .xp{display:flex}
+.side{position:fixed;right:18px;top:62px;width:min(340px,calc(100vw - 36px));z-index:4;flex-direction:column;gap:10px}
+#card{padding:14px 16px;min-height:70px}
+#card .tip{margin:0;color:#5E6E6C;font-size:14px}
+#card .zh{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+#card .zh i{width:12px;height:12px;border-radius:3px}
+#card .zh b{font-size:17px}
+#card .zh code{margin-left:auto;color:#5E8C7A;font-size:12.5px}
+#card p{margin:7px 0 0;color:#3A5258;font-size:14px;line-height:1.45}
+#card .meta{color:#6B7A78;font-size:12.5px}
+#card .meta span{color:#A9472C}
+#card .src{font-size:12px;color:#6B7A78}
+#card .src a{color:#2C6B7D}
+.st{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.st.planned{background:#ECEDEE;color:#55626A}
+.st.building{background:#FBE7D3;color:#9A4F1C}
+.st.stopped{background:#E2ECD9;color:#4E6B3A}
+.st.done,.st.inuse,.st.partly{background:#DCEDEF;color:#245F69}
+.ctl{padding:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ctl input[type=search],.ctl select{flex:1 1 100%;background:#fff;border:1px solid rgba(31,58,64,.18);color:#1F3A40;border-radius:10px;padding:8px 11px;font:inherit;font-size:14px;min-width:0}
+.ctl select option{background:#fff}
+.yrow{display:flex;align-items:center;gap:10px;width:100%;font-size:13px;color:#5E6E6C}
+.yrow input{flex:1;accent-color:#C2593B}
+.yrow b{font:700 15px ui-monospace,Menlo,Consolas,monospace;color:#1F3A40;min-width:44px;text-align:right}
+#chips{position:fixed;left:50%;transform:translateX(-50%);bottom:52px;z-index:4;flex-wrap:wrap;justify-content:center;gap:6px;padding:8px;max-width:calc(100vw - 24px)}
+#chips button{border:1px solid rgba(31,58,64,.18);background:#fff;color:#1F3A40;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+#chips button[aria-pressed=true]{background:#1F3A40;border-color:#1F3A40;color:#fff}
+#chips i{width:9px;height:9px;border-radius:50%}
+.foot{position:fixed;left:0;right:0;bottom:0;z-index:4;padding:8px 18px 10px;pointer-events:none;background:linear-gradient(transparent,rgba(238,241,234,.9))}
+.foot p{margin:0;font-size:11.5px;color:#5E6E6C;max-width:900px}
+#labels{position:fixed;inset:0;pointer-events:none;z-index:2;overflow:hidden}
+.lb{position:absolute;left:0;top:0;white-space:nowrap;will-change:transform}
+.lb.v{font-size:12px;color:#1F3A40;font-weight:600;text-shadow:0 0 4px #fff,0 0 2px #fff,0 0 8px rgba(255,255,255,.9);margin:-7px 0 0 -4px;display:flex;gap:5px;align-items:center}
+.lb.v i{width:7px;height:7px;border-radius:50%;background:#C2593B;border:1.5px solid #fff}
+.lb.river{font-size:15px;letter-spacing:.4em;color:#2C6B7D;text-transform:uppercase;opacity:.8;text-shadow:0 0 6px #fff}
+.lb.old{font-size:13px;color:#A9472C;font-weight:600;text-shadow:0 0 6px #fff}
+.lb.camp{font-size:11px;color:#A9472C;font-weight:700;text-shadow:0 0 4px #fff,0 0 2px #fff;margin-left:-30px}
+.lb.lmk{margin:-44px 0 0 10px;padding:5px 9px;border-left:3px solid #C2593B;background:rgba(255,253,248,.95);box-shadow:0 4px 14px rgba(31,58,64,.15);border-radius:0 9px 9px 0;display:flex;flex-direction:column;gap:3px;align-items:flex-start}
+.lb.lmk b{color:#1F3A40;font-size:12.5px}
+#load{position:fixed;inset:0;display:grid;place-items:center;z-index:9;background:#EEF1EA;transition:opacity .8s}
+#load div{color:#2C6B7D;font-size:13px}
+#load div:after{content:'';display:block;height:2px;margin-top:10px;background:linear-gradient(90deg,transparent,#C2593B,transparent);background-size:200% 100%;animation:sc 1.2s linear infinite}
+@keyframes sc{from{background-position:200% 0}to{background-position:-200% 0}}
+body.ready #load{opacity:0;pointer-events:none}
+.nogl-msg{display:none}
+body.nogl .nogl-msg{display:grid;position:fixed;inset:0;place-items:center;z-index:10;background:#EEF1EA;text-align:center;padding:24px}
+body.nogl .nogl-msg a{color:#C2593B}
+@media (max-width:760px){
+ .top a.bk span,.top .rp{font-size:0}.top a.bk span:after{content:'';}.top .rp:after{content:'↺';font-size:16px}
+ .side{top:auto;bottom:104px;left:12px;right:12px;width:auto}
+ #card{min-height:0;padding:10px 12px;max-height:34vh;overflow:auto}
+ .ctl input[type=search],.ctl select{flex-basis:44%}
+ #chips{bottom:44px;flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;left:12px;right:12px;transform:none;max-width:none}
+ #chips button{flex:none}
+ .foot p{display:none}
+ .lb.lmk{font-size:11px}
+}
+
+/* ---------- story: modern layout ---------- */
+:root{--ez:cubic-bezier(.16,1,.3,1)}
+html{scroll-snap-type:y proximity}
+#story{position:relative;z-index:3}
+.ch{height:100vh;display:flex;align-items:center;padding:0 clamp(18px,4vw,56px);box-sizing:border-box;pointer-events:none;scroll-snap-align:start}
+.ch.right{justify-content:flex-end;align-items:flex-end;padding-right:clamp(90px,9vw,140px);padding-bottom:clamp(28px,5vh,56px)}
+.ch .card{position:relative;pointer-events:auto;width:min(460px,calc(100vw - 44px));padding:22px 24px 20px;opacity:0;transform:translateY(46px) scale(.97);filter:blur(10px);transition:opacity .8s var(--ez),transform 1s var(--ez),filter .8s var(--ez)}
+.ch.on .card{opacity:1;transform:none;filter:none}
+.ch.right .card{transform:translateX(60px) scale(.97)}
+.ch.right.on .card{transform:none}
+.ch .num{position:absolute;right:18px;top:6px;font:800 64px/1 "Hind Guntur",system-ui,sans-serif;color:transparent;-webkit-text-stroke:1.2px rgba(31,58,64,.14);pointer-events:none;transform:translateY(20px);opacity:0;transition:all 1.1s var(--ez) .15s}
+.ch.on .num{transform:none;opacity:1}
+.ch .k{color:#5E8C7A;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:0;transform:translateY(8px);transition:all .7s var(--ez) .1s}
+:lang(te) .ch .k{text-transform:none;letter-spacing:0}
+.ch.on .k{opacity:1;transform:none}
+.ch h2{margin:8px 0 10px;font-size:clamp(26px,3.1vw,38px);line-height:1.08;letter-spacing:-.01em;max-width:13em}
+.w{display:inline-block;opacity:0;transform:translateY(.55em) rotate(2deg);filter:blur(6px);transition:opacity .7s var(--ez),transform .9s var(--ez),filter .7s var(--ez);transition-delay:calc(.18s + var(--i)*45ms)}
+.ch.on .w{opacity:1;transform:none;filter:none}
+.ch p{margin:0 0 9px;color:#3A5258;font-size:15.5px;line-height:1.55;opacity:0;transform:translateY(12px);transition:all .8s var(--ez) .45s}
+.ch.on p{opacity:1;transform:none}
+.stat{display:flex;align-items:baseline;gap:10px;margin:2px 0 12px;opacity:0;transform:translateY(10px);transition:all .8s var(--ez) .35s}
+.ch.on .stat{opacity:1;transform:none}
+.stat b{font:800 clamp(34px,4vw,52px)/1 "Hind Guntur",system-ui,sans-serif;color:#C2593B;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stat span{color:#5E6E6C;font-size:14px;max-width:16em;line-height:1.3}
+.ch .lg{list-style:none;margin:12px 0 0;padding:12px 0 0;border-top:1px solid rgba(31,58,64,.12);display:grid;gap:9px}
+.ch .lg li{font-size:13px;color:#4A5E62;line-height:1.42;opacity:0;transform:translateX(-14px);transition:all .7s var(--ez);transition-delay:calc(.6s + var(--n)*90ms)}
+.ch.on .lg li{opacity:1;transform:none}
+.ch .lg li .d{display:block;color:#5E8C7A;font-size:11.5px;margin-bottom:1px;font-weight:600}
+.ch .lg li.cl{border-left:2px solid #C2593B;padding-left:9px}
+.ch .lg a{color:#C2593B;text-decoration:none}
+/* hero */
+.ch.hero{justify-content:center;text-align:center}
+.hero-in{pointer-events:auto;max-width:760px}
+.hero-in .k{color:#5E8C7A}
+.ttl{margin:10px 0 14px;font:800 clamp(64px,13vw,168px)/.95 "Hind Guntur",system-ui,sans-serif;letter-spacing:-.03em;color:#1F3A40;text-shadow:0 0 40px rgba(238,241,234,.9)}
+.ltr{display:inline-block;opacity:0;transform:translateY(.4em) scale(.9);filter:blur(12px);transition:all 1.2s var(--ez);transition-delay:calc(.15s + var(--i)*70ms)}
+.ltr.acc{color:#C2593B}
+.ch.hero.on .ltr{opacity:1;transform:none;filter:none}
+.hero-in p{max-width:34em;margin:0 auto;font-size:clamp(16px,1.5vw,19px);color:#3A5258;text-shadow:0 0 18px rgba(238,241,234,1),0 0 6px rgba(238,241,234,1)}
+.cue{margin-top:34px;display:inline-flex;flex-direction:column;align-items:center;gap:10px;color:#A9472C;font-size:13px;font-weight:600;opacity:0;transition:opacity 1s 1.4s}
+.ch.hero.on .cue{opacity:1}
+.cue span{width:1.5px;height:46px;background:linear-gradient(#C2593B,transparent);position:relative;overflow:hidden}
+.cue span:after{content:'';position:absolute;left:0;right:0;top:-40%;height:40%;background:#fff;animation:drip 1.8s var(--ez) infinite}
+@keyframes drip{to{top:110%}}
+/* full-bleed statements */
+.ch.statement{align-items:flex-end;padding-bottom:clamp(40px,8vh,90px)}
+.ch.statement .card{width:min(820px,calc(100vw - 44px));padding:0;background:none;border:0;box-shadow:none;backdrop-filter:none}
+.ch.statement h2{font-size:clamp(40px,6.4vw,92px);line-height:.98;max-width:12em;text-shadow:0 0 30px rgba(247,242,232,.95)}
+.ch.statement p{max-width:36em;font-size:16.5px;text-shadow:0 0 14px rgba(247,242,232,1)}
+.ch.statement .num{right:auto;left:0;top:-64px;font-size:88px}
+.ch.statement .lg{max-width:40em;background:rgba(255,253,248,.82);backdrop-filter:blur(8px);border:1px solid rgba(31,58,64,.1);border-radius:14px;padding:12px 14px}
+#band{position:fixed;left:0;right:0;bottom:0;height:72vh;z-index:2;pointer-events:none;background:linear-gradient(0deg,rgba(247,242,232,.96) 0%,rgba(247,242,232,.85) 35%,rgba(247,242,232,0) 100%);opacity:0;transition:opacity 1s var(--ez)}
+body.stmt #band{opacity:1}
+body.exploring #band{opacity:0}
+/* end */
+.ch.end{justify-content:center}
+.ch.end .card{text-align:center;width:min(520px,calc(100vw - 44px))}
+.ch.end h2{margin-left:auto;margin-right:auto}
+/* era wash */
+#tint{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.55;transition:background 1.6s ease;background:radial-gradient(120% 80% at 100% 0%,rgba(217,164,65,0),transparent 60%)}
+body[data-era=tdp] #tint{background:radial-gradient(110% 80% at 100% 0%,rgba(217,164,65,.22),transparent 60%)}
+body[data-era=ysr] #tint{background:radial-gradient(110% 80% at 100% 0%,rgba(111,168,196,.28),transparent 60%)}
+body[data-era=nda] #tint{background:radial-gradient(110% 80% at 100% 0%,rgba(194,89,59,.2),transparent 60%)}
+body[data-era=fut] #tint{background:radial-gradient(110% 80% at 100% 0%,rgba(94,140,122,.25),transparent 60%)}
+#flash{position:fixed;left:0;right:0;top:0;height:2px;z-index:7;pointer-events:none;background:linear-gradient(90deg,transparent,#C2593B 40%,#D9A441 60%,transparent);transform:translateX(-100%);opacity:0}
+#flash.go{animation:sweep 1.1s var(--ez)}
+@keyframes sweep{0%{transform:translateX(-100%);opacity:1}100%{transform:translateX(100%);opacity:0}}
+/* HUD */
+.yearbox{position:fixed;right:clamp(70px,7vw,110px);top:62px;z-index:4;text-align:right;pointer-events:none;transition:opacity .6s}
+body.athero .yearbox{opacity:0}
+body.rlay .yearbox{right:auto;left:clamp(18px,4vw,56px);text-align:left}
+body.exploring #story,body.exploring .yearbox,body.exploring #rail,body.exploring #prog,body.exploring #cnt{display:none}
+#yr{font:800 clamp(52px,7.4vw,104px)/1 "Hind Guntur",system-ui,sans-serif;color:#1F3A40;letter-spacing:-.03em;text-shadow:0 0 28px rgba(238,241,234,.95)}
+#yr .odo{display:inline-flex;height:1em;overflow:hidden}
+#yr .dg{display:inline-block;height:1em;overflow:hidden;width:.56em;text-align:center}
+#yr .strip{display:flex;flex-direction:column;transition:transform .9s var(--ez)}
+#yr .strip i{font-style:normal;height:1em;line-height:1}
+#yr .yt{display:none}
+#yr.txt .odo{display:none}#yr.txt .yt{display:inline}
+#ym{font-size:15px;font-weight:600;color:#5E8C7A;letter-spacing:.06em;text-transform:uppercase;margin-top:2px;text-shadow:0 0 10px #fff}
+:lang(te) #ym{text-transform:none;letter-spacing:0}
+#era{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:600;color:#1F3A40;background:rgba(255,253,248,.9);border:1px solid rgba(31,58,64,.14);border-radius:999px;padding:4px 11px;opacity:0;transform:translateY(-6px);transition:all .6s var(--ez)}
+#era.show{opacity:1;transform:none}
+#pc{margin-top:10px;color:#A9472C;font-size:13.5px;text-shadow:0 0 8px #fff;opacity:0;transform:translateY(-6px);transition:all .6s var(--ez)}
+#pc.show{opacity:1;transform:none}
+#pc b{font:800 34px/1 "Hind Guntur",system-ui,sans-serif;color:#C2593B;display:block;font-variant-numeric:tabular-nums}
+#prog{position:fixed;left:0;right:0;top:0;height:3px;z-index:6;background:rgba(31,58,64,.06)}
+#prog i{display:block;height:100%;background:linear-gradient(90deg,#5E8C7A,#D9A441,#C2593B);transform-origin:0 50%;transform:scaleX(0)}
+#rail{position:fixed;right:18px;top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:2px}
+#rail button{display:flex;align-items:center;justify-content:flex-end;gap:10px;background:none;border:0;padding:4px 0;cursor:pointer;font:inherit}
+#rail i{width:8px;height:8px;border-radius:50%;background:rgba(31,58,64,.22);transition:all .4s var(--ez);flex:none}
+#rail .past i{background:#5E8C7A}
+#rail .on i{width:12px;height:12px;background:#C2593B;box-shadow:0 0 0 4px rgba(194,89,59,.18)}
+#rail .lb2{font-size:11.5px;font-weight:700;color:#5E6E6C;opacity:.0;transform:translateX(6px);transition:all .3s var(--ez);text-align:right;white-space:nowrap}
+#rail .lb2 em{display:block;font-style:normal;font-weight:500;color:#1F3A40;font-size:12px;max-height:0;overflow:hidden;transition:max-height .3s}
+#rail button:hover .lb2,#rail .on .lb2{opacity:1;transform:none}
+#rail button:hover .lb2 em{max-height:1.4em}
+#rail .lb2{background:rgba(255,253,248,.0);padding:2px 6px;border-radius:6px}
+#rail button:hover .lb2{background:rgba(255,253,248,.92)}
+#cnt{position:fixed;left:50%;transform:translateX(-50%);top:16px;z-index:6;font:700 12px ui-monospace,Menlo,Consolas,monospace;color:#5E6E6C;letter-spacing:.12em;pointer-events:none}
+@media (prefers-reduced-motion: reduce){.w,.ltr,.ch .card,.ch p,.ch .lg li,.stat,.ch .k,.ch .num{transition:none!important;filter:none!important}}
+@media (max-width:760px){
+ .yearbox{top:56px;right:14px}#yr{font-size:44px}#ym{font-size:12px}#era{font-size:11px;max-width:230px;white-space:normal;text-align:right}#pc b{font-size:22px}
+ #rail{display:none}#cnt{top:60px;left:16px;transform:none}
+ body:not(.exploring) .lb.lmk,body:not(.exploring) .lb.camp{display:none!important}
+ body.rlay .yearbox{left:auto;right:14px;text-align:right}
+ .ch,.ch.right{align-items:flex-end;justify-content:center;padding:0 12px 16px}
+ .ch .card,.ch.right .card{width:100%;padding:16px 16px 14px;max-height:56vh;overflow:auto}
+ .ch.right .card{transform:translateY(46px) scale(.97)}
+ .ch .num{font-size:46px}
+ .ch p{font-size:14.5px}
+ .ch .lg li{font-size:12.5px}
+ .ch.statement{padding-bottom:20px}.ch.statement .card{max-height:70vh}
+ .ch.statement h2{font-size:clamp(34px,10vw,52px)}
+ .ch.statement .num{display:none}
+ .ttl{font-size:clamp(56px,17vw,90px)}
+ #band{height:80vh}
+}
+</style>
+</head>
+<body>
+<div id="c3" aria-hidden="true"></div>
+<div id="labels"></div>
+<header class="top">
+  <a class="bk" href="amaravati.html">← <span data-k="back">Amaravati story</span></a>
+  <button class="rp" id="replay" type="button" data-k="replay">Replay the story</button>
+  <div class="grow"></div>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en" type="button">English</button><button data-l="te" type="button">తెలుగు</button></div>
+</header>
+<div id="tint"></div><div id="band"></div><div id="prog"><i></i></div><div id="flash"></div><div id="cnt"></div><nav id="rail" aria-label="Chapters"></nav>
+<div class="yearbox" aria-live="polite"><div id="yr">2014</div><div id="ym"></div><div id="era"></div><div id="pc"><b id="pcn">0</b><span data-k="protest">days of protest</span></div></div>
+<main id="story"></main>
+<aside class="side xp">
+  <div id="card" class="glass" aria-live="polite"></div>
+  <div class="ctl glass">
+    <div class="yrow"><span data-k="year">Year</span><input id="ys" type="range" min="2014" max="2035" step="0.05" value="2026.9" aria-label="Year"><b id="ysv"></b></div>
+    <select id="land" aria-label="Fly to a landmark"></select>
+    <input id="find" type="search" list="vl" placeholder="Fly to a village" aria-label="Fly to a village"><datalist id="vl"></datalist>
+    <button class="btn" id="dsg" type="button" aria-pressed="false" data-k="design">Approved designs</button>
+    <button class="btn" id="lbl" type="button" aria-pressed="true" data-k="labels">Labels</button>
+    <button class="btn" id="fxb" type="button" aria-pressed="false" data-k="fx" style="display:none">Effects</button>
+  </div>
+</aside>
+<nav id="chips" class="glass xp" aria-label="Zone types"></nav>
+<div class="foot xp"><p id="note"></p></div>
+<div id="load"><div class="mono" data-k="load">Building the city</div></div>
+<div class="nogl-msg"><div><p data-k="nogl">Your browser cannot show 3D.</p><p><a href="amaravati.html" data-k="open2d">Open the Amaravati page</a></p></div></div>
+<script>document.getElementById('ys').addEventListener('input',function(){var v=+this.value;document.getElementById('ysv').textContent=v>=2030?'2030+':Math.floor(v);});document.getElementById('ysv').textContent='2026';</script>
+<script type="module" src="story3d.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+# Source: APCRDA, Status of economic projects report (crda.ap.gov.in/APCRDAV2/Views/Statusofeconomicprojectsreport.aspx), fetched 27 Nov 2026
+Bank|Punjab National Bank (PNB)|0.4|Uddandarayunipalem
+Bank|Bank of Baroda|0.4|Uddandarayunipalem
+Bank|State Bank of India|3|Uddandarayunipalem
+Bank|APCOB Office|0.495|Rayapudi
+Bank|Indian Bank|0.4|Uddandarayunipalem
+Bank|Canara Bank|0.4|Uddandarayunipalem
+Bank|IDBI Bank|0.4|Uddandarayunipalem
+Bank|Union Bank of India|0.4|Uddandarayunipalem
+Bank|Central Bank of India|0.4|Uddandarayunipalem, Velagapudi
+Bank|Bank of India|0.4|Uddandarayunipalem
+Bank|Coastal Bank|0.4|Uddandarayunipalem
+Bank|Reserve Bank of India (RBI)|3|Nelapadu
+Bank|AP Grameena Bank|2|Uddandarayunipalem
+Bank|Indian Overseas Bank (IOB)|0.4|Uddandarayunipalem, Velagapudi
+Bank|RBI - Residential|4.04|Inavolu
+Bank|Karur Vysya Bank - Office|0.435|Uddandarayunipalem
+Bank|NABARD - Residential|1|Inavolu
+Bank|PNB - Residential|0.5|Inavolu
+Bank|APCOB - Residential|2.2|Inavolu
+Bank|SBI - Residential|2.05|Inavolu
+Bank|Bank of Baroda - Residential|1.15|Inavolu
+Bank|Canara Bank - Residential|0.8|Inavolu
+Bank|Bank of India - Residential|0.82|Inavolu
+Education|National Institute of Design (NID)|50|Sakhamuru
+Education|IGNOU|0.8|Rayapudi
+Education|VIT-AP University (phase 1)|100|Sakhamuru, Inavolu, Velagapudi
+Education|SRM University-AP (phase 1)|100|Kuragallu
+Education|Amrita Vishwa Vidyapeetham (Mata Amritanandamayi Math)|150|Kuragallu, Nowluru
+Education|N. St. Mathew's Public School|3|Thulluru
+Education|L&T (education)|4|Nidamarru
+Education|Central Chinmaya Mission Trust (school)|3|Nelapadu
+Education|Podar International School|3|Mandadam
+Education|Basil-woods International School|4|Mandadam
+Education|Law University|55|Sakhamuru
+Education|BITS Pilani|70.011|Mandadam, Venkatapalem
+Education|XLRI|61.79|Inavolu
+Education|Global Indian International School (GIIS)|4|Sakhamuru
+Education|DAV School (Amaravati Educational and Cultural Academy)|3|Abbarajupalem
+Education|Kendriya Vidyalaya|5|Sakhamuru
+Education|CITD|5|Nidamarru
+Education|Sancta Maria International School|7.97|Thulluru
+Education|Ryan International School|3.902|Inavolu, Mandadam
+Education|Shree Swaminarayan Gurukul International School|4.235|Nekkallu
+Education|Bedford School (Hyderabad Educational Academy)|8|Thulluru
+Education|VIT-AP University (phase 2)|100|Inavolu, Sakhamuru, Velagapudi
+Education|SRM University-AP (phase 2)|100|Kuragallu
+Education|National Academy of Construction (NAC)|5|Thulluru
+State govt|SDPO office|0.42|Velagapudi
+State govt|State Forensic Science Lab|5|Thulluru
+State govt|APNRTS|5.58|Rayapudi
+State govt|AP Disaster Response and Fire Services|0.5|Nelapadu
+State govt|Quantum Valley|50|Uddandarayunipalem, Lingayapalem
+State govt|Civil Services Institute|4|Venkatapalem
+State govt|APPRI|4|Nowluru
+State govt|APSIRD&PR|5.043|Kuragallu, Nowluru
+State govt|Judicial Academy|4.83|Pichikalepalem
+State govt|APHRDI|9.784|Sakhamuru
+State govt|EPTRI|0.751|Borupalem, Dondapadu
+State govt|AP HR Department|9.335|Sakhamuru
+State govt|APIIC|8|Mandadam
+Central govt|Zoological Survey of India|2|Abbarajupalem, Rayapudi
+Central govt|NABARD|1|Uddandarayunipalem
+Central govt|CPWD|5.53|Rayapudi
+Central govt|CPWD|17|Inavolu
+Central govt|MEA Videshi Bhavan|2|Rayapudi
+Central govt|Department of Posts|1|Rayapudi
+Central govt|NTPC|1.5|Rayapudi
+Central govt|COSMOS 2 Planetarium (Indian Institute of Astrophysics)|5|Ananthavaram
+Central govt|CAG office|2.837|Rayapudi
+Central govt|LIC|0.4|Uddandarayunipalem
+Central govt|Bureau of Immigration|0.5|Ananthavaram
+Central govt|India Meteorological Department|1|Ananthavaram
+Central govt|CBSE regional office|0.8|Rayapudi
+Central govt|SEBI|1.78|Nelapadu
+Central govt|CBI|2|Rayapudi
+Central govt|Income Tax Department|2|Rayapudi
+Central govt|CAG residential|5|Inavolu
+Central govt|HUDCO|9.17|Inavolu
+Central govt|National Institute of Naturopathy (AYUSH)|23.127|Sakhamuru
+Central govt|Subsidiary Intelligence Bureau|1|Pichikalepalem
+Central govt|NFDB|2.02|Nekkallu
+Central PSU|New India Assurance|0.4|Uddandarayunipalem, Velagapudi
+Central PSU|HPCL|0.5|Nidamarru
+Central PSU|FCI office|0.5|Nelapadu
+Central PSU|FCI residential|0.6|Inavolu
+Central PSU|New India Assurance residential|0.5|Inavolu
+Central PSU|BPCL office|1.34|Nidamarru
+Central PSU|BPCL residential|1.1|Inavolu
+Healthcare|Basavatarakam Cancer Institute|21|Thulluru
+Healthcare|BISER medical college (Aditya Educational Society)|23|Nidamarru
+Healthcare|LV Prasad Eye Institute|12|Abbarajupalem
+Healthcare|Indian Red Cross Society|0.78|Abbarajupalem
+Healthcare|KIMS hospital|2|Nidamarru
+Healthcare|Rainbow Children's Hospital|2|Ananthavaram
+Healthcare|ESIC|25|Nekkallu
+Hotel|Manjeera Hotels & Resorts consortium|2|Rayapudi
+Hotel|Daspalla Hotels (150 keys)|2|Sakhamuru
+Hotel|Malaxmi Infra Ventures|6.5|Mandadam
+Hotel|Varun Hospitality|6.5|Lingayapalem
+Hotel|Kandhari Hotels (Fortune)|1|Thulluru
+Hotel|Indroyal Hotels|4|Sakhamuru
+Hotel|Om Sree Bhavaa Sai Associates (Hyatt)|6.5|Thulluru
+Hotel|Green Park Hotels & Resorts|2|Nowluru
+Hotel|Courtyard by Marriott (Southern Globe Hotels)|2|Lingayapalem
+Hotel|Kinara Group of Hotels|1|Mandadam
+Hotel|GV Estates & Hotels consortium|6.5|Mandadam
+Others|Brahma Kumaris Educational Society|10|Thulluru
+Others|TTD (Venkateswara temple)|25|Venkatapalem
+Others|Ramakrishna Mission|2|Nidamarru
+Others|BJP party office|1.43|Venkatapalem
+Others|CII|4|Pichikalepalem
+Others|Art of Living|3.71|Sakhamuru
+Others|Isha Foundation|3.75|Ananthavaram
+Sports|Gopichand Badminton Academy|12|Abbarajupalem
+Sports|International Cricket Academy (MSK Prasad)|12|Pichikalepalem
