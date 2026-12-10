@@ -83,7 +83,7 @@
       share:'Share your year', shareP:'Send this card to family on WhatsApp, or ask them: what was Andhra like the year you were born?',
       shareB:'Share', wa:'WhatsApp', dl:'Download image', copy:'Copy link', copied:'Link copied', saved:'Image saved',
       shareT:'I was born in {y}. {cm} was chief minister. What was happening in Andhra the year you were born?',
-      card1:'BORN IN', cardCM:'Chief Minister', cardPM:'Prime Minister', cardYr:'That year', cardFoot:'What happened in yours? theandhrarise.com/born',
+      card1:'BORN IN', cardCM:'Chief Minister', cardPM:'Prime Minister', cardYr:'That year', cardNear:'Grey dates: from the years just before or after.', cardFoot:'What happened in yours? theandhrarise.com/born',
       jumpL:'Try:', from:'from', to:'to', today:'today', pr:"President's rule", acting:'(acting)', mostly:'for most of the year', after:'then',
       cat:{pol:'Politics',war:'Conflict',cul:'Culture',fai:'Faith',eco:'Economy',mov:'Society',ppl:'People',dis:'Disaster'}},
     te:{born:'{y}లో పుట్టారు', bornD:'{d}న పుట్టారు', you:'మీరు', age:'{n}', ap:'ఆంధ్రప్రదేశ్', apAge:'{n} ఏళ్ళు', apLater:'{n} ఏళ్ళ తర్వాత ఏర్పడింది', apSame:'అదే ఏడాది ఏర్పడింది',
@@ -99,7 +99,7 @@
       share:'మీ ఏడాదిని పంచుకోండి', shareP:'ఈ కార్డును కుటుంబానికి వాట్సాప్‌లో పంపండి, లేదా వాళ్ళని అడగండి: మీరు పుట్టిన ఏడాది ఆంధ్ర ఎలా ఉండేది?',
       shareB:'పంచుకోండి', wa:'వాట్సాప్', dl:'చిత్రం దించుకోండి', copy:'లింక్ కాపీ', copied:'లింక్ కాపీ అయింది', saved:'చిత్రం సేవ్ అయింది',
       shareT:'నేను {y}లో పుట్టాను. అప్పుడు {cm} ముఖ్యమంత్రి. మీరు పుట్టిన ఏడాది ఆంధ్రలో ఏం జరిగిందో చూడండి.',
-      card1:'పుట్టిన ఏడు', cardCM:'ముఖ్యమంత్రి', cardPM:'ప్రధానమంత్రి', cardYr:'ఆ ఏడాది', cardFoot:'మీ ఏడాది ఎలా ఉంది? theandhrarise.com/born',
+      card1:'పుట్టిన ఏడు', cardCM:'ముఖ్యమంత్రి', cardPM:'ప్రధానమంత్రి', cardYr:'ఆ ఏడాది', cardNear:'బూడిద రంగు తేదీలు: ముందు లేదా తర్వాతి సంవత్సరాలవి.', cardFoot:'మీ ఏడాది ఎలా ఉంది? theandhrarise.com/born',
       jumpL:'ఇవి చూడండి:', from:'నుంచి', to:'వరకు', today:'నేటి వరకు', pr:'రాష్ట్రపతి పాలన', acting:'(తాత్కాలిక)', mostly:'ఏడాదిలో ఎక్కువ కాలం', after:'తర్వాత',
       cat:{pol:'రాజకీయం',war:'సంఘర్షణ',cul:'సంస్కృతి',fai:'మతం',eco:'ఆర్థికం',mov:'సమాజం',ppl:'వ్యక్తులు',dis:'విపత్తు'}}};
   var CC = {pol:'#2F5C8F',war:'#A33A2E',cul:'#A8741A',fai:'#6B4F8A',eco:'#2F6D55',mov:'#C2593B',ppl:'#5D6F3A',dis:'#6B7A78'};
@@ -253,7 +253,7 @@
     try { history.replaceState(null, '', '?y=' + y); } catch(e){}
     var txt = u('shareT', {y: y, cm: cmName || (L === 'te' ? 'బ్రిటిష్ పాలన' : 'British rule')});
     $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(txt + ' ' + url);
-    drawCard(y, d, cmName, pmName, firstEv);
+    drawCard(y, d, cmName, pmName, cardEvents(y));
     $('sh').onclick = function(){ var cv = $('cv'), data = {title: 'TheAndhraRise', text: txt, url: url};
       if (!navigator.share){ copy(txt + ' ' + url); return; }
       cv.toBlob(function(b){ var f = b && new File([b], 'born-in-' + y + '.png', {type: 'image/png'});
@@ -274,30 +274,54 @@
     if (matchMedia('(prefers-reduced-motion: reduce)').matches){ b.textContent = n; return; }
     (function step(t){ var k = Math.min(1, (t - t0) / dur); b.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); })(t0); }
 
+  // up to five events for the share card: that year first (varied topics), then the nearest years, labelled
+  function cardEvents(y){
+    var E = EV.events, M = (AM && y >= 2014) ? AM.log.filter(function(x){ return x.m && +x.d.slice(0, 4) === y; }).map(function(x){ var p = x.d.split('-');
+      return {k: +x.d.replace(/-/g, ''), y: y, c: 'pol', t: x.t, tt: x.tt || x.t, md: p[1] + '-' + p[2], amr: 1}; }) : [];
+    function pick(list, n){ list = list.slice().sort(function(a, b){ return a.k - b.k; }); var out = [], seen = {};
+      list.forEach(function(e){ if (out.length < n && !seen[e.c]){ seen[e.c] = 1; out.push(e); } });
+      list.forEach(function(e){ if (out.length < n && out.indexOf(e) < 0) out.push(e); });
+      return out.sort(function(a, b){ return a.k - b.k; }); }
+    var out = pick(E.filter(function(e){ return e.y === y; }).concat(M), 5).map(function(e){ return {e: e, near: false}; });
+    for (var dlt = 1; out.length < 5 && dlt <= 4; dlt++) [y - dlt, y + dlt].forEach(function(z){ if (out.length >= 5 || z > CUR) return;
+      pick(E.filter(function(e){ return e.y === z; }), 5 - out.length).forEach(function(e){ if (out.length < 5) out.push({e: e, near: true}); }); });
+    return out; }
+
   // ---------- share card (1080 × 1350)
-  function wrap(c, text, x, y, w, lh, max){ var words = text.split(' '), line = '', n = 0;
-    for (var i = 0; i < words.length; i++){ var t = line ? line + ' ' + words[i] : words[i];
-      if (c.measureText(t).width > w && line){ if (n === max - 1){ while (c.measureText(line + '…').width > w) line = line.slice(0, -1); c.fillText(line + '…', x, y); return y + lh; }
-        c.fillText(line, x, y); y += lh; n++; line = words[i]; } else line = t; }
-    c.fillText(line, x, y); return y + lh; }
-  function drawCard(y, d, cm, pm, ev){
+  function lines(c, text, w, first){ var words = text.split(' '), out = [], line = '', lim = w - (first || 0);
+    words.forEach(function(wd){ var t = line ? line + ' ' + wd : wd; if (c.measureText(t).width > lim && line){ out.push(line); line = wd; lim = w; } else line = t; });
+    if (line) out.push(line); return out; }
+  function clip(c, ls, max, w){ if (ls.length <= max) return ls; ls = ls.slice(0, max); var l = ls[max - 1]; while (l && c.measureText(l + '…').width > w) l = l.replace(/\s*\S+$/, ''); ls[max - 1] = l + '…'; return ls; }
+  function drawCard(y, d, cm, pm, evs){
     var cv = $('cv'); if (!cv) return; var c = cv.getContext('2d'), W = 1080, H = 1350, F = '"Hind Guntur", system-ui, sans-serif';
-    (document.fonts ? document.fonts.load('700 40px "Hind Guntur"').then(function(){ return document.fonts.load('500 40px "Hind Guntur"'); }) : Promise.resolve()).then(function(){
+    (document.fonts ? Promise.all(['700 40px "Hind Guntur"', '600 40px "Hind Guntur"', '500 40px "Hind Guntur"'].map(function(f){ return document.fonts.load(f); })) : Promise.resolve()).then(function(){
       var g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#FFFDF8'); g.addColorStop(.6, '#F8EBD3'); g.addColorStop(1, '#F1D9B0');
       c.fillStyle = g; c.fillRect(0, 0, W, H);
-      var r = c.createRadialGradient(W - 120, 160, 10, W - 120, 160, 420); r.addColorStop(0, 'rgba(217,164,65,.45)'); r.addColorStop(1, 'rgba(217,164,65,0)'); c.fillStyle = r; c.fillRect(0, 0, W, H);
-      // river lines
-      c.strokeStyle = 'rgba(111,168,196,.35)'; c.lineWidth = 3;
-      for (var k = 0; k < 4; k++){ c.beginPath(); c.moveTo(0, 1060 + k * 26); c.bezierCurveTo(300, 1000 + k * 30, 640, 1130 + k * 20, W, 1040 + k * 28); c.stroke(); }
-      c.textBaseline = 'alphabetic'; c.fillStyle = '#A8741A'; c.font = '600 38px ' + F; c.fillText(u('card1'), 80, 140);
-      c.fillStyle = '#A8741A'; c.font = '700 300px ' + F; c.fillText(String(y), 64, 420);
-      c.fillStyle = '#1F3A40'; var yy = 540;
-      function row(label, val){ if (!val) return; c.font = '600 30px ' + F; c.fillStyle = '#C2593B'; c.fillText(label, 80, yy); yy += 56; c.font = '700 60px ' + F; c.fillStyle = '#1F3A40'; yy = wrap(c, val, 80, yy, 920, 70, 2) + 30; }
-      row(u('cardCM'), cm || (L === 'te' ? U.te.madrasP : U.en.madrasP)); row(u('cardPM'), pm);
-      if (ev){ c.font = '600 30px ' + F; c.fillStyle = '#C2593B'; c.fillText(u('cardYr'), 80, yy); yy += 52; c.font = '500 46px ' + F; c.fillStyle = '#3A5258'; wrap(c, L === 'te' ? ev.tt : ev.t, 80, yy, 920, 60, 4); }
-      c.fillStyle = '#1F3A40'; c.fillRect(0, H - 130, W, 130);
-      c.fillStyle = '#E8B24A'; c.beginPath(); c.arc(118, H - 52, 30, Math.PI, 0); c.fill();
-      c.fillStyle = '#fff'; c.font = '600 34px ' + F; c.fillText(u('cardFoot'), 176, H - 52);
+      var r = c.createRadialGradient(W - 120, 140, 10, W - 120, 140, 420); r.addColorStop(0, 'rgba(217,164,65,.45)'); r.addColorStop(1, 'rgba(217,164,65,0)'); c.fillStyle = r; c.fillRect(0, 0, W, H);
+      c.textBaseline = 'alphabetic';
+      // year + who
+      c.fillStyle = '#A8741A'; c.font = '600 32px ' + F; c.fillText(u('card1'), 72, 104);
+      c.font = '700 190px ' + F; c.fillText(String(y), 60, 278);
+      function who(label, val, x){ if (!val) return; c.font = '600 26px ' + F; c.fillStyle = '#C2593B'; c.fillText(label, x, 352);
+        c.font = '700 38px ' + F; c.fillStyle = '#1F3A40'; clip(c, lines(c, val, 440), 2, 440).forEach(function(l, i){ c.fillText(l, x, 400 + i * 44); }); }
+      who(u('cardCM'), cm || (L === 'te' ? U.te.madrasP : U.en.madrasP), 72); who(u('cardPM'), pm, 560);
+      // events
+      c.strokeStyle = 'rgba(31,58,64,.15)'; c.lineWidth = 2; c.beginPath(); c.moveTo(72, 488); c.lineTo(W - 72, 488); c.stroke();
+      c.font = '600 28px ' + F; c.fillStyle = '#C2593B'; c.fillText(u('cardYr'), 72, 540);
+      var yy = 596, nearNote = false;
+      evs.forEach(function(o){ var e = o.e, lab = o.near ? String(e.y) : (e.md ? fdm(e.y + '-' + e.md) : String(e.y));
+        if (o.near) nearNote = true;
+        c.fillStyle = CC[e.c] || '#A8741A'; c.beginPath(); c.arc(84, yy - 11, 8, 0, Math.PI * 2); c.fill();
+        c.font = '700 30px ' + F; c.fillStyle = o.near ? '#6B7A78' : '#A8741A'; var lw = c.measureText(lab + '  ').width;
+        c.fillText(lab, 108, yy);
+        c.font = '500 31px ' + F; c.fillStyle = '#1F3A40';
+        var ls = clip(c, lines(c, L === 'te' ? e.tt : e.t, 900, lw), 2, 900);
+        ls.forEach(function(l, i){ c.fillText(l, i ? 108 : 108 + lw, yy + i * 40); });
+        yy += ls.length * 40 + 26; });
+      if (nearNote){ c.font = '500 22px ' + F; c.fillStyle = '#6B7A78'; c.fillText(u('cardNear'), 108, Math.min(yy + 4, H - 150)); }
+      c.fillStyle = '#1F3A40'; c.fillRect(0, H - 120, W, 120);
+      c.fillStyle = '#E8B24A'; c.beginPath(); c.arc(112, H - 48, 28, Math.PI, 0); c.fill();
+      c.fillStyle = '#fff'; c.font = '600 32px ' + F; c.fillText(u('cardFoot'), 168, H - 48);
     });
   }
   paint();
