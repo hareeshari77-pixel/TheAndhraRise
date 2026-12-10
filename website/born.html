@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Born in… · What was happening in Andhra the year you were born · TheAndhraRise</title>
+<meta name="description" content="Pick the year you were born and see who ran Andhra Pradesh, Telangana and India, what happened that year, and how much has changed in your lifetime. In English and Telugu.">
+<link rel="canonical" href="https://theandhrarise.com/born.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="TheAndhraRise">
+<meta property="og:title" content="Born in… · What was Andhra like the year you were born?"><meta property="og:description" content="Who was chief minister, what made news and how much has changed in your lifetime.">
+<meta property="og:url" content="https://theandhrarise.com/born.html"><meta property="og:image" content="https://theandhrarise.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN"><meta property="og:locale:alternate" content="te_IN"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7F2E8">
+<link rel="preload" href="fonts/HindGuntur-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="nav.css">
+<link rel="stylesheet" href="play.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arise" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1F3A40"/><path d="M17 42a15 15 0 0 1 30 0z" fill="#E8B24A"/><g stroke="#E8B24A" stroke-width="3.4" stroke-linecap="round"><path d="M32 13v6M18.5 19.5l4 4M45.5 19.5l-4 4M10 31h5M49 31h5"/></g><path d="M9 43h46" stroke="#E2774F" stroke-width="3.6" stroke-linecap="round"/><path d="M17 50h30" stroke="#E2774F" stroke-width="3" stroke-linecap="round" opacity=".55"/></symbol></svg>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<header class="top solid" id="top">
+  <a class="brand" href="index.html" aria-label="TheAndhraRise home"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#arise"/></svg><span>The<b>Andhra</b><em>Rise</em></span></a>
+  <div class="grow"></div>
+  <nav class="snav" id="snav" aria-label="Site"><a data-nav="home" href="index.html">Home</a><a data-nav="story" href="map.html">3D story</a><a data-nav="map" href="map.html#explore">Today's map</a><a data-nav="atlas" href="atlas.html">Atlas</a><a data-nav="amaravati" href="amaravati.html">Amaravati</a><a data-nav="born" href="born.html">Born in</a><a data-nav="quiz" href="quiz.html">Quiz</a><a data-nav="about" href="about.html">About</a></nav>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en" type="button">English</button><button data-l="te" type="button">తెలుగు</button></div>
+  <button class="mbtn" type="button" aria-controls="snav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</header>
+
+<main id="main" class="play">
+  <p class="kick" data-t="kick">Born in…</p>
+  <h1 data-t="h1">What was happening in Andhra the year you were born?</h1>
+  <p class="lead" data-t="lead">Pick a year. See who ran the state and the country, what made news, and how much has changed since.</p>
+
+  <form class="pick card" id="pick" autocomplete="off">
+    <div class="yr">
+      <button type="button" id="dn" aria-label="Previous year">−</button>
+      <input id="y" type="number" inputmode="numeric" min="1900" max="2026" value="1995" aria-label="Year of birth">
+      <button type="button" id="up" aria-label="Next year">+</button>
+    </div>
+    <input id="rg" type="range" min="1900" max="2026" value="1995" aria-label="Year of birth">
+    <div class="row">
+      <label><span data-t="exact">Add your birthday for the exact chief minister (optional)</span> <input id="d" type="date" min="1900-01-01"></label>
+      <button class="btn go" type="submit" data-t="go">Show my year</button>
+    </div>
+  </form>
+  <div class="jump" id="jump" aria-label="Try another year"></div>
+
+  <div id="res" aria-live="polite"></div>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+
+<footer>
+  <div><a class="brand" href="index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#arise"/></svg><span>The<b>Andhra</b><em>Rise</em></span></a>
+    <p data-t="fP">The history of the Telugu lands, told on a map.</p>
+    <p data-t="fNote">Chief ministers and prime ministers from the official lists; events from the site's atlas of dated events, each with its source.</p><p>© 2026 TheAndhraRise</p></div>
+  <nav aria-label="Footer"><a data-nav="story" href="map.html">3D story</a><a data-nav="atlas" href="atlas.html">Atlas</a><a data-nav="amaravati" href="amaravati.html">Amaravati</a><a data-nav="born" href="born.html">Born in</a><a data-nav="quiz" href="quiz.html">Quiz</a><a data-nav="about" href="about.html">About</a></nav>
+</footer>
+
+<script src="nav.js"></script>
+<script>
+(function(){
+  var S = {te:{
+    skip:'ప్రధాన భాగానికి వెళ్ళండి', kick:'మీ పుట్టిన ఏడు', h1:'మీరు పుట్టిన ఏడాది ఆంధ్రలో ఏం జరిగింది?',
+    lead:'ఒక సంవత్సరం ఎంచుకోండి. అప్పుడు రాష్ట్రాన్ని, దేశాన్ని ఎవరు పాలించారు, ఏ వార్తలు వచ్చాయి, అప్పటి నుంచి ఎంత మారిందో చూడండి.',
+    exact:'సరైన ముఖ్యమంత్రి కోసం మీ పుట్టిన తేదీ ఇవ్వండి (ఐచ్ఛికం)', go:'నా ఏడాది చూపించు',
+    fP:'తెలుగు నేల చరిత్ర, పటం మీద.', fNote:'ముఖ్యమంత్రులు, ప్రధానమంత్రుల వివరాలు అధికారిక జాబితాల నుంచి; సంఘటనలు ఈ సైట్ అట్లాస్ నుంచి, ఒక్కోదానికి ఆధారంతో.',
+    title:'మీ పుట్టిన ఏడు · TheAndhraRise'}};
+  var U = {
+    en:{born:'Born in {y}', bornD:'Born on {d}', you:'You', age:'{n}', ap:'Andhra Pradesh', apAge:'{n} years old', apLater:'formed {n} years later', apSame:'formed that year',
+      tg:'Telangana', tgAge:'{n} years old', heads:'Who was in charge', cmAP:'Chief Minister, Andhra Pradesh', cmAS:'Chief Minister, Andhra State',
+      madras:'Coastal Andhra & Rayalaseema', madrasP:'Part of the Madras Presidency, ruled from Madras by the British', madrasS:'Part of Madras State, governed from Madras',
+      cmTG:'Chief Minister, Telangana', hyd:'Hyderabad State (Telangana region)', pm:'Prime Minister of India', raj:'India', rajP:'Under British rule; no prime minister yet',
+      also:'Also that year', period:'The period', open:'Read this period in the atlas →', what:'What happened in {y}', around:'Around then',
+      none:'No events on our timeline for this exact year, so here are the nearest ones.', bday:'Also on your birthday, {d}', srcL:'source',
+      life:'In your lifetime', lCM:'chief ministers of Andhra Pradesh', lPM:'prime ministers of India', lEV:'of the {t} events on this site have happened since you were born',
+      lTG:'your age when Telangana became a state (2 Jun 2014)', lAP:'your age when Andhra Pradesh was formed (1 Nov 1956)', lAM:'your age when Amaravati\'s foundation stone was laid (22 Oct 2015)',
+      lAMx:'Amaravati updates logged since you were born',
+      amr:'Amaravati in {y}', amrN:'{n} entries in our Amaravati log for {y}.', amrMore:'Open the Amaravati story →',
+      share:'Share your year', shareP:'Send this card to family on WhatsApp, or ask them: what was Andhra like the year you were born?',
+      shareB:'Share', wa:'WhatsApp', dl:'Download image', copy:'Copy link', copied:'Link copied', saved:'Image saved',
+      shareT:'I was born in {y}. {cm} was chief minister. What was happening in Andhra the year you were born?',
+      card1:'BORN IN', cardCM:'Chief Minister', cardPM:'Prime Minister', cardYr:'That year', cardFoot:'What happened in yours? theandhrarise.com/born',
+      jumpL:'Try:', from:'from', to:'to', today:'today', pr:"President's rule", acting:'(acting)', mostly:'for most of the year', after:'then',
+      cat:{pol:'Politics',war:'Conflict',cul:'Culture',fai:'Faith',eco:'Economy',mov:'Society',ppl:'People',dis:'Disaster'}},
+    te:{born:'{y}లో పుట్టారు', bornD:'{d}న పుట్టారు', you:'మీరు', age:'{n}', ap:'ఆంధ్రప్రదేశ్', apAge:'{n} ఏళ్ళు', apLater:'{n} ఏళ్ళ తర్వాత ఏర్పడింది', apSame:'అదే ఏడాది ఏర్పడింది',
+      tg:'తెలంగాణ', tgAge:'{n} ఏళ్ళు', heads:'అప్పుడు పాలకులు', cmAP:'ఆంధ్రప్రదేశ్ ముఖ్యమంత్రి', cmAS:'ఆంధ్ర రాష్ట్ర ముఖ్యమంత్రి',
+      madras:'కోస్తాంధ్ర, రాయలసీమ', madrasP:'మద్రాసు ప్రెసిడెన్సీలో భాగం, బ్రిటిష్ వారి పాలన', madrasS:'మద్రాసు రాష్ట్రంలో భాగం, మద్రాసు నుంచి పాలన',
+      cmTG:'తెలంగాణ ముఖ్యమంత్రి', hyd:'హైదరాబాద్ రాష్ట్రం (తెలంగాణ ప్రాంతం)', pm:'భారత ప్రధానమంత్రి', raj:'భారతదేశం', rajP:'బ్రిటిష్ పాలనలో; అప్పటికి ప్రధానమంత్రి లేరు',
+      also:'అదే ఏడాది', period:'ఆ కాలం', open:'అట్లాస్‌లో ఈ కాలం చదవండి →', what:'{y}లో ఏం జరిగింది', around:'ఆ దగ్గర్లో',
+      none:'సరిగ్గా ఈ ఏడాదికి మా కాలక్రమంలో సంఘటనలు లేవు; దగ్గరివి ఇవి.', bday:'మీ పుట్టినరోజు {d}న కూడా', srcL:'ఆధారం',
+      life:'మీ జీవితకాలంలో', lCM:'ఆంధ్రప్రదేశ్ ముఖ్యమంత్రులు', lPM:'భారత ప్రధానమంత్రులు', lEV:'ఈ సైట్‌లోని {t} సంఘటనల్లో మీరు పుట్టాక జరిగినవి',
+      lTG:'తెలంగాణ రాష్ట్రం ఏర్పడినప్పుడు (2 జూన్ 2014) మీ వయసు', lAP:'ఆంధ్రప్రదేశ్ ఏర్పడినప్పుడు (1 నవంబరు 1956) మీ వయసు', lAM:'అమరావతి శంకుస్థాపన (22 అక్టోబరు 2015) నాటికి మీ వయసు',
+      lAMx:'మీరు పుట్టాక నమోదైన అమరావతి సంఘటనలు',
+      amr:'{y}లో అమరావతి', amrN:'{y}కి మా అమరావతి లాగ్‌లో {n} సంఘటనలు.', amrMore:'అమరావతి కథ చూడండి →',
+      share:'మీ ఏడాదిని పంచుకోండి', shareP:'ఈ కార్డును కుటుంబానికి వాట్సాప్‌లో పంపండి, లేదా వాళ్ళని అడగండి: మీరు పుట్టిన ఏడాది ఆంధ్ర ఎలా ఉండేది?',
+      shareB:'పంచుకోండి', wa:'వాట్సాప్', dl:'చిత్రం దించుకోండి', copy:'లింక్ కాపీ', copied:'లింక్ కాపీ అయింది', saved:'చిత్రం సేవ్ అయింది',
+      shareT:'నేను {y}లో పుట్టాను. అప్పుడు {cm} ముఖ్యమంత్రి. మీరు పుట్టిన ఏడాది ఆంధ్రలో ఏం జరిగిందో చూడండి.',
+      card1:'పుట్టిన ఏడు', cardCM:'ముఖ్యమంత్రి', cardPM:'ప్రధానమంత్రి', cardYr:'ఆ ఏడాది', cardFoot:'మీ ఏడాది ఎలా ఉంది? theandhrarise.com/born',
+      jumpL:'ఇవి చూడండి:', from:'నుంచి', to:'వరకు', today:'నేటి వరకు', pr:'రాష్ట్రపతి పాలన', acting:'(తాత్కాలిక)', mostly:'ఏడాదిలో ఎక్కువ కాలం', after:'తర్వాత',
+      cat:{pol:'రాజకీయం',war:'సంఘర్షణ',cul:'సంస్కృతి',fai:'మతం',eco:'ఆర్థికం',mov:'సమాజం',ppl:'వ్యక్తులు',dis:'విపత్తు'}}};
+  var CC = {pol:'#2F5C8F',war:'#A33A2E',cul:'#A8741A',fai:'#6B4F8A',eco:'#2F6D55',mov:'#C2593B',ppl:'#5D6F3A',dis:'#6B7A78'};
+  var MON = {en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], te:['జనవరి','ఫిబ్రవరి','మార్చి','ఏప్రిల్','మే','జూన్','జులై','ఆగస్టు','సెప్టెంబరు','అక్టోబరు','నవంబరు','డిసెంబరు']};
+  // start of the site's periods that begin on a known day
+  var ERA_START = {'andhra-state':'1947-08-15','congress-era':'1956-11-01','ntr':'1983-01-09','naidu-1':'1995-09-01','ysr':'2004-05-14','post-ysr':'2009-09-03','bifurcation':'2014-06-02','jagan':'2019-05-30','coalition':'2024-06-12'};
+
+  var EN = {title: document.title}; document.querySelectorAll('[data-t]').forEach(function(el){ EN[el.getAttribute('data-t')] = el.innerHTML; }); S.en = EN;
+  var L = 'en'; try { L = localStorage.getItem('ap-lang') === 'te' ? 'te' : 'en'; } catch(e){}
+  var $ = function(id){ return document.getElementById(id); };
+  var NOW = new Date(), TODAY = iso(NOW), CUR = NOW.getFullYear();
+  var B = null, EV = null, AM = null, last = null;
+
+  function iso(d){ return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function u(k, o){ var s = U[L][k]; if (o) for (var x in o) s = s.split('{' + x + '}').join(o[x]); return s; }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function fd(s){ var p = s.split('-'); return +p[2] + ' ' + MON[L][+p[1] - 1] + ' ' + p[0]; }
+  function fdm(s){ var p = s.split('-'); return +p[2] + ' ' + MON[L][+p[1] - 1]; }
+  function nm(r){ return L === 'te' ? r[3] : r[2]; }
+  function party(r){ return L === 'te' ? r[5] : r[4]; }
+  function yrsBetween(a, b){ var A = a.split('-').map(Number), Bb = b.split('-').map(Number); var n = Bb[0] - A[0]; if (Bb[1] < A[1] || (Bb[1] === A[1] && Bb[2] < A[2])) n--; return n; }
+  function overlap(list, from, to){ return list.filter(function(r){ var end = r[1] || TODAY; return r[0] <= to && end >= from; }); }
+  function onDay(list, d){ for (var i = 0; i < list.length; i++){ var r = list[i]; if (r[0] <= d && (!r[1] || d <= r[1])) return r; } return null; }
+  function longest(list, from, to){ var best = null, bd = -1; list.forEach(function(r){ var a = r[0] > from ? r[0] : from, e = (r[1] || TODAY) < to ? (r[1] || TODAY) : to; var d = (new Date(e) - new Date(a)); if (d > bd){ bd = d; best = r; } }); return best; }
+  function toast(t){ var el = $('toast'); el.textContent = t; el.classList.add('on'); clearTimeout(el._t); el._t = setTimeout(function(){ el.classList.remove('on'); }, 2000); }
+
+  function paint(){ var T = S[L]; document.documentElement.lang = L; document.title = T.title;
+    document.querySelectorAll('[data-t]').forEach(function(el){ var v = T[el.getAttribute('data-t')]; if (v != null) el.innerHTML = v; });
+    document.querySelectorAll('.lang button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-l') === L); });
+    jumps(); if (last) show(last.y, last.d, true); }
+  document.querySelector('.lang').addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b || b.getAttribute('data-l') === L) return; L = b.getAttribute('data-l'); try { localStorage.setItem('ap-lang', L); } catch(e){} paint(); });
+
+  // ---------- picker
+  var yi = $('y'), rg = $('rg'), di = $('d');
+  yi.max = rg.max = CUR; di.max = TODAY;
+  function setY(v, keepDate){ v = Math.max(1900, Math.min(CUR, Math.round(+v || 1995))); yi.value = rg.value = v; if (!keepDate && di.value && +di.value.slice(0, 4) !== v) di.value = ''; }
+  $('dn').onclick = function(){ setY(+yi.value - 1); };
+  $('up').onclick = function(){ setY(+yi.value + 1); };
+  rg.oninput = function(){ setY(rg.value); };
+  yi.onchange = function(){ setY(yi.value); };
+  di.onchange = function(){ if (di.value) setY(di.value.slice(0, 4), true); };
+  $('pick').onsubmit = function(e){ e.preventDefault(); go(); };
+  function go(){ setY(yi.value, true); var d = di.value && +di.value.slice(0, 4) === +yi.value ? di.value : ''; show(+yi.value, d); }
+  function jumps(){ var ys = [1956, 1975, 1983, 1991, 2000, 2014]; $('jump').innerHTML = '<span class="muted" style="align-self:center;font-size:14.5px">' + u('jumpL') + '</span>' +
+    ys.map(function(y){ return '<button type="button" data-y="' + y + '">' + y + '</button>'; }).join(''); }
+  $('jump').onclick = function(e){ var b = e.target.closest('button'); if (!b) return; setY(b.getAttribute('data-y')); di.value = ''; go(); };
+
+  // ---------- data
+  Promise.all([fetch('data/born.json').then(function(r){ return r.json(); }), fetch('data/events.json').then(function(r){ return r.json(); }),
+    fetch('data/amaravati.json').then(function(r){ return r.json(); }).catch(function(){ return null; })]).then(function(a){
+    B = a[0]; EV = a[1]; AM = a[2];
+    var q = new URLSearchParams(location.search).get('y');
+    if (q && +q >= 1900 && +q <= CUR){ setY(q); show(+q, ''); }
+  });
+
+  function eraFor(d){ var y = +d.slice(0, 4), id = null;
+    B.eras.forEach(function(e){ var st = ERA_START[e[0]]; if (st ? d >= st : y >= e[1]) id = e; }); return id; }
+
+  // ---------- results
+  function show(y, d, quiet){
+    if (!B){ setTimeout(function(){ show(y, d, quiet); }, 150); return; }
+    last = {y: y, d: d};
+    var from = y + '-01-01', to = (y === CUR ? TODAY : y + '-12-31'), mid = d || (y === CUR ? TODAY : y + '-07-01');
+    var Ld = B.leaders, h = [];
+    // big header
+    var age = yrsBetween(mid, TODAY), chips = ['<span>' + u('you') + ': <b>' + age + '</b></span>'];
+    if (mid >= '1956-11-01') chips.push('<span>' + u('ap') + ': <b>' + u('apAge', {n: yrsBetween('1956-11-01', mid)}) + '</b></span>');
+    else if (y === 1956) chips.push('<span>' + u('ap') + ': <b>' + u('apSame') + '</b></span>');
+    else chips.push('<span>' + u('ap') + ': <b>' + u('apLater', {n: 1956 - y}) + '</b></span>');
+    if (mid >= '2014-06-02') chips.push('<span>' + u('tg') + ': <b>' + u('tgAge', {n: yrsBetween('2014-06-02', mid)}) + '</b></span>');
+    var era = eraFor(mid);
+    h.push('<div class="big card fade"><div class="num" aria-hidden="true">' + String(y).split('').map(function(c, i){ return '<i style="--i:' + i + '">' + c + '</i>'; }).join('') + '</div>' +
+      '<div><h2>' + esc(d ? u('bornD', {d: fd(d)}) : u('born', {y: y})) + '</h2><p>' + esc(L === 'te' ? era[5] : era[4]) + '</p><div class="ages">' + chips.join('') + '</div></div></div>');
+
+    // who was in charge
+    var cards = [], cmName = '';
+    function termList(list){ return '<ol>' + list.map(function(r){ var a = r[0] < from ? from : r[0], e = (r[1] || TODAY) > to ? to : (r[1] || TODAY);
+      return '<li>' + esc(nm(r)) + ' <em>' + fdm(a) + '–' + fdm(e) + '</em></li>'; }).join('') + '</ol>'; }
+    function personCard(label, list, single){
+      var main = single || longest(list, from, to); if (!main) return '';
+      var others = single ? [] : list.filter(function(r){ return r !== main; });
+      var p = party(main) ? '<span class="pill p">' + esc(party(main)) + '</span>' : '';
+      return '<div class="card fade"><small>' + label + '</small><b>' + esc(nm(main)) + '</b>' + p + (others.length ? termList(list) : '') + '</div>'; }
+    // Andhra
+    if (mid >= '1953-10-01' || to >= '1953-10-01'){
+      var apL = d ? [] : overlap(Ld.ap, from, to), apOne = d ? onDay(Ld.ap, d) : null;
+      if (d && d < '1953-10-01') apOne = null;
+      if (apOne || apL.length){ var lab = (mid < '1956-11-01') ? u('cmAS') : u('cmAP');
+        cards.push(personCard(lab, apL, apOne)); var m = apOne || longest(apL, from, to); cmName = nm(m); }
+    }
+    if (!cmName || (!d && from < '1953-10-01')){
+      cards.unshift('<div class="card fade"><small>' + u('madras') + '</small><b>' + (y >= 1950 ? u('madrasS') : u('madrasP')) + '</b></div>');
+    }
+    // Telangana / Hyderabad State
+    var tgL = d ? [] : overlap(Ld.tg, from, to), tgOne = d ? onDay(Ld.tg, d) : null;
+    if (tgOne || tgL.length){ var isTG = mid >= '2014-06-02'; cards.push(personCard(isTG ? u('cmTG') : u('hyd'), tgL, tgOne)); }
+    // India
+    var pmL = d ? [] : overlap(Ld.pm, from, to), pmOne = d ? onDay(Ld.pm, d) : null, pmName = '';
+    if (pmOne || pmL.length){ cards.push(personCard(u('pm'), pmL, pmOne)); pmName = nm(pmOne || longest(pmL, from, to)); }
+    else cards.push('<div class="card fade"><small>' + u('raj') + '</small><b>' + u('rajP') + '</b></div>');
+    h.push('<section class="sec"><h3>' + u('heads') + '</h3><div class="who">' + cards.join('') + '</div></section>');
+
+    // period
+    h.push('<section class="sec"><h3>' + u('period') + '</h3><a class="era-strip card fade" href="atlas.html#' + era[0] + '"><span class="dot">' + (B.eras.indexOf(era) + 1) + '</span><span><b>' + esc(L === 'te' ? era[3] : era[2]) + ' · ' + esc(L === 'te' ? era[5] : era[4]) + '</b><span>' + u('open') + '</span></span></a></section>');
+
+    // events
+    var E = EV.events, src = EV.src;
+    function li(e, near){ var c = CC[e.c] || '#A8741A', s = src[e.s];
+      return '<li style="--c:' + c + '"><time>' + esc(e.l) + '</time><span class="cat">' + U[L].cat[e.c] + '</span><p>' + esc(L === 'te' ? e.tt : e.t) + '</p>' +
+        (s ? '<a href="' + esc(s[1]) + '" target="_blank" rel="noopener">' + u('srcL') + ': ' + esc(s[0]) + '</a>' : '') + '</li>'; }
+    var yev = E.filter(function(e){ return e.y === y; }).sort(function(a, b){ return a.k - b.k; });
+    var firstEv = yev[0];
+    var tl = yev.map(function(e){ return li(e); }).join('');
+    if (yev.length < 3){ var near = E.filter(function(e){ return Math.abs(e.y - y) === 1 || (yev.length === 0 && Math.abs(e.y - y) === 2); }).sort(function(a, b){ return a.k - b.k; }).slice(0, 5);
+      if (near.length){ if (!firstEv) firstEv = near[0]; tl += '<li style="--c:transparent"><p class="near">' + (yev.length ? u('around') : u('none')) + '</p></li>' + near.map(function(e){ return li(e, true); }).join(''); } }
+    h.push('<section class="sec"><h3>' + u('what', {y: y}) + '</h3><ol class="tl fade">' + tl + '</ol></section>');
+    if (d){ var md = d.slice(5), bd = E.filter(function(e){ return e.md === md && e.y !== y; }).sort(function(a, b){ return a.k - b.k; }).slice(0, 6);
+      if (bd.length) h.push('<section class="sec"><h3>' + u('bday', {d: fdm(d)}) + '</h3><ol class="tl fade">' + bd.map(function(e){ return li(e); }).join('') + '</ol></section>'); }
+
+    // lifetime
+    var cms = {}, pms = {}; overlap(Ld.ap, mid, TODAY).forEach(function(r){ if (r[2] !== "President's rule") cms[r[2]] = 1; });
+    overlap(Ld.pm, mid, TODAY).forEach(function(r){ if (r[2].indexOf('acting') < 0) pms[r[2]] = 1; });
+    var bk = +mid.replace(/-/g, ''), nEv = E.filter(function(e){ return e.k >= bk; }).length;
+    var tiles = [];
+    if (mid < '1956-11-01') tiles.push([yrsBetween(mid, '1956-11-01'), u('lAP')]);
+    tiles.push([Object.keys(cms).length, u('lCM')]);
+    if (mid >= '1947-08-15' || Object.keys(pms).length) tiles.push([Object.keys(pms).length, u('lPM')]);
+    tiles.push([nEv, u('lEV', {t: E.length})]);
+    if (mid < '2014-06-02') tiles.push([yrsBetween(mid, '2014-06-02'), u('lTG')]);
+    if (mid < '2015-10-22') tiles.push([yrsBetween(mid, '2015-10-22'), u('lAM')]);
+    else if (AM) tiles.push([AM.log.filter(function(x){ return x.d >= mid; }).length, u('lAMx')]);
+    h.push('<section class="sec"><h3>' + u('life') + '</h3><div class="life">' + tiles.map(function(t){ return '<div class="fade"><b data-n="' + t[0] + '">0</b><span>' + esc(t[1]) + '</span></div>'; }).join('') + '</div></section>');
+
+    // Amaravati
+    if (AM && y >= 2014){ var ae = AM.log.filter(function(x){ return x.d.slice(0, 4) === String(y); });
+      if (ae.length){ var ms = ae.filter(function(x){ return x.m; }), plain = ae.filter(function(x){ return !x.m && !x.cl; }), sel = ms.slice(0, 3);
+        for (var i = 0; sel.length < 3 && i < plain.length; i += Math.max(1, Math.floor(plain.length / 3))) sel.push(plain[i]);
+        sel.sort(function(a, b){ return a.d < b.d ? -1 : 1; });
+        h.push('<section class="sec"><h3>' + u('amr', {y: y}) + '</h3><div class="amr card fade"><b>' + u('amrN', {n: ae.length, y: y}) + '</b><ul>' +
+          sel.map(function(x){ return '<li><b>' + fd(x.d) + ':</b> ' + esc((L === 'te' && x.tt) ? x.tt : x.t) + '</li>'; }).join('') +
+          '</ul><a class="more" href="amaravati.html">' + u('amrMore') + '</a></div></section>'); } }
+
+    // share
+    h.push('<section class="sec"><h3>' + u('share') + '</h3><div class="share card fade"><canvas id="cv" width="1080" height="1350"></canvas><div><p style="margin:0;font-size:17px">' + u('shareP') + '</p>' +
+      '<div class="btns"><button class="btn" type="button" id="sh">' + u('shareB') + '</button><a class="btn wa" id="wa" target="_blank" rel="noopener">' + u('wa') + '</a>' +
+      '<button class="btn ghost" type="button" id="dlb">' + u('dl') + '</button><button class="btn ghost" type="button" id="cp">' + u('copy') + '</button></div></div></div></section>');
+
+    var res = $('res'); res.innerHTML = h.join(''); res.classList.add('on');
+    reveal();
+    var url = location.origin + location.pathname + '?y=' + y;
+    try { history.replaceState(null, '', '?y=' + y); } catch(e){}
+    var txt = u('shareT', {y: y, cm: cmName || (L === 'te' ? 'బ్రిటిష్ పాలన' : 'British rule')});
+    $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(txt + ' ' + url);
+    drawCard(y, d, cmName, pmName, firstEv);
+    $('sh').onclick = function(){ var cv = $('cv'), data = {title: 'TheAndhraRise', text: txt, url: url};
+      if (!navigator.share){ copy(txt + ' ' + url); return; }
+      cv.toBlob(function(b){ var f = b && new File([b], 'born-in-' + y + '.png', {type: 'image/png'});
+        if (f && navigator.canShare && navigator.canShare({files: [f]})) data.files = [f];
+        navigator.share(data).catch(function(){}); }, 'image/png'); };
+    $('dlb').onclick = function(){ var a = document.createElement('a'); a.download = 'born-in-' + y + '.png'; a.href = $('cv').toDataURL('image/png'); a.click(); toast(u('saved')); };
+    $('cp').onclick = function(){ copy(url); };
+    if (!quiet) res.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+  }
+  function copy(t){ (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function(){ toast(u('copied')); }, function(){ prompt('', t); }); }
+
+  function reveal(){
+    var els = document.querySelectorAll('#res .fade');
+    var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('in'); count(en.target); io.unobserve(en.target); } }); }, {rootMargin: '0px 0px -8% 0px'}) : null;
+    els.forEach(function(el, i){ el.style.transitionDelay = Math.min(i % 4, 3) * 70 + 'ms'; if (io) io.observe(el); else { el.classList.add('in'); count(el); } });
+  }
+  function count(el){ var b = el.querySelector('b[data-n]'); if (!b) return; var n = +b.getAttribute('data-n'), t0 = performance.now(), dur = 900;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches){ b.textContent = n; return; }
+    (function step(t){ var k = Math.min(1, (t - t0) / dur); b.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); })(t0); }
+
+  // ---------- share card (1080 × 1350)
+  function wrap(c, text, x, y, w, lh, max){ var words = text.split(' '), line = '', n = 0;
+    for (var i = 0; i < words.length; i++){ var t = line ? line + ' ' + words[i] : words[i];
+      if (c.measureText(t).width > w && line){ if (n === max - 1){ while (c.measureText(line + '…').width > w) line = line.slice(0, -1); c.fillText(line + '…', x, y); return y + lh; }
+        c.fillText(line, x, y); y += lh; n++; line = words[i]; } else line = t; }
+    c.fillText(line, x, y); return y + lh; }
+  function drawCard(y, d, cm, pm, ev){
+    var cv = $('cv'); if (!cv) return; var c = cv.getContext('2d'), W = 1080, H = 1350, F = '"Hind Guntur", system-ui, sans-serif';
+    (document.fonts ? document.fonts.load('700 40px "Hind Guntur"').then(function(){ return document.fonts.load('500 40px "Hind Guntur"'); }) : Promise.resolve()).then(function(){
+      var g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#FFFDF8'); g.addColorStop(.6, '#F8EBD3'); g.addColorStop(1, '#F1D9B0');
+      c.fillStyle = g; c.fillRect(0, 0, W, H);
+      var r = c.createRadialGradient(W - 120, 160, 10, W - 120, 160, 420); r.addColorStop(0, 'rgba(217,164,65,.45)'); r.addColorStop(1, 'rgba(217,164,65,0)'); c.fillStyle = r; c.fillRect(0, 0, W, H);
+      // river lines
+      c.strokeStyle = 'rgba(111,168,196,.35)'; c.lineWidth = 3;
+      for (var k = 0; k < 4; k++){ c.beginPath(); c.moveTo(0, 1060 + k * 26); c.bezierCurveTo(300, 1000 + k * 30, 640, 1130 + k * 20, W, 1040 + k * 28); c.stroke(); }
+      c.textBaseline = 'alphabetic'; c.fillStyle = '#A8741A'; c.font = '600 38px ' + F; c.fillText(u('card1'), 80, 140);
+      c.fillStyle = '#A8741A'; c.font = '700 300px ' + F; c.fillText(String(y), 64, 420);
+      c.fillStyle = '#1F3A40'; var yy = 540;
+      function row(label, val){ if (!val) return; c.font = '600 30px ' + F; c.fillStyle = '#C2593B'; c.fillText(label, 80, yy); yy += 56; c.font = '700 60px ' + F; c.fillStyle = '#1F3A40'; yy = wrap(c, val, 80, yy, 920, 70, 2) + 30; }
+      row(u('cardCM'), cm || (L === 'te' ? U.te.madrasP : U.en.madrasP)); row(u('cardPM'), pm);
+      if (ev){ c.font = '600 30px ' + F; c.fillStyle = '#C2593B'; c.fillText(u('cardYr'), 80, yy); yy += 52; c.font = '500 46px ' + F; c.fillStyle = '#3A5258'; wrap(c, L === 'te' ? ev.tt : ev.t, 80, yy, 920, 60, 4); }
+      c.fillStyle = '#1F3A40'; c.fillRect(0, H - 130, W, 130);
+      c.fillStyle = '#E8B24A'; c.beginPath(); c.arc(118, H - 52, 30, Math.PI, 0); c.fill();
+      c.fillStyle = '#fff'; c.font = '600 34px ' + F; c.fillText(u('cardFoot'), 176, H - 52);
+    });
+  }
+  paint();
+})();
+</script>
+</body>
+</html>

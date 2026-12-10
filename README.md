@@ -12,3 +12,18 @@ The source for [theandhrarise.com](https://theandhrarise.com), an interactive hi
 ## Updating
 
 See [UPDATING.md](UPDATING.md). Weekly updates arrive as pull requests, and merging one into `main` publishes it.
+
+## Born in… and the daily quiz
+
+`website/born.html` and `website/quiz.html` read `website/data/born.json` and `website/data/quiz.json`.
+Both are built from the site's own checked data (events, eras, Telugu labels) plus the table of chief
+ministers and prime ministers inside the script. After changing events or leaders, rebuild with:
+
+    python3 tools/play/build_play.py website
+
+The quiz is the same for everyone each day (India time); quiz #1 was 10 December 2026.
+
+## Reels
+
+`tools/reels/` records vertical 1080×1920 videos from the 3D Amaravati story
+(`plans.py` writes the timing and captions, `rec.py` records frames with Playwright; encode with ffmpeg).
