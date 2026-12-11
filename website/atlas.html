@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Andhra Pradesh through the ages · TheAndhraRise</title>
-<meta name="description" content="Pick any of 22 periods of Andhra Pradesh and Telangana history to see who ruled, their rivals, the places and 795 dated events, in English and Telugu.">
+<meta name="description" content="Pick any of 22 periods of Andhra Pradesh and Telangana history to see who ruled, their rivals, the places and 902 dated events, in English and Telugu.">
 <link rel="canonical" href="https://theandhrarise.com/atlas.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="TheAndhraRise">
-<meta property="og:title" content="Andhra Pradesh through the ages · TheAndhraRise"><meta property="og:description" content="Pick any of 22 periods of Andhra Pradesh and Telangana history to see who ruled, their rivals, the places and 795 dated events, in English and Telugu.">
+<meta property="og:title" content="Andhra Pradesh through the ages · TheAndhraRise"><meta property="og:description" content="Pick any of 22 periods of Andhra Pradesh and Telangana history to see who ruled, their rivals, the places and 902 dated events, in English and Telugu.">
 <meta property="og:url" content="https://theandhrarise.com/atlas.html"><meta property="og:image" content="https://theandhrarise.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_IN"><meta property="og:locale:alternate" content="te_IN"><meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Andhra Pradesh Through Time · ఆంధ్రప్రదేశ్ చరిత్ర">
@@ -483,7 +483,7 @@ function evHTML(v){
 }
 function refilter(keep){
   const q = $('q').value.trim().toLowerCase(), fe = $('fera').value, fd = $('fday').checked;
-  filtered = EV.filter(v=>state.cats.has(v.c) && (!fe||v.e===fe) && (!fd||v.pr==='day') && (!q || (v.t+' '+(v.tt||'')+' '+(v.p||'')+' '+lab(v.p||'')+' '+v.l).toLowerCase().includes(q)));
+  filtered = EV.filter(v=>state.cats.has(v.c) && (!fe||v.e===fe) && (!fd||v.pr==='day') && (!q || (v.t+' '+(v.tt||'')+' '+(v.p||'')+' '+lab(v.p||'')+' '+v.l).toLowerCase().includes(q))).sort((a,b)=>a.k-b.k);
   if (!state.asc) filtered = filtered.slice().reverse();
   shown = 0; $('tl').innerHTML = ''; more();
   $('count').textContent = t('count', filtered.length, EV.length, EV.filter(v=>v.pr==='day').length);
@@ -524,7 +524,7 @@ function onThisDay(){
 applyUI();
 Promise.all(['geo','eras','events','extra','te','more'].map(f=>fetch(`data/${f}.json`).then(r=>{ if(!r.ok) throw new Error(f); return r.json(); })))
 .then(([geo, eras, ev, x, te, more])=>{
-  GEO = geo; NB = eras; ERAS = eras.ERAS; EV = ev.events; SRC = ev.src; XT = x; TE = te;
+  GEO = geo; NB = eras; ERAS = eras.ERAS; EV = ev.events.slice().sort((a,b)=>a.k-b.k); SRC = ev.src; XT = x; TE = te;
   K = Math.cos(15.3*Math.PI/180); S = GEO.W/((87.6-72.7)*K);
   ERAS.forEach(e=>{ const m = NB.NBX[e.id]; GEO.nb.forEach(n=>{ const key = m ? m[n.r] : 'other'; e.map[n.r] = key; if (!e.powers[key]) e.powers[key] = NB.P[key]; }); e.caps = [...e.caps, ...(NB.NBCAPS[e.id]||[])]; });
   ERAS.forEach(e=>{ if (TE.eras && TE.eras[e.id]) e.tel = TE.eras[e.id]; });
