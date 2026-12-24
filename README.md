@@ -27,3 +27,13 @@ The quiz is the same for everyone each day (India time); quiz #1 was 10 December
 
 `tools/reels/` records vertical 1080×1920 videos from the 3D Amaravati story
 (`plans.py` writes the timing and captions, `rec.py` records frames with Playwright; encode with ffmpeg).
+
+## Home page journey and era chapters
+
+The home page scroll journey reads `website/data/journey.json`; each era also has its own page in `website/era/`
+with a share image in `website/og/`. After changing eras, events or the era texts, rebuild them:
+
+    python3 tools/play/build_journey.py website
+    python3 tools/play/build_eras.py website
+    # share images (needs Playwright and a local server on port 8766 serving website/):
+    python3 tools/play/make_og.py

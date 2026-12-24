@@ -397,7 +397,8 @@ function panel(e){
      <details class="regions"><summary>${esc(t('regions'))}</summary><ul>${Object.keys(NB.REG).map(k=>`<li>${esc(lab(NB.REG[k]))}: ${esc(lab(e.powers[e.map[k]][0]))}</li>`).join('')}</ul></details>
      ${note ? `<p class="nbnote">${esc(note)}</p>` : ''}
      ${k&&k.length?`<div class="dyk"><h5>${esc(t('dyk'))}</h5><ul>${k.map(z=>`<li>${esc(z)}</li>`).join('')}</ul></div>`:''}
-     ${gl && gl.length ? `<button class="jump" data-tab="depth">${esc(t('readDepth'))}</button>` : ''}`;
+     ${gl && gl.length ? `<button class="jump" data-tab="depth">${esc(t('readDepth'))}</button>` : ''}
+     <p><a class="jump" style="display:inline-flex;text-decoration:none" href="era/${e.id}.html">${L==='te' ? 'పూర్తి అధ్యాయం పేజీ →' : 'Open the full chapter page →'}</a></p>`;
   }
   if (tab === 'depth') {
     const ch = gx(e.id,'chapters'), d = gx(e.id,'deep');

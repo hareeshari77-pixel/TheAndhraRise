@@ -1,0 +1,23 @@
+<footer>
+  <div><a class="brand" href="../index.html"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#arise"/></svg><span>The<b>Andhra</b><em>Rise</em></span></a>
+    <p><span class="L en">The history of the Telugu lands, told on a map.</span><span class="L te" lang="te">తెలుగు నేల చరిత్ర, పటం మీద.</span></p><p>© 2026 TheAndhraRise</p></div>
+  <nav aria-label="Footer"><a data-nav="story" href="../map.html">3D story</a><a data-nav="atlas" href="../atlas.html">Atlas</a><a data-nav="amaravati" href="../amaravati.html">Amaravati</a><a data-nav="born" href="../born.html">Born in</a><a data-nav="quiz" href="../quiz.html">Quiz</a><a data-nav="about" href="../about.html">About</a></nav>
+</footer>
+<script src="../nav.js"></script>
+<script>
+(function(){
+  var T = {en: document.title, te: '{TITLE_TE}'};
+  function set(l){ document.documentElement.lang = l; document.title = T[l];
+    document.querySelectorAll('.lang button').forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-l') === l); }); }
+  set(document.documentElement.lang === 'te' ? 'te' : 'en');
+  document.querySelector('.lang').addEventListener('click', function(ev){ var b = ev.target.closest('button'); if (!b) return; var l = b.getAttribute('data-l');
+    try { localStorage.setItem('ap-lang', l); } catch(e){} set(l); });
+  var rp = document.getElementById('rp');
+  addEventListener('scroll', function(){ var h = document.documentElement.scrollHeight - innerHeight; rp.style.width = (h > 0 ? scrollY / h * 100 : 0) + '%'; }, {passive: true});
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }); }, {rootMargin: '0px 0px -8% 0px'}) : null;
+  document.querySelectorAll('.rv').forEach(function(e){ if (io) io.observe(e); else e.classList.add('in'); });
+  var cur = document.querySelector('.estrip [aria-current]'), ol = document.querySelector('.estrip ol'); if (cur && ol) ol.scrollLeft = cur.offsetLeft - ol.clientWidth / 2 + cur.offsetWidth / 2;
+})();
+</script>
+</body>
+</html>
