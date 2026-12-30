@@ -1,6 +1,7 @@
 /* TheAndhraRise looks. Default = Godavari Morning (site.css). Chosen look sits on <html data-look="…">.
    palm  = Palm Leaf: an inked palm-leaf manuscript, warm parchment, vermilion and soot ink
-   night = Night Ghat: river steps at night, deep teal-black, lamp gold, the map like a lit table  */
+   night = Night Ghat: river steps at night, deep teal-black, lamp gold, the map like a lit table
+   kalam = Kalamkari: hand-painted cotton from Srikalahasti and Machilipatnam, madder red, indigo, myrobalan yellow, black kalam outlines  */
 
 html[data-look=palm]{color-scheme:light;
   --bg:#EFE3C6;--bg2:#F8EFD9;--bg3:#E5D5B0;--ink:#2B1D12;--ink2:#4A3524;--mute:#7A644B;
@@ -12,6 +13,12 @@ html[data-look=night]{color-scheme:dark;
   --gold:#E2AE4A;--gold-soft:#F0C46C;--sun:#F08A5D;--sage:#7DB59E;--water:#6FA8C4;
   --line:rgba(238,229,210,.13);--shadow:0 1px 0 rgba(0,0,0,.3),0 16px 36px -18px rgba(0,0,0,.7);
   --bgrgb:14,26,30;--cardrgb:21,38,44}
+
+html[data-look=kalam]{color-scheme:light;
+  --bg:#F4EADB;--bg2:#FBF4E8;--bg3:#EBDCC4;--ink:#1D1A2E;--ink2:#3A3048;--mute:#6E6170;
+  --gold:#A8741A;--gold-soft:#C8962E;--sun:#9E2B25;--sage:#4E6B3A;--water:#1E3A6E;
+  --line:rgba(29,26,46,.2);--shadow:0 1px 0 rgba(29,26,46,.1),0 12px 26px -16px rgba(30,46,90,.45);
+  --bgrgb:244,234,219;--cardrgb:251,244,232;--card:#FBF4E8;--soft:#EBDCC4;--sea:#D8DDE6}
 
 /* ---------- shared: anything that was painted in the morning cream */
 html[data-look] body{background:var(--bg)}
@@ -104,3 +111,17 @@ html[data-look=night] .era-strip .dot{color:#0E1A1E}
 .looks .menu p{margin:6px 10px 2px;font-size:12px;color:var(--mute);line-height:1.35}
 @media (max-width:640px){.looks>button{width:34px}.looks .menu{position:fixed;left:12px;right:12px;top:calc(var(--hd) + 6px);width:auto}}
 html.looking *,html.looking *::before,html.looking *::after{transition:background-color .5s ease,color .5s ease,border-color .5s ease,fill .5s ease!important}
+
+/* ---------- Kalamkari extras: block-print ground, kalam-drawn double outlines, painted border band */
+html[data-look=kalam] body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%239E2B25' stroke-opacity='.09' stroke-width='1.2'%3E%3Cpath d='M28 16c4 5 4 9 0 12-4-3-4-7 0-12zM16 28c5-4 9-4 12 0-3 4-7 4-12 0zM40 28c-5-4-9-4-12 0 3 4 7 4 12 0zM28 40c4-5 4-9 0-12-4 3-4 7 0 12z'/%3E%3C/g%3E%3Ccircle cx='28' cy='28' r='1.6' fill='%231E3A6E' fill-opacity='.14'/%3E%3Ccircle cx='0' cy='0' r='1.4' fill='%23A8741A' fill-opacity='.16'/%3E%3Ccircle cx='56' cy='56' r='1.4' fill='%23A8741A' fill-opacity='.16'/%3E%3C/svg%3E")}
+html[data-look=kalam] .top.solid{box-shadow:0 4px 0 -1px var(--bg),0 5px 0 0 var(--sun),0 8px 0 0 var(--bg),0 9px 0 0 #1E3A6E}
+html[data-look=kalam] .card,html[data-look=kalam] .tile,html[data-look=kalam] .cards div,html[data-look=kalam] .rulers li,html[data-look=kalam] .side-card,html[data-look=kalam] .life div,html[data-look=kalam] .pc,html[data-look=kalam] .big,html[data-look=kalam] .amr{border:1.5px solid var(--ink);box-shadow:inset 0 0 0 3px var(--bg2),inset 0 0 0 4px rgba(158,43,37,.55),var(--shadow);border-radius:14px}
+html[data-look=kalam] .btn{background:var(--sun);border-radius:12px;box-shadow:inset 0 0 0 2px #F4EADB,inset 0 0 0 3px rgba(29,26,46,.6)}
+html[data-look=kalam] .btn.ghost{box-shadow:inset 0 0 0 1px var(--ink)}
+html[data-look=kalam] h1,html[data-look=kalam] h2{color:#1E3A6E}
+html[data-look=kalam] .kick,html[data-look=kalam] .eyebrow{color:var(--sun)}
+html[data-look=kalam] .hero2 h1 em,html[data-look=kalam] .ehero .span{color:var(--sun)}
+html[data-look=kalam] .lay .art,html[data-look=kalam] .ehero .pic img,html[data-look=kalam] .pn img,html[data-look=kalam] .tile .bg{filter:saturate(.85) contrast(1.04) sepia(.12)}
+html[data-look=kalam] footer{border-top:3px double var(--sun)}
+html[data-look=kalam] .lang button[aria-pressed=true]{background:#1E3A6E;color:#FBF4E8}
+html[data-look=kalam] .chips2 button[aria-pressed=true],html[data-look=kalam] .estrip a[aria-current]{background:#1E3A6E;color:#FBF4E8;border-color:#1E3A6E}

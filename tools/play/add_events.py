@@ -7,11 +7,15 @@ MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
 STARTS = [('raj','1800-01-01'),('andhra-state','1947-08-15'),('congress-era','1956-11-01'),('ntr','1983-01-09'),('naidu-1','1995-09-01'),
           ('ysr','2004-05-14'),('post-ysr','2009-09-03'),('bifurcation','2014-06-02'),('jagan','2019-05-30'),('coalition','2024-06-12')]
 have = {e['t'] for e in EV}; n = 0
-for d, c, en, te, title in ROWS:
+for row in ROWS:
+    d, c, en, te, title = row[:5]
     if en in have: continue
     y = int(d[:4]); day = len(d) == 10
-    key = 'W:' + title
-    SRC.setdefault(key, [title + ' (Wikipedia)', 'https://en.wikipedia.org/w/index.php?search=' + urllib.parse.quote(title)])
+    if len(row) > 5:  # (label, url) of a non-Wikipedia source
+        key = 'U:' + row[5][0]; SRC.setdefault(key, [row[5][0], row[5][1]])
+    else:
+        key = 'W:' + title
+        SRC.setdefault(key, [title + ' (Wikipedia)', 'https://en.wikipedia.org/w/index.php?search=' + urllib.parse.quote(title)])
     iso = d if day else '%d-07-01' % y
     era = [e for e, s in STARTS if iso >= s][-1]
     e = {'k': y * 10000 + (int(d[5:7]) * 100 + int(d[8:10]) if day else 0), 'y': y,

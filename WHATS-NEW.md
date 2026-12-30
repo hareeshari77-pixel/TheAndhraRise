@@ -2,6 +2,30 @@
 
 Newest version first. Each version is on its own GitHub branch; nothing reaches the live site until you merge it.
 
+## Version 4 — Kalamkari look and five new events (31 Dec 2026)
+
+**What changed**
+- A fourth look, **Kalamkari / కలంకారీ**, joins Godavari Morning, Palm Leaf and Night Ghat in the palette menu:
+  - an unbleached-cotton background with a faint block-printed flower pattern;
+  - cards and buttons drawn with a black "kalam" outline and an inner madder-red line;
+  - indigo headings, and a red-and-indigo double band under the top bar.
+- **Five new dated events, each with its own source** (now 910 in all):
+  - 10 May 2018: Rythu Bandhu launched at Dharmarajupalli, Karimnagar (Telangana Today).
+  - 3 Jan 2021: Covaxin from Hyderabad's Bharat Biotech approved for emergency use (Bharat Biotech press release).
+  - 5 Feb 2022: the Statue of Equality at Muchintal dedicated (PIB).
+  - 28 Mar 2022: the rebuilt Yadadri temple reopens (Telangana Today).
+  - 14 Apr 2023: the 125-ft Ambedkar statue unveiled beside Hussain Sagar (Telangana Today).
+- The events tool can now store a non-Wikipedia source (a news site or official release) for each event.
+
+**What I tested**
+- Kalamkari on the home page, Places, the Kakatiya chapter and the atlas at 1280 px, and on Born in and Quiz at 390 px: no page errors.
+- Choosing Kalamkari from the palette menu applies it and is remembered.
+- Born in 2022 now shows the Statue of Equality and Yadadri.
+
+**Check on your phone**
+- Tap the palette button, pick Kalamkari, then open a chapter page and the quiz.
+- Open Born in… for 2021 or 2022.
+
 ## Version 3 — Places page (31 Dec 2026)
 
 **What changed**

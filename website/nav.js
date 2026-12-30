@@ -11,7 +11,8 @@
   var LOOKS = [
     {id: '', en: 'Godavari Morning', te: 'గోదావరి ఉదయం', sen: 'Calm cream, teal and gold', ste: 'ప్రశాంతమైన క్రీమ్, నీలి, బంగారు రంగులు', sw: 'linear-gradient(135deg,#F7F2E8 0 48%,#1F3A40 48% 70%,#D9A441 70%)', tc: '#F7F2E8'},
     {id: 'palm', en: 'Palm Leaf', te: 'తాటాకు', sen: 'An inked palm-leaf manuscript', ste: 'సిరాతో రాసిన తాటాకు గ్రంథం', sw: 'linear-gradient(135deg,#EFE3C6 0 48%,#2B1D12 48% 70%,#A33A2E 70%)', tc: '#EFE3C6'},
-    {id: 'night', en: 'Night Ghat', te: 'రాత్రి రేవు', sen: 'River steps at night, lamp-lit', ste: 'రాత్రి నది రేవు, దీపాల వెలుగు', sw: 'linear-gradient(135deg,#0E1A1E 0 48%,#E2AE4A 48% 70%,#F08A5D 70%)', tc: '#0E1A1E'}];
+    {id: 'night', en: 'Night Ghat', te: 'రాత్రి రేవు', sen: 'River steps at night, lamp-lit', ste: 'రాత్రి నది రేవు, దీపాల వెలుగు', sw: 'linear-gradient(135deg,#0E1A1E 0 48%,#E2AE4A 48% 70%,#F08A5D 70%)', tc: '#0E1A1E'},
+    {id: 'kalam', en: 'Kalamkari', te: 'కలంకారీ', sen: 'Hand-painted cotton: madder red and indigo', ste: 'చేతితో రంగులద్దిన నూలు: మంజిష్ఠ ఎరుపు, నీలిమందు', sw: 'linear-gradient(135deg,#F4EADB 0 44%,#9E2B25 44% 66%,#1E3A6E 66% 84%,#C8962E 84%)', tc: '#F4EADB'}];
   var LT = {en: {title: 'Change the look', day: 'The 3D pages always show Godavari Morning.'}, te: {title: 'రూపం మార్చండి', day: '3D పేజీలు ఎప్పుడూ గోదావరి ఉదయం రూపంలోనే.'}};
   function curLook(){ try { return localStorage.getItem('ap-look') || ''; } catch(e){ return ''; } }
   function applyLook(id){ var h = document.documentElement; h.classList.add('looking');
