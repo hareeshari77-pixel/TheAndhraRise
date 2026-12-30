@@ -2,6 +2,29 @@
 
 Newest version first. Each version is on its own GitHub branch; nothing reaches the live site until you merge it.
 
+## Version 3 — Places page (31 Dec 2026)
+
+**What changed**
+- New **Places** page (`places.html`): all 229 places in one browsable page.
+  - Search by name, district, craft or era (English or Telugu).
+  - Filter chips for 11 kinds of place (temples, forts, ancient sites, crafts, nature, rivers and more), each with a count.
+  - Andhra Pradesh / Telangana switch and an era drop-down.
+  - A small dot map of both states: tap a dot and the page jumps to that place's card.
+  - Each card shows English and Telugu names, a short description, the eras it belongs to, a source link (for newly added places) and "On the map →".
+- **"On the map →" opens the 3D explore map straight on that place** (new deep link `map.html#explore/place/<id>`).
+- "Places" added to the top menu and footer on every page, including all 22 era chapters, plus a new tile on the home page and an entry in the sitemap.
+- The look switch button is now visible on dark headers too (atlas page).
+
+**What I tested**
+- Desktop (1280 px) and phone (390 px), Godavari Morning and Night Ghat looks, English and Telugu: no page errors.
+- Filters: Forts chip → 17 places; search "toys" → Etikoppaka.
+- Tapping the Cheriyal dot scrolls to and highlights its card.
+- `map.html#explore/place/cheriyal` opens the explore map with the Cheriyal card and its source link.
+
+**Check on your phone**
+- Open Places from the menu, tap a few chips and the AP/TG switch, then tap "On the map →" on any card.
+- Switch to తెలుగు and try a Telugu search.
+
 ## Version 2 · 31 Dec 2026 · branch `feature/v2-history` (includes version 1)
 
 **What changed**

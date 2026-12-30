@@ -248,7 +248,7 @@ body[data-mode=explore] .credit{display:block}
 <div class="vig"></div>
 <header class="top"><a class="brand" href="index.html" aria-label="TheAndhraRise home"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#arise"/></svg><span>The<b>Andhra</b><em>Rise</em></span></a><b id="ttl"></b>
   <button class="exb" id="exBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 4v14M15 6v14" stroke="currentColor" stroke-width="1.8"/></svg><span id="exT"></span></button>
-  <div class="lang" role="group" aria-label="Language"><button data-l="en">English</button><button data-l="te">తెలుగు</button></div><nav class="snav" id="snav" aria-label="Site"><a data-nav="home" href="index.html">Home</a><a data-nav="story" href="map.html">3D story</a><a data-nav="map" href="map.html#explore">Today's map</a><a data-nav="atlas" href="atlas.html">Atlas</a><a data-nav="amaravati" href="amaravati.html">Amaravati</a><a data-nav="born" href="born.html">Born in</a><a data-nav="quiz" href="quiz.html">Quiz</a><a data-nav="about" href="about.html">About</a></nav><button class="mbtn" type="button" aria-controls="snav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></header>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en">English</button><button data-l="te">తెలుగు</button></div><nav class="snav" id="snav" aria-label="Site"><a data-nav="home" href="index.html">Home</a><a data-nav="story" href="map.html">3D story</a><a data-nav="map" href="map.html#explore">Today's map</a><a data-nav="atlas" href="atlas.html">Atlas</a><a data-nav="places" href="places.html">Places</a><a data-nav="amaravati" href="amaravati.html">Amaravati</a><a data-nav="born" href="born.html">Born in</a><a data-nav="quiz" href="quiz.html">Quiz</a><a data-nav="about" href="about.html">About</a></nav><button class="mbtn" type="button" aria-controls="snav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></header>
 <nav class="rail" id="rail" aria-label="Periods"></nav>
 <div class="hud" aria-live="polite"><span class="chip" id="chip"><i></i><span></span></span><div class="yr" id="yr"></div><div class="seat" id="seat"></div></div>
 <div class="legend" id="legend"></div>
@@ -979,6 +979,7 @@ function loadLayers(){
   if (EXL.loading) return; EXL.loading = true; $('toast').textContent = tx('load'); showToast();
   fetch('data/layers.json').then(r => r.json()).then(j => {
     const old = EX.sel && EX.sel.t === 'f' ? EX.sel.f : null; LAY = j; buildFeatures(); buildLayerGL(); EXL.ready = true; EX.hov = null;
+    { const mm = /^#explore\/place\/([\w-]+)/.exec(location.hash); if (mm && !EX.sel){ const f = FT.find(q => q.k === 'pl' && q.id === mm[1]); if (f) select({t: 'f', f}); } }
     if (old) EX.sel.f = FT.find(q => q.k === 'pl' && q.id === old.id) || FT[0];
     $('toast').textContent = tx('hint'); if (mode === 'explore') showToast(); if (EX.sel) renderPanel();
   }).catch(err => { console.warn('map layers unavailable:', err.message); EXL.loading = false; hideToast(); });
@@ -1290,7 +1291,7 @@ function enterExplore(){
   EX.y = scrollY; clearSteps(); setMode('explore'); document.documentElement.style.overflow = 'hidden';
   showEra(ERAS.length-1); exHeights(); goal = exHome(); offTargets(); $('toast').textContent = EXL.ready ? tx('hint') : tx('load'); showToast(); MK.dirty = true;
   if (!EXL.ready) loadLayers();
-  if (location.hash !== '#explore'){ history.replaceState(null, '', '#explore'); dispatchEvent(new HashChangeEvent('hashchange')); }
+  if (location.hash.indexOf('#explore') !== 0){ history.replaceState(null, '', '#explore'); dispatchEvent(new HashChangeEvent('hashchange')); }
 }
 function exitExplore(eraIdx){
   if (mode !== 'explore') return;
@@ -1313,8 +1314,8 @@ Promise.all(['geo','eras','events','te','places'].map(f => fetch(`data/${f}.json
   if (gl){ goal = introGoal(); Object.assign(cam, goal, {dist: goal.dist*1.5, polar: .05}); showEra(ERAS.length-1); requestAnimationFrame(frame); }
   else { curEra = ERAS.length-1; paintHud(ERAS[curEra], null, SEAT[ERAS[curEra].id]); }
   addEventListener('scroll', onScroll, {passive:true}); addEventListener('resize', () => { layout(); onScroll(); }); onScroll();
-  if (gl){ buildExplore(); if (location.hash === '#explore') enterExplore();
-    addEventListener('hashchange', () => { if (location.hash === '#explore') enterExplore(); else if (mode === 'explore') exitExplore(-1); }); }
+  if (gl){ buildExplore(); if (location.hash.indexOf('#explore') === 0) enterExplore();
+    addEventListener('hashchange', () => { if (location.hash.indexOf('#explore') === 0) enterExplore(); else if (mode === 'explore') exitExplore(-1); }); }
 });
 </script>
 </body>
