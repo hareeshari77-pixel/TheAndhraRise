@@ -6,6 +6,7 @@ WEB = sys.argv[1]
 J = lambda f: json.load(open(os.path.join(WEB, 'data', f), encoding='utf-8'))
 JO = J('journey.json'); MO = J('more.json'); EX = J('extra.json'); TE = J('te.json'); EVD = J('events.json'); ER = {e['id']: e for e in J('eras.json')['ERAS']}
 EV, SRC = EVD['events'], EVD['src']
+PLACES = J('places.json')['places']
 ERAS = JO['eras']; N = len(ERAS)
 OUT = os.path.join(WEB, 'era'); os.makedirs(OUT, exist_ok=True)
 SITE = 'https://theandhrarise.com'
@@ -123,6 +124,17 @@ for i, e in enumerate(ERAS):
     if si_en:
         cd = lambda rs: '<div class="cards sites">' + ''.join('<div><b>%s</b><p>%s</p></div>' % (e_(a), e_(b)) for a, b in rs) + '</div>'
         h.append('<section class="sec2 rv"><h2>%s</h2>%s</section>' % (T('What you can still see', 'ఇప్పటికీ చూడగలిగేవి'), B(cd(si_en), cd(si_te or si_en))))
+    # places of this era (from places.json "st")
+    pls = [(p, st) for p in PLACES for st in p.get('st', []) if st[0] == eid]
+    if pls:
+        seen = set(); cards = []
+        for p, st in pls:
+            if (p['id'], st[1]) in seen: continue
+            seen.add((p['id'], st[1]))
+            cards.append('<a href="../map.html#explore/place/%s"><b>%s</b><span>%s</span><i>%s</i></a>' % (p['id'], T(e_(st[1]), e_(st[3] or st[1])), T(e_(st[2]), e_(st[4] or st[2])), T('On the map →', 'పటంలో →')))
+        n_ = len({p['id'] for p, st in pls})
+        h.append('<section class="sec2 rv"><h2>%s</h2><div class="plc">%s</div><p class="plc-all"><a class="btn ghost" href="../places.html?era=%s">%s</a></p></section>' % (
+            T('Places of this era', 'ఈ యుగపు ప్రదేశాలు'), ''.join(cards), eid, T('See these %d places on the Places page' % n_, 'ఈ %d ప్రదేశాలను ప్రదేశాల పేజీలో చూడండి' % n_)))
     # events
     evs = sorted([v for v in EV if v['e'] == eid], key=lambda v: v['k'])
     if evs:

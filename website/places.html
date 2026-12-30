@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Places through history · Temples, forts, ancient sites and craft towns of Andhra Pradesh and Telangana · TheAndhraRise</title>
-<meta name="description" content="Browse 229 places in Andhra Pradesh and Telangana: temples, forts, Buddhist sites, cities, craft towns, rivers and wild places, with the eras they belong to and the dated events around them. In English and Telugu.">
+<meta name="description" content="Browse 240 places in Andhra Pradesh and Telangana: temples, forts, Buddhist sites, cities, craft towns, rivers and wild places, with the eras they belong to and the dated events around them. In English and Telugu.">
 <link rel="canonical" href="https://theandhrarise.com/places.html">
 <meta property="og:type" content="website"><meta property="og:site_name" content="TheAndhraRise">
 <meta property="og:title" content="Places through history · TheAndhraRise"><meta property="og:description" content="Temples, forts, ancient sites and craft towns of Andhra Pradesh and Telangana, era by era.">
@@ -134,7 +134,7 @@
 
   Promise.all([fetch('data/places.json').then(function(r){ return r.json(); }), fetch('data/born.json').then(function(r){ return r.json(); })]).then(function(a){
     P = a[0].places; a[1].eras.forEach(function(e){ ERA[e[0]] = [e[2], e[3]]; ERAL.push(e[0]); });
-    var h = new URLSearchParams(location.search); if (h.get('c')) st.cats[h.get('c')] = 1; if (h.get('q')) st.q = $('q').value = h.get('q');
+    var h = new URLSearchParams(location.search); if (h.get('c')) st.cats[h.get('c')] = 1; if (h.get('q')) st.q = $('q').value = h.get('q'); if (h.get('era')) st.era = h.get('era'); if (h.get('s') === 'AP' || h.get('s') === 'TG') st.s = h.get('s');
     drawMap(); paint(); });
 
   function counts(){ var c = {}; P.forEach(function(p){ c[p.c] = (c[p.c] || 0) + 1; }); return c; }
@@ -157,7 +157,9 @@
     if (st.era && !(p.st || []).some(function(s){ return s[0] === st.era; })) return false;
     if (st.q){ var hay = (p.n + ' ' + p.te + ' ' + p.d + ' ' + p.dte + ' ' + (p.st || []).map(function(s){ return s[1] + ' ' + s[2]; }).join(' ')).toLowerCase(); if (hay.indexOf(st.q) < 0) return false; }
     return true; }
-  function rank(a, b){ return (a.r - b.r) || (b.ev.length - a.ev.length) || a.n.localeCompare(b.n); }
+  function sc(p){ if (!st.q) return 0; var q = st.q.replace(/[^\w\u0C00-\u0C7F ]/g, ''), w = new RegExp('(^|[^a-z])' + q), n = (p.n + ' ' + p.te).toLowerCase();
+    return w.test(n) ? 0 : w.test((p.d + ' ' + p.dte).toLowerCase()) ? 1 : n.indexOf(st.q) >= 0 ? 2 : 3; }
+  function rank(a, b){ return (sc(a) - sc(b)) || (a.r - b.r) || (b.ev.length - a.ev.length) || a.n.localeCompare(b.n); }
   function render(keep){
     var list = P.filter(match).sort(rank); $('cnt').textContent = u('n', {n: list.length});
     var ids = {}; list.forEach(function(p){ ids[p.id] = 1; });

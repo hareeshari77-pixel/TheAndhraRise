@@ -110,3 +110,13 @@ details.more[open] summary{display:none}
 @media (max-width:640px){.ehero{min-height:72vh;padding-bottom:36px}article.story p{font-size:17px}.lead{margin-bottom:28px}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.ehero .pic img{animation:none;transform:none}}
 @media print{.top,.estrip,#rp,.pn,.ctas,footer{display:none}.ehero{min-height:auto}}
+
+/* places of this era */
+.plc{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.plc a{display:flex;flex-direction:column;gap:3px;padding:14px 16px 12px;border:1px solid var(--line);border-radius:16px;background:var(--bg2);color:var(--ink);text-decoration:none;transition:transform .25s,box-shadow .25s;border-left:4px solid var(--gold)}
+.plc a:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.plc b{font-size:16.5px;line-height:1.3}
+.plc span{font-size:14px;color:var(--ink2);line-height:1.4}
+.plc i{font-style:normal;font-size:13px;font-weight:600;color:var(--sun);margin-top:6px}
+.plc-all{margin-top:14px}
+@media (max-width:560px){.plc{grid-template-columns:1fr 1fr;gap:8px}.plc a{padding:11px 11px 9px 12px}.plc b{font-size:14.5px}.plc span{font-size:12.5px}.plc i{font-size:12px}}

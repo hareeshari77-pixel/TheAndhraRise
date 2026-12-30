@@ -2,6 +2,21 @@
 
 Newest version first. Each version is on its own GitHub branch; nothing reaches the live site until you merge it.
 
+## Version 5 — Places of each era, 11 new places (31 Dec 2026)
+
+**What changed**
+- Every chapter page (all 22 eras) now has a **"Places of this era"** section: the sites linked to that period, each with its role then (for example "Charminar: built 1591 at the heart of the new city") and an "On the map →" link that opens the 3D explore map on it.
+- A button under that section opens the **Places page already filtered to that era** (`places.html?era=qutb-shahi`). The Places page also understands `?q=` and `?s=AP|TG` links.
+- **11 new places, each with a source link** (now 240 in all): Laknavaram lake, Bavikonda, Vemulawada, Purani Haveli, Phanigiri, Rollapadu sanctuary, Pocharam lake, Narsapur (crochet lace), Pedana (Kalamkari), Pembarthi (brass work) and Durgam Cheruvu.
+- Search on the Places page now puts whole-word matches first: "lace" brings up Narsapur before any "palace".
+
+**What I tested**
+- The Qutb Shahi chapter on desktop and on a phone in Night Ghat: 13 era places shown; the button opens Places filtered to 10 places, with the era already chosen.
+- Searching "lace" puts Narsapur first. No page errors.
+
+**Check on your phone**
+- Open any chapter, scroll to "Places of this era", tap one place, then tap the button to see them all.
+
 ## Version 4 — Kalamkari look and five new events (31 Dec 2026)
 
 **What changed**
