@@ -2,6 +2,27 @@
 
 Newest version first. Each version is on its own GitHub branch; nothing reaches the live site until you merge it.
 
+## Version 6 — "On this day" and Amaravati news to 30 Dec (31 Dec 2026)
+
+**What changed**
+- New **"On this day"** section on the home page, just above "This week in Amaravati":
+  - shows events from the Telugu lands that happened on today's date, in any year;
+  - if today has fewer than three, it adds the next few days, marked "Coming up";
+  - each card links to its era chapter and its source, in English or Telugu;
+  - it changes by itself every day, so there is a reason to come back daily.
+- **Amaravati log: three new entries for 30 Dec 2026** (now 304):
+  - APCRDA: farm loans of up to ₹1.5 lakh waived for families who gave land in the second pooling phase (Eenadu);
+  - Minister Narayana sets August 2028 as the deadline to finish the capital's works (OneIndia Telugu);
+  - BITS Pilani's Amaravati AI+ campus will make AI the major for every engineering student from 2027-28 (Elets).
+
+**What I tested**
+- Home page at 1280 px (English, then switched to Telugu) and at 390 px in Kalamkari + Telugu: the section shows "31 December" with 3 cards and no errors.
+- amaravati.json contains the new entries.
+
+**Check on your phone**
+- Open the home page and scroll down to "On this day". Tomorrow it should show 1 January events.
+- Open Amaravati and look at the latest entries.
+
 ## Version 5 — Places of each era, 11 new places (31 Dec 2026)
 
 **What changed**

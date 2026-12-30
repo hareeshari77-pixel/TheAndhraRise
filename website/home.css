@@ -185,3 +185,20 @@ body{overflow-x:hidden}
   .draw{animation:none;stroke-dashoffset:0}.flow,.pin,.cap circle.h{animation:none}
   .card2 .lay.in,.card2 .lay.out,.lay h2 .w,.cap,.ncap,.legend span{animation:none!important;opacity:1;transform:none}
 }
+
+/* ---------- on this day */
+.otd{position:relative;z-index:2;padding:40px var(--pad) 10px;max-width:1240px;margin:0 auto}
+.otd h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,3.4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0}
+:lang(te) .otd h2{font-family:"Hind Guntur",sans-serif;font-weight:700;font-size:clamp(26px,2.8vw,36px);line-height:1.3}
+.otd .hd p{color:var(--mute);margin:8px 0 0}
+.otdl{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.otdl li{position:relative;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;padding:18px 18px 14px;background:var(--bg2);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.otdl li::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(217,164,65,.22),transparent 70%)}
+.otdl .y{grid-row:span 3;font-family:var(--serif);font-size:38px;line-height:1;color:var(--gold);min-width:2.6em}
+.otdl .dd{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sun)}
+:lang(te) .otdl .dd{letter-spacing:0;text-transform:none}
+.otdl p{margin:2px 0 0;font-size:15.5px;line-height:1.5;color:var(--ink)}
+.otdl .lk{display:flex;flex-wrap:wrap;gap:12px;font-size:13.5px;margin-top:6px}
+.otdl .lk a{color:var(--sun);font-weight:600;text-decoration:none}
+.otdl .lk a.src{color:var(--mute);font-weight:400;text-decoration:underline}
+@media (max-width:560px){.otdl{grid-template-columns:1fr}.otdl .y{font-size:30px}}
