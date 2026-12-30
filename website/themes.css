@@ -1,0 +1,106 @@
+/* TheAndhraRise looks. Default = Godavari Morning (site.css). Chosen look sits on <html data-look="…">.
+   palm  = Palm Leaf: an inked palm-leaf manuscript, warm parchment, vermilion and soot ink
+   night = Night Ghat: river steps at night, deep teal-black, lamp gold, the map like a lit table  */
+
+html[data-look=palm]{color-scheme:light;
+  --bg:#EFE3C6;--bg2:#F8EFD9;--bg3:#E5D5B0;--ink:#2B1D12;--ink2:#4A3524;--mute:#7A644B;
+  --gold:#8A5A1C;--gold-soft:#C28A2E;--sun:#A33A2E;--sage:#5F6F33;--water:#4F7F8E;
+  --line:rgba(43,29,18,.18);--shadow:0 1px 0 rgba(43,29,18,.08),0 10px 26px -14px rgba(43,29,18,.35);
+  --bgrgb:239,227,198;--cardrgb:248,239,217;--card:#F8EFD9;--soft:#E5D5B0;--sea:#DCE3DA}
+html[data-look=night]{color-scheme:dark;
+  --bg:#0E1A1E;--bg2:#15262C;--bg3:#1C3139;--ink:#EEE5D2;--ink2:#C9BFAC;--mute:#93A39F;
+  --gold:#E2AE4A;--gold-soft:#F0C46C;--sun:#F08A5D;--sage:#7DB59E;--water:#6FA8C4;
+  --line:rgba(238,229,210,.13);--shadow:0 1px 0 rgba(0,0,0,.3),0 16px 36px -18px rgba(0,0,0,.7);
+  --bgrgb:14,26,30;--cardrgb:21,38,44}
+
+/* ---------- shared: anything that was painted in the morning cream */
+html[data-look] body{background:var(--bg)}
+html[data-look] .top.solid{background:rgba(var(--bgrgb),.9)}
+@media (max-width:1180px){html[data-look] .snav{background:rgba(var(--cardrgb),.98)}}
+html[data-look] .mbtn{background:rgba(var(--cardrgb),.7)}
+html[data-look] .lang{background:rgba(127,127,127,.14)}
+html[data-look] .lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+html[data-look] .btn.ghost{background:var(--bg2);color:var(--ink);border-color:var(--line)}
+html[data-look] .btn.ghost:hover{background:var(--bg3)}
+html[data-look] .btn:hover{filter:brightness(1.08)}
+html[data-look] .hero .bg::after{background:linear-gradient(90deg,var(--bg) 0%,rgba(var(--bgrgb),.94) 32%,rgba(var(--bgrgb),.45) 62%,rgba(var(--bgrgb),.08) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
+/* home */
+html[data-look] .hero2{background:radial-gradient(1100px 700px at 78% 40%,rgba(var(--goldrgb,217,164,65),.16),transparent 65%),radial-gradient(900px 600px at 10% 90%,rgba(94,140,122,.12),transparent 60%),var(--bg)}
+html[data-look] .stage{background:var(--bg)}
+html[data-look] .panel{background:linear-gradient(90deg,rgba(var(--bgrgb),0) 0,rgba(var(--bgrgb),.86) 14%,rgba(var(--bgrgb),.96) 40%)}
+html[data-look] .bigyr{text-shadow:0 0 18px rgba(var(--bgrgb),.95),0 0 6px rgba(var(--bgrgb),.9)}
+html[data-look] .mapnote,html[data-look] .legend span,html[data-look] .skipj{background:rgba(var(--cardrgb),.86);color:var(--ink2)}
+html[data-look] .dyk2{background:rgba(var(--cardrgb),.7)}
+html[data-look] .rail button span{background:var(--bg2);color:var(--ink)}
+html[data-look] .tile .bg::after{background:linear-gradient(180deg,rgba(var(--cardrgb),0) 18%,rgba(var(--cardrgb),.9) 52%,rgba(var(--cardrgb),.98) 70%)}
+html[data-look] .tile .arrow{background:rgba(var(--cardrgb),.92);color:var(--ink)}
+html[data-look] .tile:hover .arrow{background:var(--sun);color:#fff}
+html[data-look] .tile.typo .bg{background:linear-gradient(135deg,var(--bg2),var(--bg3))}
+html[data-look] .tile.quizt .bg{background:linear-gradient(135deg,var(--bg2),rgba(94,140,122,.25))}
+/* era chapters */
+html[data-look] .ehero::after{background:linear-gradient(180deg,rgba(var(--bgrgb),.15) 0%,rgba(var(--bgrgb),.3) 40%,rgba(var(--bgrgb),.94) 78%,var(--bg) 100%)}
+html[data-look] .ehero .chips>span{background:rgba(var(--cardrgb),.88)}
+html[data-look] .estrip{background:rgba(var(--bgrgb),.92)}
+html[data-look] .estrip a:hover{background:var(--bg2)}
+html[data-look] .estrip a[aria-current]{background:var(--ink);color:var(--bg)}
+html[data-look] .cards.sites div{background:linear-gradient(160deg,var(--bg2),var(--bg3))}
+html[data-look] .dyk3 div{background:var(--bg3);border-color:var(--line)}
+html[data-look] .pn a::after{background:linear-gradient(180deg,rgba(var(--cardrgb),.05) 20%,rgba(var(--cardrgb),.95) 75%)}
+html[data-look] .glance,html[data-look] .glance div{background:var(--bg2)}
+html[data-look] .mapfig figcaption{background:var(--bg2)}
+/* born in, quiz */
+html[data-look] .big{background:linear-gradient(120deg,var(--bg2) 0%,var(--bg3) 100%)}
+html[data-look] .big .ages span{background:rgba(var(--cardrgb),.8)}
+html[data-look] .amr{background:linear-gradient(120deg,var(--bg2),var(--bg3));border-color:var(--line)}
+html[data-look] .opt{background:var(--bg2);color:var(--ink)}
+html[data-look] .opt.ok{background:rgba(94,140,122,.22)}
+html[data-look] .opt.no{background:rgba(194,89,59,.2)}
+html[data-look] .toast{background:var(--ink);color:var(--bg)}
+html[data-look] .pick input[type=date],html[data-look] .yr button,html[data-look] .jump button{background:var(--bg2);color:var(--ink)}
+html[data-look] .yr input{color:var(--gold)}
+
+/* ---------- Palm Leaf extras: ruled palm-leaf lines, stitched holes, inked serif headings */
+html[data-look=palm] body{background-image:repeating-linear-gradient(180deg,transparent 0 31px,rgba(43,29,18,.045) 31px 32px),radial-gradient(1200px 800px at 20% 0%,rgba(194,138,46,.12),transparent 60%);background-attachment:fixed}
+html[data-look=palm] .grain{opacity:.55}
+html[data-look=palm] .card,html[data-look=palm] .tile,html[data-look=palm] .cards div,html[data-look=palm] .rulers li,html[data-look=palm] .side-card,html[data-look=palm] .life div,html[data-look=palm] .who .card{border-radius:6px 18px 6px 18px;border-color:rgba(43,29,18,.22)}
+html[data-look=palm] .btn{border-radius:8px;background:var(--sun);box-shadow:0 2px 0 #6E2219}
+html[data-look=palm] .btn.ghost{box-shadow:none}
+html[data-look=palm]:lang(en) h1,html[data-look=palm]:lang(en) h2,html[data-look=palm]:lang(en) .sh h2,html[data-look=palm]:lang(en) .tile h3{font-family:"Fraunces",Georgia,serif;font-weight:600}
+html[data-look=palm] .hero2 h1 em,html[data-look=palm] .ehero .span{color:var(--sun)}
+html[data-look=palm] .top .brand svg,html[data-look=palm] footer .brand svg{filter:sepia(.5) saturate(1.2)}
+html[data-look=palm] .lay .art,html[data-look=palm] .ehero .pic img,html[data-look=palm] .pn img,html[data-look=palm] .tile .bg{filter:sepia(.35) saturate(.95)}
+html[data-look=palm] .estrip a[aria-current] i{background:var(--gold-soft)}
+
+/* ---------- Night Ghat extras: lamp glow, brighter map labels, deep river */
+html[data-look=night] body{background-image:radial-gradient(900px 600px at 85% -10%,rgba(226,174,74,.12),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(111,168,196,.10),transparent 60%);background-attachment:fixed}
+html[data-look=night] .grain{opacity:.18;mix-blend-mode:screen}
+html[data-look=night] .stage::before{background:radial-gradient(70% 60% at 35% 45%,var(--tint,rgba(226,174,74,.18)),transparent 70%)}
+html[data-look=night] .mapwrap svg,html[data-look=night] .mapfig svg{filter:drop-shadow(0 0 40px rgba(226,174,74,.18))}
+html[data-look=night] .hero2 .art svg{filter:drop-shadow(0 0 30px rgba(226,174,74,.25))}
+html[data-look=night] .riv{stroke:#7FC0E0}
+html[data-look=night] .bigyr{background:rgba(var(--bgrgb),.82);padding:8px 16px 6px;border-radius:18px;text-shadow:none;color:var(--gold)}
+html[data-look=night] .panel{background:linear-gradient(90deg,rgba(var(--bgrgb),0) 0,rgba(var(--bgrgb),.97) 5%)}
+html[data-look=night] .state{stroke:#EEE5D2}
+html[data-look=night] .lay .art,html[data-look=night] .ehero .pic img,html[data-look=night] .pn img,html[data-look=night] .tile .bg{filter:brightness(.78) saturate(.9)}
+html[data-look=night] .ehero .no,html[data-look=night] .lay .art .no{background:var(--sun)}
+html[data-look=night] .tlink{border-color:var(--line)}
+html[data-look=night] .hero2 .chips b,html[data-look=night] .week .stat3 b{text-shadow:0 0 18px rgba(240,138,93,.35)}
+html[data-look=night] .btn{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 10px 26px -10px rgba(240,138,93,.6)}
+html[data-look=night] img[src$="card-story.jpg"],html[data-look=night] img[src$="card-atlas.jpg"]{filter:brightness(.8)}
+html[data-look=night] .era-strip .dot{color:#0E1A1E}
+
+/* ---------- the look switch (added to every header by nav.js) */
+.looks{position:relative;flex:none}
+.looks>button{display:grid;place-items:center;width:38px;height:34px;border-radius:14px;border:1px solid var(--line);background:rgba(127,127,127,.08);color:var(--ink);cursor:pointer;padding:0}
+.looks>button svg{width:19px;height:19px}
+.looks .menu{position:absolute;right:0;top:44px;width:250px;padding:8px;border-radius:18px;background:var(--bg2);border:1px solid var(--line);box-shadow:0 20px 50px -20px rgba(0,0,0,.45);display:none;z-index:80}
+.looks.open .menu{display:block;animation:lookin .25s cubic-bezier(.2,.7,.15,1)}
+@keyframes lookin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.looks .menu button{display:flex;align-items:center;gap:12px;width:100%;border:0;background:none;color:var(--ink);font:inherit;font-size:15px;text-align:left;padding:8px 10px;border-radius:12px;cursor:pointer}
+.looks .menu button:hover{background:var(--bg3)}
+.looks .menu button[aria-checked=true]{background:var(--bg3);font-weight:600}
+.looks .menu i{flex:none;width:34px;height:34px;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.looks .menu small{display:block;font-size:12.5px;color:var(--mute);font-weight:400;line-height:1.3}
+.looks .menu p{margin:6px 10px 2px;font-size:12px;color:var(--mute);line-height:1.35}
+@media (max-width:640px){.looks>button{width:34px}.looks .menu{position:fixed;left:12px;right:12px;top:calc(var(--hd) + 6px);width:auto}}
+html.looking *,html.looking *::before,html.looking *::after{transition:background-color .5s ease,color .5s ease,border-color .5s ease,fill .5s ease!important}
