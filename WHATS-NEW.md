@@ -2,6 +2,25 @@
 
 Newest version first. Each version is on its own GitHub branch; nothing reaches the live site until you merge it.
 
+## Version 2 · 31 Dec 2026 · branch `feature/v2-history` (includes version 1)
+
+**What changed**
+- **Amaravati log:** one new entry, *28 Dec 2026, HUDCO signs a loan agreement of up to $300 million with the Asian Infrastructure Investment Bank* for capital roads, water, sewerage, drainage, utility corridors and cycle paths (source: PSU Watch; marked "date to confirm" because the article gives only the publishing date). I also checked other news from 27–30 December; a ministers' study tour of amusement parks was left out as routine, per the update rules. The log now has 301 entries.
+- **History:** three new dated events, each with a source: the Andhra Mahasabha's Chilkur session under Ravi Narayana Reddy (3 June 1941), Nehru laying the foundation of the first Regional Engineering College at Warangal, now NIT Warangal (10 Oct 1959), and Karnam Malleswari's world weightlifting title in Istanbul (17 Nov 1994). The site now has 905 events, and the counts on the home page, Atlas and About were updated.
+- **Places:** 14 new places on the map (Today's map → search), each with a source link in its card:
+  - Crafts and weaves: Etikoppaka toys, Dharmavaram silk, Venkatagiri saris, Nirmal toys, Cheriyal scrolls, Gadwal saris, Narayanpet saris.
+  - Heritage: Bhimunipatnam's Dutch settlement, Paigah Tombs, Taramati Baradari, the Hussain Sagar Buddha, NIT Warangal.
+  - Nature: Bhavani Island, Kinnerasani sanctuary.
+- Place cards on the map now show a "Source" link when a place has one.
+
+**What I tested**
+- Searched "Etikoppaka" on Today's map: the card shows the district, description and the source link.
+- Born in… for 1994 now shows Malleswari's world title. The Amaravati data file loads with the new entry. No script errors.
+
+**Check on your phone**
+- Today's map → search "Cheriyal" or "Bhavani Island" and tap the Source link.
+- Born in… → 1941 or 1959.
+
 ## Version 1 · 31 Dec 2026 · branch `feature/themes-v1`
 
 **What changed**

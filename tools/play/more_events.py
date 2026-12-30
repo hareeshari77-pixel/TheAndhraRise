@@ -110,3 +110,9 @@ ROWS = [
  ('2005','cul','Chatrapathi, directed by S. S. Rajamouli, with Prabhas, is released','ఎస్.ఎస్. రాజమౌళి దర్శకత్వంలో ప్రభాస్ నటించిన ఛత్రపతి విడుదల','Chatrapathi (2005 film)'),
  ('2007','cul','Happy Days, Sekhar Kammula\'s film about engineering college life, is released','ఇంజనీరింగ్ కాలేజీ జీవితంపై శేఖర్ కమ్ముల తీసిన హ్యాపీ డేస్ విడుదల','Happy Days (2007 film)'),
 ]
+
+ROWS += [
+ ('1941-06-03','mov','The Andhra Mahasabha meets at Chilkur near Huzurnagar, with the communist leader Ravi Narayana Reddy presiding; peasant demands move to the centre of its work','హుజూర్‌నగర్ దగ్గర చిలుకూరులో ఆంధ్ర మహాసభ సమావేశం; కమ్యూనిస్టు నాయకుడు రావి నారాయణరెడ్డి అధ్యక్షత; రైతుల సమస్యలు దాని పనికి కేంద్రమయ్యాయి','Andhra Mahasabha'),
+ ('1959-10-10','eco','Prime Minister Nehru lays the foundation stone of the Regional Engineering College at Kazipet, Warangal, the first of the RECs (now NIT Warangal)','వరంగల్ కాజీపేటలో ప్రాంతీయ ఇంజనీరింగ్ కళాశాలకు ప్రధాని నెహ్రూ శంకుస్థాపన; ఆర్‌ఈసీల్లో ఇదే మొదటిది (నేటి ఎన్ఐటీ వరంగల్)','National Institute of Technology, Warangal'),
+ ('1994-11-17','ppl','Karnam Malleswari wins the 54 kg world weightlifting title in Istanbul, the first Indian woman to become a world weightlifting champion','ఇస్తాంబుల్‌లో 54 కిలోల విభాగంలో కరణం మల్లీశ్వరి ప్రపంచ వెయిట్‌లిఫ్టింగ్ చాంపియన్; ఈ ఘనత సాధించిన తొలి భారతీయ మహిళ','Karnam Malleswari'),
+]

@@ -1180,6 +1180,7 @@ function renderPanel(){
     if (f.k === 'town' || f.k === 'mandal'){ const ap = nearest(f.ll, q => (q.k === 'air' && q.o.sch) || (q.k === 'pl' && q.air), 400); if (ap) fs.push([tx('nAir'), `<button type="button" class="lnk" data-f="${ap[0].i}">${esc(fName(ap[0]))}</button> · ${Math.round(ap[1])} ${esc(t('km'))}`]); }
     h += factsHtml(fs);
     if (f.k === 'pl') h += `<p class="ds">${esc(L === 'te' ? f.p.dte : f.p.d)}</p>`;
+    if (f.k === 'pl' && f.p.src) h += `<p class="note"><a href="${esc(f.p.src[1])}" target="_blank" rel="noopener">${L === 'te' ? 'ఆధారం' : 'Source'}: ${esc(f.p.src[0])}</a></p>`;
     if (f.k === 'air' && /INS Dega/.test(f.n)) h += `<p class="ds">${esc(tx('oldVz'))}</p>`;
     if (f.k === 'pl' && f.p.ap) h += `<p class="note">${esc(f.p.kind === 'bus' ? tx('busNote') : tx('approx'))}</p>`;
     if (dm) h += `<p class="note">${esc(tx('wris'))}</p>`;
